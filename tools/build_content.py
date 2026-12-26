@@ -5,6 +5,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from content_a import A
 from content_b import B
 C = A + B
+from videos import VIDEOS
+assert set(VIDEOS)=={c["code"] for c in C}
+for c in C: c["videos"]=[dict(v) for v in VIDEOS[c["code"]]]
 order=[1,2,3,4,5,6,7,8]
 C.sort(key=lambda c: order.index(c["stage"]))
 errs=[]

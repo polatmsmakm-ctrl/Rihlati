@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
 # أول خيار في كل سؤال هو الصحيح، والتطبيق يخلط الترتيب.
-def pl(title, channel, count, list_id, first, tag="شرح"):
-    return dict(title=title, channel=channel, count=count, tag=tag,
-                url=f"https://www.youtube.com/watch?v={first}&list={list_id}")
-def vid(title, channel, v, tag="شرح"):
-    return dict(title=title, channel=channel, count=1, tag=tag, url=f"https://www.youtube.com/watch?v={v}")
 def L(title, body, code=""): return dict(title=title, body=body, code=code)
 def Q(q, *opts, why): return dict(q=q, options=list(opts), why=why)
 def E(title, lang, task, steps, hint, solution, output=""):
@@ -17,7 +12,7 @@ CBAT=P("CodingBat جافا","مسائل صغيرة ويصححها لك فورا�
 TUTOR=P("Python Tutor","يوريك الكود يشتغل خطوة بخطوة","https://pythontutor.com/")
 GDBJ=P("OnlineGDB جافا","شغّل كود جافا من الآيفون","https://www.onlinegdb.com/online_java_compiler")
 VISU=P("VisuAlgo","شوف الخوارزميات بالحركة","https://visualgo.net/en")
-KHAN=P("أكاديمية خان: الجبر","دروس وتمارين بالعربي","https://ar.khanacademy.org/math/algebra")
+KHAN=P("Khan Academy: Algebra","تمارين متدرجة مع التصحيح","https://www.khanacademy.org/math/algebra")
 SQLB=P("SQLBolt","تعلم SQL بتمارين داخل المتصفح","https://sqlbolt.com/")
 GURU=P("Refactoring Guru","أنماط التصميم بالرسوم","https://refactoring.guru/design-patterns")
 GITB=P("Learn Git Branching","تدرب على Git كأنه لعبة","https://learngitbranching.js.org/")
@@ -26,9 +21,6 @@ A = []
 A.append(dict(code="MT101", name="رياضيات عامة", en="General Mathematics", units=3, price=75, summer=113, books=13, stage=1, level="سهلة", icon="function",
  about="أساس الجبر: المعادلات والدوال والأسس. إذا ضبطتها ترتاح بكل مواد الرياضيات اللي بعدها.",
  prereq=[], prereqNote="اسأل المرشد عن المتطلب السابق",
- videos=[pl("شرح MT101 كامل","Adel Emam",18,"PLV8b9no1WxjBu1xCx8FA48MfQ670e9ou4","yYBOpU9cano"),
-  pl("MT101 كورس الصيفي","Mr.Obada",15,"PLYRY_HyNy8duV1tv7cSRod3aUVRxROfN1","wY5dgA_vwMg"),
-  pl("مراجعة نصفية MT101","مبادرة رفاد AOU",22,"PLDCYZV6lURvU","HlWpxA7Ie3M","مراجعة")],
  lessons=[
   L("الأسس والجذور","عند ضرب أساسين متشابهين نجمع الأسس، وعند القسمة نطرحها. الأس الكسري يعني جذر.","x^2 · x^3 = x^5\nx^5 ÷ x^2 = x^3\nx^(1/2) = √x"),
   L("التحليل إلى عوامل","ابدأ دايم بالعامل المشترك، وبعده فرق المربعين أو المقدار الثلاثي.","x² - 9 = (x-3)(x+3)\nx² + 5x + 6 = (x+2)(x+3)"),
@@ -51,9 +43,6 @@ A.append(dict(code="MT101", name="رياضيات عامة", en="General Mathemat
 A.append(dict(code="TM105", name="مقدمة في البرمجة", en="Introduction to Programming", units=4, price=100, summer=150, books=47, stage=1, level="متوسطة", icon="chevron.left.forwardslash.chevron.right",
  about="أول مادة برمجة لك، ولغتها جافا: متغيرات، شروط، تكرار، دوال ومصفوفات.",
  prereq=[], prereqNote="المتطلب السابق: EL111 (إنجليزي)",
- videos=[pl("شرح TM105 كامل","Raven",22,"PLOEO7_ZLDZqbCQYT5wLYw0KDCePklWJUH","OibHyeg25hM"),
-  pl("حل أسئلة العملي PLT","بلال شهابات",6,"PLGsUcwQtjt4r0snbmdeh90i80G4nULjHJ","HZDAJdwocRI","تدريب"),
-  pl("مراجعة نهائية TM105","مبادرة رفاد AOU",21,"PLZj2jCuwlL8g","bfQ4Il0JkPM","مراجعة")],
  lessons=[
   L("أول برنامج جافا","كل برنامج جافا داخل class، ويبدأ من main. وكل أمر ينتهي بفاصلة منقوطة.","public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}"),
   L("المتغيرات والأنواع","int للأعداد الصحيحة، double للكسور، boolean لصح وخطأ، String للنص.","int age = 20;\ndouble price = 2.5;\nString name = \"Ali\";"),
@@ -126,10 +115,6 @@ public class Main {
 A.append(dict(code="M110", name="البرمجة بلغة البايثون", en="Python Programming", units=8, price=200, summer=300, books=18, stage=2, level="متوسطة", icon="terminal",
  about="التفكير الحسابي والخوارزميات، وبعدها تطبيقها بالبايثون: قوائم، قواميس، دوال وملفات.",
  prereq=[], prereqNote="المتطلب السابق: EL111 (إنجليزي)",
- videos=[pl("شرح M110 كامل","Youssef Shalaby",23,"PLXHaJTgp94Lm-dXMzVhqotWdsZz7qLNOm","8FNoDY2rg3g"),
-  pl("M110 المنهج الحديث","أيمن متولي",23,"PLypVrIK5pYz3_hs7kRMe-gc3S85OIEvtO","RK-Rn3a888Y"),
-  dict(title="Mastering Python من الصفر",channel="Elzero Web School",count=0,tag="تأسيس",url="https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs"),
-  pl("مراجعة نهائية M110","مبادرة رفاد AOU",22,"PLIjkbUyd1yxk","ROX8r5ZSNoQ","مراجعة")],
  lessons=[
   L("الخوارزمية قبل الكود","اكتب الخطوات بالعربي أو Pseudocode أو Flowchart، وبعدها حوّلها لكود. نص الحل هني.","1. اقرأ الدرجة\n2. إذا >= 60 اطبع ناجح\n3. غير جذي اطبع راسب"),
   L("المتغيرات والإدخال","بايثون يعرف النوع بروحه. input ترجع نص دايم، فحوّلها بـ int إذا تبي رقم.","name = input(\"Name: \")\nage = int(input(\"Age: \"))\nprint(name, age + 1)"),
@@ -190,9 +175,6 @@ print([n for n in range(20) if is_prime(n)])""","[2, 3, 5, 7, 11, 13, 17, 19]")]
 A.append(dict(code="MT131", name="الرياضيات المتقطعة", en="Discrete Mathematics", units=4, price=100, summer=150, books=24, stage=2, level="صعبة", icon="point.3.connected.trianglepath.dotted",
  about="المنطق والمجموعات والبراهين والعد والرسوم. هذي رياضيات الكمبيوتر الحقيقية، ومطلوبة قبل M269.",
  prereq=[], prereqNote="اسأل المرشد عن المتطلب السابق",
- videos=[pl("شرح MT131 محدّث","Hipper (د. سهى الشيخ)",12,"PLUQ79Lr0zjCSLf6TDl_G36pk7Vz_5aFNv","E_uQksq5hUU"),
-  pl("MT131 كامل مع حل أسئلة","UNI Lectures (د. خالد خشان)",12,"PLAd8vF3r0FU30-6gPnjaJDS1EOUxSMRMR","2ak7sh3y3FE"),
-  pl("الرياضيات المتقطعة من الصفر","Dr. Ahmed Hagag",60,"PLxIvc-MGOs6gZlMVYOOEtUHJmfUquCjwz","eFDzhn1Inc4","تأسيس")],
  lessons=[
   L("المنطق","القضية جملة صح أو خطأ. الاقتران ∧ يعني الاثنين صح، والفصل ∨ يعني واحد على الأقل، و¬ يعني النفي.","p → q  خطأ بحالة وحدة:\np صح و q خطأ"),
   L("قانون دي مورغان","نفي (و) يصير (أو) مع نفي الطرفين، والعكس.","¬(p ∧ q) ≡ ¬p ∨ ¬q\n¬(p ∨ q) ≡ ¬p ∧ ¬q"),
@@ -221,9 +203,6 @@ for p in (True, False):
 A.append(dict(code="M251", name="البرمجة الشيئية بجافا", en="Object-Oriented Programming", units=8, price=200, summer=300, books=47, stage=3, level="صعبة", icon="cube.transparent",
  about="تبني برامجك من كائنات: كلاسات، وراثة، واجهات واستثناءات. نفس الفكرة اللي تنبني فيها تطبيقات الآيفون.",
  prereq=["TM105"], prereqNote="",
- videos=[pl("شرح M251 بالعربي","بلال شهابات",13,"PLGsUcwQtjt4pb9dktp2HMnbvHfnsXJREv","-ZJKWRfWcu0"),
-  pl("شرح M251 كامل","أيمن متولي",26,"PLypVrIK5pYz3UeDKF3iSvKFpmSSQgIZwA","Ku7x5oc9cHM"),
-  dict(title="البرمجة الشيئية بجافا من الصفر",channel="عادل نسيم",count=0,tag="تأسيس",url="https://www.youtube.com/playlist?list=PLCInYL3l2AagY7fFlhCrjpLiIFybW3yQv")],
  lessons=[
   L("الكلاس والكائن","الكلاس مخطط، والكائن نسخة حقيقية منه.","class Car {\n  String model;\n  void start() { System.out.println(\"Go\"); }\n}\nCar c = new Car();"),
   L("الباني Constructor","دالة تشتغل أول ما تنشئ الكائن، واسمها نفس اسم الكلاس وبدون نوع إرجاع.","class Car {\n  String model;\n  Car(String m) { this.model = m; }\n}"),
@@ -304,9 +283,6 @@ public class Main {
 A.append(dict(code="TM112", name="مقدمة في الحوسبة وتقنية المعلومات (II)", en="Computing and IT 2", units=8, price=200, summer=300, books=13, stage=3, level="متوسطة", icon="desktopcomputer",
  about="تكملة البايثون مع معمارية الكمبيوتر والسحابة والشبكات اللاسلكية وأمن المعلومات.",
  prereq=["M110"], prereqNote="",
- videos=[pl("TM112 المنهج الجديد","محمد تمّام",17,"PLWzHi5gXsmk4","rqo8kUmEFeI"),
-  pl("شرح TM112","أيمن متولي",15,"PLypVrIK5pYz3e5rK3vpREBZWkIGcvFQaL","R_2EIzt1ZnE"),
-  pl("TM112 أسبوع بأسبوع","AOU courses",12,"PLcR0DY7tndFplEHwuIbsvctoy6HdH6_bh","DDD-qB4x00U")],
  lessons=[
   L("داخل الكمبيوتر","المعالج CPU ينفذ الأوامر، وRAM ذاكرة مؤقتة تنمسح إذا طفى الجهاز، والتخزين دائم.","Fetch → Decode → Execute"),
   L("الحوسبة السحابية","تستأجر موارد عبر الإنترنت: IaaS أجهزة، PaaS بيئة تطوير، SaaS برنامج جاهز.","SaaS: Gmail\nIaaS: Virtual Machine"),

@@ -84,14 +84,13 @@ struct VideosPart: View {
     @State private var bad = false
 
     private var searchURL: String {
-        let q = (course.code.components(separatedBy: "-").first ?? course.code) + " AOU شرح"
+        let q = course.en + " university lecture"
         return "https://www.youtube.com/results?search_query=" + (q.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? "")
     }
 
     var body: some View {
-        if course.videos.isEmpty {
-            Card { Text("ما لقيت قائمة شرح جاهزة لهالمادة. ابحث من الزر تحت، وإذا لقيت شرح زين أضفه هني.").foregroundColor(Theme.soft) }
-        }
+        Text("المحاضرات بالإنجليزي. تقدر تشغل الترجمة من زر CC داخل الفيديو.")
+            .font(.footnote).foregroundColor(Theme.soft)
         ForEach(course.videos) { v in
             Button { store.markToday(); openLink(v.url) } label: {
                 Card {
@@ -123,7 +122,7 @@ struct VideosPart: View {
                 }
             }
         }
-        Button("ابحث بيوتيوب عن شرح أكثر") { openLink(searchURL) }.buttonStyle(GhostButton())
+        Button("ابحث بيوتيوب عن محاضرات أكثر") { openLink(searchURL) }.buttonStyle(GhostButton())
         Card {
             Text("أضف فيديو من عندك").font(.headline)
             TextField("اسم الفيديو", text: $title).modifier(FieldStyle())

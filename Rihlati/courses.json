@@ -13,32 +13,6 @@
   "about": "أساس الجبر: المعادلات والدوال والأسس. إذا ضبطتها ترتاح بكل مواد الرياضيات اللي بعدها.",
   "prereq": [],
   "prereqNote": "اسأل المرشد عن المتطلب السابق",
-  "videos": [
-   {
-    "title": "شرح ⁦MT101⁩ كامل",
-    "channel": "⁦Adel Emam⁩",
-    "count": 18,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=yYBOpU9cano&list=PLV8b9no1WxjBu1xCx8FA48MfQ670e9ou4",
-    "id": "MT101-v1"
-   },
-   {
-    "title": "⁦MT101⁩ كورس الصيفي",
-    "channel": "⁦Mr.Obada⁩",
-    "count": 15,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=wY5dgA_vwMg&list=PLYRY_HyNy8duV1tv7cSRod3aUVRxROfN1",
-    "id": "MT101-v2"
-   },
-   {
-    "title": "مراجعة نصفية ⁦MT101⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 22,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=HlWpxA7Ie3M&list=PLDCYZV6lURvU",
-    "id": "MT101-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "الأسس والجذور",
@@ -186,9 +160,19 @@
   "exercises": [],
   "practice": [
    {
-    "name": "أكاديمية خان: الجبر",
-    "note": "دروس وتمارين بالعربي",
-    "url": "https://ar.khanacademy.org/math/algebra"
+    "name": "⁦⁦⁦Khan Academy: Algebra⁩⁩⁩",
+    "note": "تمارين متدرجة مع التصحيح",
+    "url": "https://www.khanacademy.org/math/algebra"
+   }
+  ],
+  "videos": [
+   {
+    "title": "⁦College Algebra⁩",
+    "channel": "⁦University of Missouri–Kansas City⁩",
+    "count": 40,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=1Amt_-uB9QQ&list=PLD52B4F96C55F2750",
+    "id": "MT101-v1"
    }
   ]
  },
@@ -206,32 +190,6 @@
   "about": "أول مادة برمجة لك، ولغتها جافا: متغيرات، شروط، تكرار، دوال ومصفوفات.",
   "prereq": [],
   "prereqNote": "المتطلب السابق: ⁦EL111⁩ (إنجليزي)",
-  "videos": [
-   {
-    "title": "شرح ⁦TM105⁩ كامل",
-    "channel": "⁦Raven⁩",
-    "count": 22,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=OibHyeg25hM&list=PLOEO7_ZLDZqbCQYT5wLYw0KDCePklWJUH",
-    "id": "TM105-v1"
-   },
-   {
-    "title": "حل أسئلة العملي ⁦PLT⁩",
-    "channel": "بلال شهابات",
-    "count": 6,
-    "tag": "تدريب",
-    "url": "https://www.youtube.com/watch?v=HZDAJdwocRI&list=PLGsUcwQtjt4r0snbmdeh90i80G4nULjHJ",
-    "id": "TM105-v2"
-   },
-   {
-    "title": "مراجعة نهائية ⁦TM105⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 21,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=bfQ4Il0JkPM&list=PLZj2jCuwlL8g",
-    "id": "TM105-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "أول برنامج جافا",
@@ -480,6 +438,16 @@
     "note": "يوريك الكود يشتغل خطوة بخطوة",
     "url": "https://pythontutor.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS106A Programming Methodology (Java)⁩",
+    "channel": "⁦Stanford⁩",
+    "count": 28,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PL84A56BC7F4A1F852",
+    "id": "TM105-v1"
+   }
   ]
  },
  {
@@ -496,40 +464,6 @@
   "about": "التفكير الحسابي والخوارزميات، وبعدها تطبيقها بالبايثون: قوائم، قواميس، دوال وملفات.",
   "prereq": [],
   "prereqNote": "المتطلب السابق: ⁦EL111⁩ (إنجليزي)",
-  "videos": [
-   {
-    "title": "شرح ⁦M110⁩ كامل",
-    "channel": "⁦Youssef Shalaby⁩",
-    "count": 23,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=8FNoDY2rg3g&list=PLXHaJTgp94Lm-dXMzVhqotWdsZz7qLNOm",
-    "id": "M110-v1"
-   },
-   {
-    "title": "⁦M110⁩ المنهج الحديث",
-    "channel": "أيمن متولي",
-    "count": 23,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=RK-Rn3a888Y&list=PLypVrIK5pYz3_hs7kRMe-gc3S85OIEvtO",
-    "id": "M110-v2"
-   },
-   {
-    "title": "⁦Mastering Python⁩ من الصفر",
-    "channel": "⁦Elzero Web School⁩",
-    "count": 0,
-    "tag": "تأسيس",
-    "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs",
-    "id": "M110-v3"
-   },
-   {
-    "title": "مراجعة نهائية ⁦M110⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 22,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=ROX8r5ZSNoQ&list=PLIjkbUyd1yxk",
-    "id": "M110-v4"
-   }
-  ],
   "lessons": [
    {
     "title": "الخوارزمية قبل الكود",
@@ -766,6 +700,24 @@
     "note": "يوريك الكود يشتغل خطوة بخطوة",
     "url": "https://pythontutor.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS50P Programming with Python⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 11,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V",
+    "id": "M110-v1"
+   },
+   {
+    "title": "⁦6.0001 Computer Science in Python⁩",
+    "channel": "⁦MIT⁩",
+    "count": 38,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA",
+    "id": "M110-v2"
+   }
   ]
  },
  {
@@ -782,32 +734,6 @@
   "about": "المنطق والمجموعات والبراهين والعد والرسوم. هذي رياضيات الكمبيوتر الحقيقية، ومطلوبة قبل ⁦M269⁩.",
   "prereq": [],
   "prereqNote": "اسأل المرشد عن المتطلب السابق",
-  "videos": [
-   {
-    "title": "شرح ⁦MT131⁩ محدّث",
-    "channel": "⁦Hipper⁩ (د. سهى الشيخ)",
-    "count": 12,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=E_uQksq5hUU&list=PLUQ79Lr0zjCSLf6TDl_G36pk7Vz_5aFNv",
-    "id": "MT131-v1"
-   },
-   {
-    "title": "⁦MT131⁩ كامل مع حل أسئلة",
-    "channel": "⁦UNI Lectures⁩ (د. خالد خشان)",
-    "count": 12,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=2ak7sh3y3FE&list=PLAd8vF3r0FU30-6gPnjaJDS1EOUxSMRMR",
-    "id": "MT131-v2"
-   },
-   {
-    "title": "الرياضيات المتقطعة من الصفر",
-    "channel": "⁦Dr. Ahmed Hagag⁩",
-    "count": 60,
-    "tag": "تأسيس",
-    "url": "https://www.youtube.com/watch?v=eFDzhn1Inc4&list=PLxIvc-MGOs6gZlMVYOOEtUHJmfUquCjwz",
-    "id": "MT131-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "المنطق",
@@ -996,6 +922,16 @@
     "note": "شوف الخوارزميات بالحركة",
     "url": "https://visualgo.net/en"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦6.1200J Mathematics for Computer Science⁩",
+    "channel": "⁦MIT⁩",
+    "count": 24,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP61VNvICqk2HXJTonnKgAc9d",
+    "id": "MT131-v1"
+   }
   ]
  },
  {
@@ -1014,32 +950,6 @@
    "TM105"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "شرح ⁦M251⁩ بالعربي",
-    "channel": "بلال شهابات",
-    "count": 13,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=-ZJKWRfWcu0&list=PLGsUcwQtjt4pb9dktp2HMnbvHfnsXJREv",
-    "id": "M251-v1"
-   },
-   {
-    "title": "شرح ⁦M251⁩ كامل",
-    "channel": "أيمن متولي",
-    "count": 26,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=Ku7x5oc9cHM&list=PLypVrIK5pYz3UeDKF3iSvKFpmSSQgIZwA",
-    "id": "M251-v2"
-   },
-   {
-    "title": "البرمجة الشيئية بجافا من الصفر",
-    "channel": "عادل نسيم",
-    "count": 0,
-    "tag": "تأسيس",
-    "url": "https://www.youtube.com/playlist?list=PLCInYL3l2AagY7fFlhCrjpLiIFybW3yQv",
-    "id": "M251-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "الكلاس والكائن",
@@ -1269,6 +1179,24 @@
     "note": "شغّل كود جافا من الآيفون",
     "url": "https://www.onlinegdb.com/online_java_compiler"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS106A Programming Methodology (Java)⁩",
+    "channel": "⁦Stanford⁩",
+    "count": 28,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PL84A56BC7F4A1F852",
+    "id": "M251-v1"
+   },
+   {
+    "title": "⁦CS61B Inheritance (Java)⁩",
+    "channel": "⁦UC Berkeley⁩",
+    "count": 8,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=mBeUFtA6dZ0&list=PL8FaHk7qbOD64f0vO7ouRCX1cPEcR0XqW",
+    "id": "M251-v2"
+   }
   ]
  },
  {
@@ -1287,32 +1215,6 @@
    "M110"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "⁦TM112⁩ المنهج الجديد",
-    "channel": "محمد تمّام",
-    "count": 17,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=rqo8kUmEFeI&list=PLWzHi5gXsmk4",
-    "id": "TM112-v1"
-   },
-   {
-    "title": "شرح ⁦TM112⁩",
-    "channel": "أيمن متولي",
-    "count": 15,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=R_2EIzt1ZnE&list=PLypVrIK5pYz3e5rK3vpREBZWkIGcvFQaL",
-    "id": "TM112-v2"
-   },
-   {
-    "title": "⁦TM112⁩ أسبوع بأسبوع",
-    "channel": "⁦AOU courses⁩",
-    "count": 12,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=DDD-qB4x00U&list=PLcR0DY7tndFplEHwuIbsvctoy6HdH6_bh",
-    "id": "TM112-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "داخل الكمبيوتر",
@@ -1499,6 +1401,32 @@
     "note": "يوريك الكود يشتغل خطوة بخطوة",
     "url": "https://pythontutor.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS50 Understanding Technology⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 6,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=6mbFO0ZLMW8&list=PLhQjrBD2T382p8amnvUp1rws1p7n7gJ2p",
+    "id": "TM112-v1"
+   },
+   {
+    "title": "⁦6.0001 Computer Science in Python⁩",
+    "channel": "⁦MIT⁩",
+    "count": 38,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA",
+    "id": "TM112-v2"
+   },
+   {
+    "title": "⁦CS50 Introduction to Cybersecurity⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 6,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "id": "TM112-v3"
+   }
   ]
  },
  {
@@ -1518,40 +1446,6 @@
    "MT131"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "محاضرات ⁦M269⁩",
-    "channel": "مبادرة رفاد (أ. نهى يحيى)",
-    "count": 20,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=mCaWw8yA06Y&list=PLAPXoy_nri4A",
-    "id": "M269-v1"
-   },
-   {
-    "title": "⁦M269⁩ محاضرات كاملة",
-    "channel": "⁦AOU courses⁩",
-    "count": 20,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=RRHmAkIqHls&list=PLcR0DY7tndFodMZwwjNAQQn0VVrAjjdZd",
-    "id": "M269-v2"
-   },
-   {
-    "title": "الخوارزميات وحل المشاكل",
-    "channel": "⁦Programming Advices⁩",
-    "count": 50,
-    "tag": "تأسيس",
-    "url": "https://www.youtube.com/watch?v=1w_YxCT1Maw&list=PL3X--QIIK-OEUIwbQU79V76RHelBUQKiz",
-    "id": "M269-v3"
-   },
-   {
-    "title": "مراجعة نهائية ⁦M269⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 24,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=Pd4AyO316f4&list=PLIeHuzPQUswk",
-    "id": "M269-v4"
-   }
-  ],
   "lessons": [
    {
     "title": "⁦Big-O⁩",
@@ -1813,6 +1707,16 @@
     "note": "ابدأ بمسائل ⁦Easy⁩",
     "url": "https://leetcode.com/problemset/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦6.006 Introduction to Algorithms⁩",
+    "channel": "⁦MIT⁩",
+    "count": 32,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY",
+    "id": "M269-v1"
+   }
   ]
  },
  {
@@ -1829,40 +1733,6 @@
   "about": "المشتقة تقيس سرعة التغير، والتكامل يجمع المساحة. يعتمد كثير على الجبر من ⁦MT101⁩.",
   "prereq": [],
   "prereqNote": "يفضّل بعد ⁦MT101⁩",
-  "videos": [
-   {
-    "title": "شرح ⁦MST129⁩",
-    "channel": "⁦Mohamed ERM⁩",
-    "count": 9,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=hqgVllNCNaA&list=PLV-OgY45pHAk",
-    "id": "MST129-v1"
-   },
-   {
-    "title": "⁦MST129⁩ شرح بالتفصيل",
-    "channel": "⁦Information Technology⁩",
-    "count": 56,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=ihWROudi7O8&list=PLsu1ozgUEp6SEwZy-nART4zLcdfgM7U0d",
-    "id": "MST129-v2"
-   },
-   {
-    "title": "⁦MST129⁩ محاضرات",
-    "channel": "د. مفيد أبوموسى",
-    "count": 15,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=TnXW7FZNFko&list=PLGtV_1NmeIwTcTs7slbN71vO0MZWTDqmD",
-    "id": "MST129-v3"
-   },
-   {
-    "title": "مراجعة نهائية ⁦MST129⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 13,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=P81RGNtLr_Y&list=PLDd5C2CGwvpo",
-    "id": "MST129-v4"
-   }
-  ],
   "lessons": [
    {
     "title": "النهاية",
@@ -2031,14 +1901,32 @@
   ],
   "practice": [
    {
-    "name": "أكاديمية خان: الجبر",
-    "note": "دروس وتمارين بالعربي",
-    "url": "https://ar.khanacademy.org/math/algebra"
+    "name": "⁦⁦⁦Khan Academy: Algebra⁩⁩⁩",
+    "note": "تمارين متدرجة مع التصحيح",
+    "url": "https://www.khanacademy.org/math/algebra"
    },
    {
     "name": "⁦Desmos⁩",
     "note": "ارسم الدوال وشوف الميل",
     "url": "https://www.desmos.com/calculator"
+   }
+  ],
+  "videos": [
+   {
+    "title": "⁦18.01 Single Variable Calculus⁩",
+    "channel": "⁦MIT⁩",
+    "count": 35,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=7K1sB05pE0A&list=PL590CCC2BC5AF3BC1",
+    "id": "MST129-v1"
+   },
+   {
+    "title": "⁦18.02 Multivariable Calculus⁩",
+    "channel": "⁦MIT⁩",
+    "count": 35,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=PxCxlsl_YwY&list=PL4C4C8A7D06566F38",
+    "id": "MST129-v2"
    }
   ]
  },
@@ -2056,40 +1944,6 @@
   "about": "المصفوفات والمتجهات. أساس الرسوميات والذكاء الاصطناعي ومعالجة الصور.",
   "prereq": [],
   "prereqNote": "اسأل المرشد عن المتطلب السابق",
-  "videos": [
-   {
-    "title": "محاضرات ⁦MT132⁩",
-    "channel": "شروحات طلاب ⁦AOU⁩ (د. لمياء)",
-    "count": 16,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=oJntIekOWUg&list=PL92gDuhcy9Xzlw4ck2DA2HV_erOC4a4i0",
-    "id": "MT132-v1"
-   },
-   {
-    "title": "⁦MT132⁩ مع أسئلة اختبارات",
-    "channel": "⁦Hipper⁩",
-    "count": 16,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=38lvbg4fWUk&list=PLUQ79Lr0zjCQG15446ri-vNEgBe0UWn94",
-    "id": "MT132-v2"
-   },
-   {
-    "title": "جبر خطي من الصفر",
-    "channel": "⁦Dr. Ahmed Hagag⁩",
-    "count": 33,
-    "tag": "تأسيس",
-    "url": "https://www.youtube.com/watch?v=1RnKXrJwseo&list=PLxIvc-MGOs6iQXFnjF_STbhGdrZBphrv_",
-    "id": "MT132-v3"
-   },
-   {
-    "title": "مراجعة نصفية ⁦MT132⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 39,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=gLZ-JdqJ7CU&list=PLetHbHJnT2oc",
-    "id": "MT132-v4"
-   }
-  ],
   "lessons": [
    {
     "title": "أنظمة المعادلات",
@@ -2252,14 +2106,32 @@
   ],
   "practice": [
    {
-    "name": "أكاديمية خان: الجبر",
-    "note": "دروس وتمارين بالعربي",
-    "url": "https://ar.khanacademy.org/math/algebra"
+    "name": "⁦⁦⁦Khan Academy: Algebra⁩⁩⁩",
+    "note": "تمارين متدرجة مع التصحيح",
+    "url": "https://www.khanacademy.org/math/algebra"
    },
    {
     "name": "⁦GeoGebra⁩",
     "note": "ارسم المتجهات والتحويلات",
     "url": "https://www.geogebra.org/calculator"
+   }
+  ],
+  "videos": [
+   {
+    "title": "⁦18.06 Linear Algebra (Gilbert Strang)⁩",
+    "channel": "⁦MIT⁩",
+    "count": 36,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8",
+    "id": "MT132-v1"
+   },
+   {
+    "title": "⁦ENGR108 Applied Linear Algebra⁩",
+    "channel": "⁦Stanford⁩",
+    "count": 54,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=oR6G1MUMveE&list=PLoROMvodv4rMz-WbFQtNUsUElIh2cPmN9",
+    "id": "MT132-v2"
    }
   ]
  },
@@ -2279,7 +2151,6 @@
    "TM112"
   ],
   "prereqNote": "",
-  "videos": [],
   "lessons": [
    {
     "title": "الإشارة والتردد",
@@ -2420,6 +2291,32 @@
     "note": "مقالات عن تصميم التفاعل",
     "url": "https://www.nngroup.com/articles/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS50 Understanding Technology⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 6,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=6mbFO0ZLMW8&list=PLhQjrBD2T382p8amnvUp1rws1p7n7gJ2p",
+    "id": "TM255-v1"
+   },
+   {
+    "title": "⁦Human-Computer Interaction Seminar⁩",
+    "channel": "⁦Stanford⁩",
+    "count": 25,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=5aKZwKFFDYw&list=PLcPsX6cOVgCLWAh0dL2eFSwNo5plb78Rf",
+    "id": "TM255-v2"
+   },
+   {
+    "title": "⁦CS50 Introduction to Cybersecurity⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 6,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "id": "TM255-v3"
+   }
   ]
  },
  {
@@ -2436,24 +2333,6 @@
   "about": "شلون الكمبيوتر يشتغل من الداخل: الثنائي، البوابات، المعالج والذاكرة. مهمة لك إذا تحب الهندسة العكسية.",
   "prereq": [],
   "prereqNote": "المتطلب السابق: ⁦EL111⁩ (إنجليزي)",
-  "videos": [
-   {
-    "title": "شرح ⁦TM103⁩ كامل",
-    "channel": "أيمن متولي",
-    "count": 24,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=cqEv1115MZg&list=PLypVrIK5pYz1sQiiKeV6RyQ8gCNnz78-4",
-    "id": "TM103-v1"
-   },
-   {
-    "title": "⁦TM103 Full Course⁩",
-    "channel": "⁦CS Tech Boy⁩",
-    "count": 13,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=Atl6BCgmyCQ&list=PLQskkx1vdBegRFY0W96RD03XEs17bfFDM",
-    "id": "TM103-v2"
-   }
-  ],
   "lessons": [
    {
     "title": "أنظمة الأعداد",
@@ -2627,6 +2506,24 @@
     "note": "ابني كمبيوتر من البوابات",
     "url": "https://nandgame.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦Digital Circuits and Computer Architecture⁩",
+    "channel": "⁦ETH Zurich⁩",
+    "count": 23,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi-IXWTT7xoNYpst5-zdZQ6y",
+    "id": "TM103-v1"
+   },
+   {
+    "title": "⁦Computer Architecture⁩",
+    "channel": "⁦Carnegie Mellon⁩",
+    "count": 39,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq",
+    "id": "TM103-v2"
+   }
   ]
  },
  {
@@ -2643,32 +2540,6 @@
   "about": "مسؤوليتك كمبرمج: الخصوصية، الملكية الفكرية، الجرائم الإلكترونية وأخلاقيات المهنة.",
   "prereq": [],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "مقدمة في أخلاقيات الكمبيوتر (إنجليزي)",
-    "channel": "⁦Learners Coach⁩",
-    "count": 1,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=b2SoQwjB9VU",
-    "id": "TM260-v1"
-   },
-   {
-    "title": "مفاهيم ⁦AAA⁩ بالأمن السيبراني",
-    "channel": "⁦IT Dose⁩",
-    "count": 1,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=U4-srtqfIBc",
-    "id": "TM260-v2"
-   },
-   {
-    "title": "أمن تكنولوجيا المعلومات ⁦ICDL⁩",
-    "channel": "⁦Mohammad Jawish⁩",
-    "count": 1,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=jn8R9-HJUkg",
-    "id": "TM260-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "أخلاقيات المهنة",
@@ -2809,6 +2680,24 @@
     "note": "ميثاق أخلاقيات المهنة",
     "url": "https://www.acm.org/code-of-ethics"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS50 Introduction to Cybersecurity⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 6,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "id": "TM260-v1"
+   },
+   {
+    "title": "⁦6.858 Computer Systems Security⁩",
+    "channel": "⁦MIT⁩",
+    "count": 22,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=GqmQg-cszw4&list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh",
+    "id": "TM260-v2"
+   }
   ]
  },
  {
@@ -2827,16 +2716,6 @@
    "TM255"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "شرح ⁦T215B⁩ كامل",
-    "channel": "⁦Expert Academy⁩",
-    "count": 48,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=Wr48DrC10ek&list=PLf3ZoOIARB-3tqatZX0wY9PH_McHq8isu",
-    "id": "T215B-v1"
-   }
-  ],
   "lessons": [
    {
     "title": "التشفير",
@@ -2992,6 +2871,24 @@
     "note": "جرب التشفير والهاش بنفسك",
     "url": "https://gchq.github.io/CyberChef/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦6.02 Digital Communication Systems⁩",
+    "channel": "⁦MIT⁩",
+    "count": 24,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=BtaVq2g17G0&list=PLUl4u3cNGP63ZWyJMdWIVtyweopUN3xt3",
+    "id": "T215B-v1"
+   },
+   {
+    "title": "⁦CS161 Computer Security⁩",
+    "channel": "⁦UC Berkeley⁩",
+    "count": 15,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/playlist?list=PLfBkt1-_BHX8kQZhisgrCLAnuAd3-Ek5U",
+    "id": "T215B-v2"
+   }
   ]
  },
  {
@@ -3010,32 +2907,6 @@
    "M269"
   ],
   "prereqNote": "المتطلب: ⁦M269⁩ أو ⁦M251⁩",
-  "videos": [
-   {
-    "title": "محاضرات ⁦TM351⁩",
-    "channel": "شروحات طلاب ⁦AOU⁩",
-    "count": 14,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=RcCQAjkKWmM&list=PL92gDuhcy9XxqEOrz2XTSm8QHGEeUXcuV",
-    "id": "TM351-v1"
-   },
-   {
-    "title": "⁦TM351⁩ كامل",
-    "channel": "⁦ISA⁩ (د. عمر عبدالقادر)",
-    "count": 32,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=fv1ajYjjvZs&list=PLVENzoOoKpbn3GqdJHxUPfIA0W0r3xbZl",
-    "id": "TM351-v2"
-   },
-   {
-    "title": "مراجعة الواجب ⁦TMA⁩",
-    "channel": "مبادرة رفاد ⁦AOU⁩",
-    "count": 15,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=UKJNidqmJKQ&list=PLIn7wGTnaX2g",
-    "id": "TM351-v3"
-   }
-  ],
   "lessons": [
    {
     "title": "الجداول والمفاتيح",
@@ -3253,6 +3124,24 @@
     "note": "دورات بيانات قصيرة ومجانية",
     "url": "https://www.kaggle.com/learn"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS50 Databases with SQL⁩",
+    "channel": "⁦Harvard⁩",
+    "count": 8,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0",
+    "id": "TM351-v1"
+   },
+   {
+    "title": "⁦15-445 Database Systems⁩",
+    "channel": "⁦Carnegie Mellon⁩",
+    "count": 25,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=7NPIENPr-zk&list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5",
+    "id": "TM351-v2"
+   }
   ]
  },
  {
@@ -3271,24 +3160,6 @@
    "M251"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "محاضرات ⁦TM354⁩",
-    "channel": "شروحات طلاب ⁦AOU⁩",
-    "count": 7,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=WhiUAXyRu4k&list=PL92gDuhcy9XxiAMJmHVVED3XWxV3CbSnS",
-    "id": "TM354-v1"
-   },
-   {
-    "title": "⁦Git⁩ و ⁦GitHub⁩ بالعربي",
-    "channel": "⁦Elzero Web School⁩",
-    "count": 20,
-    "tag": "مهارة",
-    "url": "https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF",
-    "id": "TM354-v2"
-   }
-  ],
   "lessons": [
    {
     "title": "المتطلبات",
@@ -3466,6 +3337,24 @@
     "note": "تدرب على ⁦⁦⁦Git⁩⁩⁩ كأنه لعبة",
     "url": "https://learngitbranching.js.org/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦CS169 Software Engineering⁩",
+    "channel": "⁦UC Berkeley⁩",
+    "count": 26,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIxCKgzL0uysjsAtfY3JawLS",
+    "id": "TM354-v1"
+   },
+   {
+    "title": "⁦COMP1531 Software Engineering⁩",
+    "channel": "⁦UNSW Sydney⁩",
+    "count": 17,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/playlist?list=PLxmsQaZsRXBRsn6Vk1RFo6hOlioMMdQBL",
+    "id": "TM354-v2"
+   }
   ]
  },
  {
@@ -3482,16 +3371,6 @@
   "about": "الصورة مصفوفة أرقام. تتعلم التحسين والفلاتر والحواف والتقطيع، وغالباً ببرنامج ⁦MATLAB⁩.",
   "prereq": [],
   "prereqNote": "يفضّل بعد ⁦MT132⁩",
-  "videos": [
-   {
-    "title": "معالجة الصور بالعربي",
-    "channel": "⁦Dr. Ahmed Yousry⁩",
-    "count": 18,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=eMqpBbttYbo&list=PLPBnj6azlABbhxzgKfmwNFVXbq2UVEPtm",
-    "id": "MT390-v1"
-   }
-  ],
   "lessons": [
    {
     "title": "الصورة الرقمية",
@@ -3646,6 +3525,16 @@
     "note": "دروس معالجة صور بالكود",
     "url": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦Intro to Digital Image Processing⁩",
+    "channel": "⁦Rensselaer (RPI)⁩",
+    "count": 29,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLuh62Q4Sv7BUf60vkjePfcOQc8sHxmnDX",
+    "id": "MT390-v1"
+   }
   ]
  },
  {
@@ -3662,16 +3551,6 @@
   "about": "تختار فكرة وتكتب المقترح والمتطلبات والتصميم. عندك ميزة: إنت أصلاً تبني تطبيقات.",
   "prereq": [],
   "prereqNote": "المتطلب لمسار علوم الكمبيوتر: ⁦80⁩ وحدة على الأقل",
-  "videos": [
-   {
-    "title": "كتاب مشروع التخرج",
-    "channel": "⁦Bob⁩",
-    "count": 7,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=LpEWzlGYIh4&list=PLX_0q_AFIQEY",
-    "id": "TM471-I-v1"
-   }
-  ],
   "lessons": [
    {
     "title": "اختيار الفكرة",
@@ -3773,6 +3652,24 @@
     "note": "دور على دراسات سابقة",
     "url": "https://scholar.google.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦The Missing Semester (Git, Shell, Tools)⁩",
+    "channel": "⁦MIT⁩",
+    "count": 11,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+    "id": "TM471-I-v1"
+   },
+   {
+    "title": "⁦How to Speak⁩",
+    "channel": "⁦MIT⁩",
+    "count": 1,
+    "tag": "للمناقشة",
+    "url": "https://www.youtube.com/watch?v=Unzc731iCUY",
+    "id": "TM471-I-v2"
+   }
   ]
  },
  {
@@ -3791,24 +3688,6 @@
    "T215B"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "⁦TM355⁩ شرح وأنشطة",
-    "channel": "⁦Ruby San⁩",
-    "count": 29,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=Ej8Wo4Eo4ik&list=PLfp59bBubo4QhfA37cWk17cBCgHrEASR8",
-    "id": "TM355-v1"
-   },
-   {
-    "title": "مراجعة ⁦TM355⁩",
-    "channel": "⁦jasmen syria⁩",
-    "count": 7,
-    "tag": "مراجعة",
-    "url": "https://www.youtube.com/watch?v=Dfidi5yIfm4&list=PLMaM13Q1fZvCYXmqyu40cLtfg_0gFpQut",
-    "id": "TM355-v2"
-   }
-  ],
   "lessons": [
    {
     "title": "طبقات ⁦OSI⁩",
@@ -3970,6 +3849,24 @@
     "note": "دورات شبكات و ⁦Packet Tracer⁩",
     "url": "https://www.netacad.com/"
    }
+  ],
+  "videos": [
+   {
+    "title": "⁦6.02 Digital Communication Systems⁩",
+    "channel": "⁦MIT⁩",
+    "count": 24,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=BtaVq2g17G0&list=PLUl4u3cNGP63ZWyJMdWIVtyweopUN3xt3",
+    "id": "TM355-v1"
+   },
+   {
+    "title": "⁦6.450 Principles of Digital Communications⁩",
+    "channel": "⁦MIT⁩",
+    "count": 24,
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=KXFF8m4uGDc&list=PL2AD004D035C24F21",
+    "id": "TM355-v2"
+   }
   ]
  },
  {
@@ -3988,24 +3885,6 @@
    "TM471-I"
   ],
   "prereqNote": "",
-  "videos": [
-   {
-    "title": "كتاب مشروع التخرج وتنسيقه",
-    "channel": "⁦Bob⁩",
-    "count": 7,
-    "tag": "شرح",
-    "url": "https://www.youtube.com/watch?v=LpEWzlGYIh4&list=PLX_0q_AFIQEY",
-    "id": "TM471-II-v1"
-   },
-   {
-    "title": "⁦Git⁩ و ⁦GitHub⁩ بالعربي",
-    "channel": "⁦Elzero Web School⁩",
-    "count": 20,
-    "tag": "مهارة",
-    "url": "https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF",
-    "id": "TM471-II-v2"
-   }
-  ],
   "lessons": [
    {
     "title": "البناء على مراحل",
@@ -4106,6 +3985,24 @@
     "name": "⁦GitHub⁩",
     "note": "ارفع مشروعك وخله واجهة أعمالك",
     "url": "https://github.com/"
+   }
+  ],
+  "videos": [
+   {
+    "title": "⁦How to Speak⁩",
+    "channel": "⁦MIT⁩",
+    "count": 1,
+    "tag": "للمناقشة",
+    "url": "https://www.youtube.com/watch?v=Unzc731iCUY",
+    "id": "TM471-II-v1"
+   },
+   {
+    "title": "⁦The Missing Semester (Git, Shell, Tools)⁩",
+    "channel": "⁦MIT⁩",
+    "count": 11,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+    "id": "TM471-II-v2"
    }
   ]
  }
