@@ -441,12 +441,20 @@
   ],
   "videos": [
    {
+    "title": "⁦Programming in Java⁩",
+    "channel": "⁦IIT Kharagpur⁩",
+    "count": 61,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=J_d1fJy90GY&list=PLbRMhDVUMngcx5xHChJ-f7ofxZI4JzuQR",
+    "id": "TM105-v1"
+   },
+   {
     "title": "⁦CS106A Programming Methodology (Java)⁩",
     "channel": "⁦Stanford⁩",
     "count": 28,
-    "tag": "ابدأ فيه",
-    "url": "https://www.youtube.com/playlist?list=PL84A56BC7F4A1F852",
-    "id": "TM105-v1"
+    "tag": "تعمّق",
+    "url": "https://www.youtube.com/watch?v=KkMDCCdjyW8&list=PL84A56BC7F4A1F852",
+    "id": "TM105-v2"
    }
   ]
  },
@@ -1182,11 +1190,11 @@
   ],
   "videos": [
    {
-    "title": "⁦CS106A Programming Methodology (Java)⁩",
-    "channel": "⁦Stanford⁩",
-    "count": 28,
+    "title": "⁦CS61B Data Structures (Java)⁩",
+    "channel": "⁦UC Berkeley⁩",
+    "count": 39,
     "tag": "ابدأ فيه",
-    "url": "https://www.youtube.com/playlist?list=PL84A56BC7F4A1F852",
+    "url": "https://www.youtube.com/watch?v=OT1kliTw0ko&list=PLu0nzW8Es1x3TmpwQRLMQwCtulEd43ZY8",
     "id": "M251-v1"
    },
    {
@@ -2302,12 +2310,20 @@
     "id": "TM255-v1"
    },
    {
+    "title": "⁦Human Computer Interaction⁩",
+    "channel": "⁦IIIT Delhi (NPTEL)⁩",
+    "count": 45,
+    "tag": "ابدأ فيه",
+    "url": "https://www.youtube.com/watch?v=-BCmlDXGQws&list=PLyqSpQzTE6M-KVz-9blW7qq_LgDPSOtEE",
+    "id": "TM255-v2"
+   },
+   {
     "title": "⁦Human-Computer Interaction Seminar⁩",
     "channel": "⁦Stanford⁩",
     "count": 25,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=5aKZwKFFDYw&list=PLcPsX6cOVgCLWAh0dL2eFSwNo5plb78Rf",
-    "id": "TM255-v2"
+    "id": "TM255-v3"
    },
    {
     "title": "⁦CS50 Introduction to Cybersecurity⁩",
@@ -2315,7 +2331,7 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
-    "id": "TM255-v3"
+    "id": "TM255-v4"
    }
   ]
  },
