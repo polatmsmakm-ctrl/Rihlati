@@ -18,6 +18,8 @@ targets:
     info:
       path: Support/Info.plist
       properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         CFBundleDisplayName: "رحلتي"
         CFBundleName: Rihlati
         UILaunchScreen: {}
