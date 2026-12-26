@@ -171,7 +171,7 @@ final class PlayerModel: NSObject, ObservableObject, WKNavigationDelegate, WKUID
             loading = false
             switch b["c"] as? Int {
             case 100: problem = "هالفيديو انحذف أو صار خاص."
-            case 101, 150: problem = "صاحب الفيديو ما يسمح بتشغيله هني، بس يشتغل من صفحة يوتيوب."
+            case 101, 150: problem = "يوتيوب ما سمح بتشغيله هني. افتحه من صفحة يوتيوب، وإذا مشغل VPN طفه وجرب."
             default: problem = "الفيديو ما اشتغل. جرب مرة ثانية أو افتحه من صفحة يوتيوب."
             }
         default: break
@@ -206,7 +206,19 @@ final class PlayerModel: NSObject, ObservableObject, WKNavigationDelegate, WKUID
     func webViewWebContentProcessDidTerminate(_ w: WKWebView) { start() }
 
     private static func html(origin: String, list: String?) -> String {
-        """
+        #if DEBUG
+        // مشغل وهمي للفحص، لأن يوتيوب يحجب سيرفرات البناء.
+        let api = UserDefaults.standard.bool(forKey: "fakeYT") ? """
+        <script>window.YT={Player:function(i,o){var s=this,id='',t=0,st=-1,r=1;function e(x){st=x;o.events.onStateChange({data:x})}
+        s.getVideoData=function(){return{video_id:id}};s.getCurrentTime=function(){return t};s.getDuration=function(){return 100};s.getPlayerState=function(){return st};
+        s.getPlaybackRate=function(){return r};s.setPlaybackRate=function(x){r=x};s.pauseVideo=function(){e(2)};
+        s.loadVideoById=function(v){id=v.videoId;t=v.startSeconds;r=1;e(-1);e(3);setTimeout(function(){e(1);t+=50},300);setTimeout(function(){tick();if(window.n=(window.n||0)+1,n<3){t=100;e(0)}},5000)};
+        setTimeout(function(){o.events.onReady()},200)}};onYouTubeIframeAPIReady()</script>
+        """ : "<script src=\"https://www.youtube.com/iframe_api\"></script>"
+        #else
+        let api = "<script src=\"https://www.youtube.com/iframe_api\"></script>"
+        #endif
+        return """
         <!doctype html><html><head>
         <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
         <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -228,7 +240,7 @@ final class PlayerModel: NSObject, ObservableObject, WKNavigationDelegate, WKUID
           onAutoplayBlocked:function(){post({e:'blocked'})},
           onError:function(e){post({e:'error',c:e.data})}}});
           setInterval(function(){if(p.getPlayerState&&p.getPlayerState()==1)tick()},4000)}
-        </script><script src="https://www.youtube.com/iframe_api"></script></body></html>
+        </script>\(api)</body></html>
         """
     }
 }
