@@ -1,0 +1,12 @@
+name: Check videos
+on: workflow_dispatch
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - run: cp tools/check/playlists.mjs ./_p.mjs && node _p.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: playlists, path: playlists.json }
