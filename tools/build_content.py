@@ -55,6 +55,11 @@ def iso(t):
         tail=re.search(r"[\s:.,!\"]*$",core).group(0); core=core[:len(core)-len(tail)]
         while core.startswith("(") and core.count("(")>core.count(")"): lead+="("; core=core[1:]
         while core.endswith(")") and core.count(")")>core.count("("): tail=")"+tail; core=core[:-1]
+        while core and core[-1] in " (": tail=core[-1]+tail; core=core[:-1]
+        while core and core[0] in " )،": lead+=core[0]; core=core[1:]
+        if core.count("(")==core.count(")")+1:
+            i=core.rfind("("); L="\u2066"; R="\u2069"
+            return lead+L+core[:i].rstrip()+R+" ("+L+core[i+1:]+R+tail
         return lead+("\u2066"+core+"\u2069" if re.search(r"[A-Za-z0-9]",core) else core)+tail
     return re.sub(f"[^{AR}\n]+",f,t)
 for c in C:
