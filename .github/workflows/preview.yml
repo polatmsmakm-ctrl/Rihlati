@@ -15,7 +15,12 @@ jobs:
           xcrun simctl bootstatus "$ID" -b
           xcrun simctl install "$ID" sim/Build/Products/Debug-iphonesimulator/Rihlati.app
           mkdir shots
-          for t in 0 1 2 3 4; do
+          for v in lessons videos code quiz exercise; do
+            xcrun simctl launch --terminate-running-process "$ID" com.rashid.rihlati -shot $v
+            sleep 5
+            xcrun simctl io "$ID" screenshot shots/$v.png
+          done
+          for t in 0 4; do
             xcrun simctl launch --terminate-running-process "$ID" com.rashid.rihlati -startTab $t
             sleep 6
             xcrun simctl io "$ID" screenshot shots/tab$t.png

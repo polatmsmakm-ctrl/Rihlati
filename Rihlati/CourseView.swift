@@ -7,7 +7,12 @@ struct CourseView: View {
     }
     @EnvironmentObject var store: Store
     let course: Course
-    @State private var part: Part = .lessons
+    @State private var part: Part
+
+    init(course: Course, part: Part = .lessons) {
+        self.course = course
+        _part = State(initialValue: part)
+    }
 
     private var statusBinding: Binding<CourseStatus> {
         Binding(get: { store.status(course) }, set: { store.p.status[course.code] = $0 })
@@ -121,8 +126,8 @@ struct VideosPart: View {
         Button("ابحث بيوتيوب عن شرح أكثر") { openLink(searchURL) }.buttonStyle(GhostButton())
         Card {
             Text("أضف فيديو من عندك").font(.headline)
-            TextField("اسم الفيديو", text: $title).textFieldStyle(.roundedBorder)
-            TextField("رابط يوتيوب", text: $url).textFieldStyle(.roundedBorder)
+            TextField("اسم الفيديو", text: $title).modifier(FieldStyle())
+            TextField("رابط يوتيوب", text: $url).modifier(FieldStyle())
                 .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
             if bad { Text("الرابط لازم يكون من يوتيوب ويبدأ بـ https").font(.footnote).foregroundColor(Theme.bad) }
             Button("أضف الرابط", action: add).buttonStyle(GhostButton())

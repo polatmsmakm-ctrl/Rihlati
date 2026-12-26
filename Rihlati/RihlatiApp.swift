@@ -5,7 +5,7 @@ struct RihlatiApp: App {
     @StateObject private var store = Store()
     var body: some Scene {
         WindowGroup {
-            RootView()
+            StartView()
                 .environmentObject(store)
                 .environment(\.layoutDirection, .rightToLeft)
                 .environment(\.locale, Locale(identifier: "ar@numbers=latn"))
@@ -44,5 +44,26 @@ struct RootView: View {
             NavigationStack { CodeGuideView() }.tabItem { Label("الكود", systemImage: "chevron.left.forwardslash.chevron.right") }.tag(3)
             NavigationStack { RemindersView() }.tabItem { Label("التذكير", systemImage: "bell") }.tag(4)
         }
+    }
+}
+
+struct StartView: View {
+    var body: some View {
+        #if DEBUG
+        // للصور التجريبية فقط، وما يدخل بنسخة الـ IPA.
+        if let shot = UserDefaults.standard.string(forKey: "shot"), let c = Library.courses.first(where: { $0.code == "TM105" }) {
+            NavigationStack {
+                switch shot {
+                case "videos": CourseView(course: c, part: .videos)
+                case "code": CourseView(course: c, part: .code)
+                case "quiz": QuizView(title: "كوز", questions: Array(Library.courses[0].questions.dropFirst(5)), course: nil, exam: false)
+                case "exercise": ExerciseView(exercise: c.exercises[0])
+                default: CourseView(course: c)
+                }
+            }
+        } else { RootView() }
+        #else
+        RootView()
+        #endif
     }
 }

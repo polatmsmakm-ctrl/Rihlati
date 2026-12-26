@@ -50,7 +50,7 @@ struct StageCard: View {
             HStack {
                 Text("الكورس \(stage)").font(.headline)
                 Spacer()
-                Text("\(units) وحدة · \(cost) د.ك مع الكتب").font(.caption).foregroundColor(Theme.soft)
+                Text("\(units) \(units <= 10 ? "وحدات" : "وحدة") · \(cost) د.ك مع الكتب").font(.caption).foregroundColor(Theme.soft)
             }
             ForEach(list) { c in
                 NavigationLink(value: Route.course(c.code)) { CourseRow(course: c) }.buttonStyle(.plain)

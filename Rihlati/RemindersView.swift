@@ -98,7 +98,7 @@ struct RemindersView: View {
             Card {
                 Text("اختبار أو واجب").font(.headline)
                 Text("ينبهك قبله بيوم، وقبله بساعة.").font(.subheadline).foregroundColor(Theme.soft)
-                TextField("مثال: ميد TM105", text: $title).textFieldStyle(.roundedBorder)
+                TextField("مثال: ميد TM105", text: $title).modifier(FieldStyle())
                 DatePicker("الموعد", selection: $date, in: Date()...)
                 Button("أضف الموعد", action: addExam).buttonStyle(PrimaryButton())
                     .disabled(title.trimmingCharacters(in: .whitespaces).isEmpty)

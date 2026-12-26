@@ -125,6 +125,14 @@ struct GhostButton: ButtonStyle {
     }
 }
 
+struct FieldStyle: ViewModifier {
+    func body(content: Content) -> some View {
+        content.textFieldStyle(.plain).padding(.horizontal, 12).frame(minHeight: 46)
+            .background(Theme.cyan.opacity(0.08), in: RoundedRectangle(cornerRadius: 11))
+            .overlay(RoundedRectangle(cornerRadius: 11).stroke(Theme.cyan.opacity(0.3), lineWidth: 1))
+    }
+}
+
 struct CodeBlock: View {
     let code: String
     @State private var copied = false
