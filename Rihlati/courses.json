@@ -1,0 +1,4112 @@
+[
+ {
+  "code": "MT101",
+  "name": "رياضيات عامة",
+  "en": "General Mathematics",
+  "units": 3,
+  "price": 75,
+  "summer": 113,
+  "books": 13,
+  "stage": 1,
+  "level": "سهلة",
+  "icon": "function",
+  "about": "أساس الجبر: المعادلات والدوال والأسس. إذا ضبطتها ترتاح بكل مواد الرياضيات اللي بعدها.",
+  "prereq": [],
+  "prereqNote": "اسأل المرشد عن المتطلب السابق",
+  "videos": [
+   {
+    "title": "شرح ⁦MT101⁩ كامل",
+    "channel": "⁦Adel Emam⁩",
+    "count": 18,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=yYBOpU9cano&list=PLV8b9no1WxjBu1xCx8FA48MfQ670e9ou4",
+    "id": "MT101-v1"
+   },
+   {
+    "title": "⁦MT101⁩ كورس الصيفي",
+    "channel": "⁦Mr.Obada⁩",
+    "count": 15,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=wY5dgA_vwMg&list=PLYRY_HyNy8duV1tv7cSRod3aUVRxROfN1",
+    "id": "MT101-v2"
+   },
+   {
+    "title": "مراجعة نصفية ⁦MT101⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 22,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=HlWpxA7Ie3M&list=PLDCYZV6lURvU",
+    "id": "MT101-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "الأسس والجذور",
+    "body": "عند ضرب أساسين متشابهين نجمع الأسس، وعند القسمة نطرحها. الأس الكسري يعني جذر.",
+    "code": "x^2 · x^3 = x^5\nx^5 ÷ x^2 = x^3\nx^(1/2) = √x",
+    "id": "MT101-l1"
+   },
+   {
+    "title": "التحليل إلى عوامل",
+    "body": "ابدأ دايم بالعامل المشترك، وبعده فرق المربعين أو المقدار الثلاثي.",
+    "code": "x² - 9 = (x-3)(x+3)\nx² + 5x + 6 = (x+2)(x+3)",
+    "id": "MT101-l2"
+   },
+   {
+    "title": "المعادلة التربيعية",
+    "body": "تنحل بالتحليل أو بالقانون العام. المميز ⁦b²-4ac⁩ يقولك كم حل حقيقي عندك.",
+    "code": "x = (-b ± √(b²-4ac)) / 2a",
+    "id": "MT101-l3"
+   },
+   {
+    "title": "المتباينات",
+    "body": "نفس حل المعادلة، بس إذا ضربت أو قسمت على رقم سالب اقلب إشارة المتباينة.",
+    "code": "-2x < 6  →  x > -3",
+    "id": "MT101-l4"
+   },
+   {
+    "title": "الدوال واللوغاريتمات",
+    "body": "الدالة تعطي مخرج واحد لكل مدخل. واللوغاريتم هو عكس الأس.",
+    "code": "log₂(8) = 3  لأن  2³ = 8",
+    "id": "MT101-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "كم ناتج ⁦x² · x³⁩ ؟",
+    "options": [
+     "⁦x⁵⁩",
+     "⁦x⁶⁩",
+     "⁦2x⁵⁩",
+     "⁦x⁩"
+    ],
+    "why": "الأساس نفسه، فنجمع الأسس: ⁦2+3=5⁩.",
+    "id": "MT101-q1"
+   },
+   {
+    "q": "حل المعادلة ⁦3x + 6 = 0⁩ هو:",
+    "options": [
+     "⁦x = -2⁩",
+     "⁦x = 2⁩",
+     "⁦x = -3⁩",
+     "⁦x = 6⁩"
+    ],
+    "why": "⁦3x = -6⁩، ونقسم على ⁦3⁩.",
+    "id": "MT101-q2"
+   },
+   {
+    "q": "تحليل ⁦x² - 16⁩ هو:",
+    "options": [
+     "⁦(x-4)(x+4)⁩",
+     "⁦(x-4)²⁩",
+     "⁦(x-8)(x+2)⁩",
+     "⁦(x+4)²⁩"
+    ],
+    "why": "فرق بين مربعين.",
+    "id": "MT101-q3"
+   },
+   {
+    "q": "حلول ⁦x² - 5x + 6 = 0⁩:",
+    "options": [
+     "⁦2⁩ و ⁦3⁩",
+     "⁦-2⁩ و ⁦-3⁩",
+     "⁦1⁩ و ⁦6⁩",
+     "⁦-1⁩ و ⁦6⁩"
+    ],
+    "why": "رقمين ضربهم ⁦6⁩ وجمعهم ⁦5⁩: هم ⁦2⁩ و⁦3⁩.",
+    "id": "MT101-q4"
+   },
+   {
+    "q": "إذا كان المميز ⁦b²-4ac⁩ سالب، فالمعادلة:",
+    "options": [
+     "ما لها حلول حقيقية",
+     "لها حل حقيقي واحد",
+     "لها حلين حقيقيين",
+     "لها عدد لا نهائي من الحلول"
+    ],
+    "why": "ما نقدر ناخذ جذر حقيقي لرقم سالب.",
+    "id": "MT101-q5"
+   },
+   {
+    "q": "حل ⁦-2x < 6⁩ هو:",
+    "options": [
+     "⁦x > -3⁩",
+     "⁦x < -3⁩",
+     "⁦x > 3⁩",
+     "⁦x < 3⁩"
+    ],
+    "why": "قسمنا على سالب، فانقلبت الإشارة.",
+    "id": "MT101-q6"
+   },
+   {
+    "q": "كم قيمة ⁦log₁₀(1000)⁩ ؟",
+    "options": [
+     "⁦3⁩",
+     "⁦10⁩",
+     "⁦100⁩",
+     "⁦30⁩"
+    ],
+    "why": "⁦10³ = 1000.⁩",
+    "id": "MT101-q7"
+   },
+   {
+    "q": "إذا ⁦f(x)=2x+1⁩، فـ ⁦f(3)⁩ تساوي:",
+    "options": [
+     "⁦7⁩",
+     "⁦6⁩",
+     "⁦9⁩",
+     "⁦5⁩"
+    ],
+    "why": "⁦2×3+1 = 7.⁩",
+    "id": "MT101-q8"
+   },
+   {
+    "q": "مجال الدالة ⁦f(x)=1/(x-4)⁩ هو:",
+    "options": [
+     "كل الأعداد ما عدا ⁦4⁩",
+     "كل الأعداد ما عدا ⁦0⁩",
+     "الأعداد الأكبر من ⁦4⁩",
+     "كل الأعداد بدون استثناء"
+    ],
+    "why": "المقام ما يصير صفر، يعني ⁦x ≠ 4⁩.",
+    "id": "MT101-q9"
+   },
+   {
+    "q": "ميل الخط المار بـ ⁦(1,2)⁩ و ⁦(3,8)⁩ هو:",
+    "options": [
+     "⁦3⁩",
+     "⁦6⁩",
+     "⁦2⁩",
+     "⁦1/3⁩"
+    ],
+    "why": "⁦(8-2)/(3-1) = 3.⁩",
+    "id": "MT101-q10"
+   }
+  ],
+  "exercises": [],
+  "practice": [
+   {
+    "name": "أكاديمية خان: الجبر",
+    "note": "دروس وتمارين بالعربي",
+    "url": "https://ar.khanacademy.org/math/algebra"
+   }
+  ]
+ },
+ {
+  "code": "TM105",
+  "name": "مقدمة في البرمجة",
+  "en": "Introduction to Programming",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 47,
+  "stage": 1,
+  "level": "متوسطة",
+  "icon": "chevron.left.forwardslash.chevron.right",
+  "about": "أول مادة برمجة لك، ولغتها جافا: متغيرات، شروط، تكرار، دوال ومصفوفات.",
+  "prereq": [],
+  "prereqNote": "المتطلب السابق: ⁦EL111 (⁩إنجليزي)",
+  "videos": [
+   {
+    "title": "شرح ⁦TM105⁩ كامل",
+    "channel": "⁦Raven⁩",
+    "count": 22,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=OibHyeg25hM&list=PLOEO7_ZLDZqbCQYT5wLYw0KDCePklWJUH",
+    "id": "TM105-v1"
+   },
+   {
+    "title": "حل أسئلة العملي ⁦PLT⁩",
+    "channel": "بلال شهابات",
+    "count": 6,
+    "tag": "تدريب",
+    "url": "https://www.youtube.com/watch?v=HZDAJdwocRI&list=PLGsUcwQtjt4r0snbmdeh90i80G4nULjHJ",
+    "id": "TM105-v2"
+   },
+   {
+    "title": "مراجعة نهائية ⁦TM105⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 21,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=bfQ4Il0JkPM&list=PLZj2jCuwlL8g",
+    "id": "TM105-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "أول برنامج جافا",
+    "body": "كل برنامج جافا داخل ⁦class⁩، ويبدأ من ⁦main⁩. وكل أمر ينتهي بفاصلة منقوطة.",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}",
+    "id": "TM105-l1"
+   },
+   {
+    "title": "المتغيرات والأنواع",
+    "body": "⁦int⁩ للأعداد الصحيحة، ⁦double⁩ للكسور، ⁦boolean⁩ لصح وخطأ، ⁦String⁩ للنص.",
+    "code": "int age = 20;\ndouble price = 2.5;\nString name = \"Ali\";",
+    "id": "TM105-l2"
+   },
+   {
+    "title": "الإدخال من المستخدم",
+    "body": "نستخدم ⁦Scanner. nextInt⁩ للعدد و⁦nextLine⁩ للسطر.",
+    "code": "import java.util.Scanner;\nScanner in = new Scanner(System.in);\nint x = in.nextInt();",
+    "id": "TM105-l3"
+   },
+   {
+    "title": "الشروط",
+    "body": "⁦if⁩ تنفذ إذا تحقق الشرط، و⁦else⁩ إذا لا. للمقارنة نكتب == مو =.",
+    "code": "if (grade >= 60) {\n  System.out.println(\"Pass\");\n} else {\n  System.out.println(\"Fail\");\n}",
+    "id": "TM105-l4"
+   },
+   {
+    "title": "التكرار",
+    "body": "⁦for⁩ إذا تعرف عدد المرات، و⁦while⁩ إذا يعتمد على شرط.",
+    "code": "for (int i = 1; i <= 5; i++) {\n  System.out.println(i);\n}",
+    "id": "TM105-l5"
+   },
+   {
+    "title": "الدوال ⁦(Methods)⁩",
+    "body": "الدالة تاخذ مدخلات وترجع ناتج، وتخليك ما تكرر الكود.",
+    "code": "static int add(int a, int b) {\n  return a + b;\n}",
+    "id": "TM105-l6"
+   },
+   {
+    "title": "المصفوفات",
+    "body": "قائمة بحجم ثابت، وأول خانة رقمها ⁦0⁩.",
+    "code": "int[] a = {4, 7, 9};\nSystem.out.println(a[0]);      // 4\nSystem.out.println(a.length);  // 3",
+    "id": "TM105-l7"
+   }
+  ],
+  "questions": [
+   {
+    "q": "من وين يبدأ تنفيذ برنامج جافا؟",
+    "options": [
+     "من الدالة ⁦main⁩",
+     "من أول ⁦import⁩",
+     "من آخر ⁦class⁩",
+     "من أول متغير"
+    ],
+    "why": "⁦JVM⁩ تدور على ⁦main⁩ وتبدأ منها.",
+    "id": "TM105-q1"
+   },
+   {
+    "q": "أي نوع يناسب تخزين ⁦3.75⁩ ؟",
+    "options": [
+     "⁦double⁩",
+     "⁦int⁩",
+     "⁦boolean⁩",
+     "⁦char⁩"
+    ],
+    "why": "⁦double⁩ للأعداد العشرية.",
+    "id": "TM105-q2"
+   },
+   {
+    "q": "كم ناتج ⁦7 / 2⁩ بجافا إذا الاثنين ⁦int⁩ ؟",
+    "options": [
+     "⁦3⁩",
+     "⁦3.5⁩",
+     "⁦4⁩",
+     "خطأ في الترجمة"
+    ],
+    "why": "قسمة ⁦int⁩ على ⁦int⁩ تحذف الكسر.",
+    "id": "TM105-q3"
+   },
+   {
+    "q": "كم ناتج ⁦7 % 2⁩ ؟",
+    "options": [
+     "⁦1⁩",
+     "⁦3⁩",
+     "⁦0⁩",
+     "⁦3.5⁩"
+    ],
+    "why": "% تعطي باقي القسمة.",
+    "id": "TM105-q4"
+   },
+   {
+    "q": "شنو الفرق بين = و == ؟",
+    "options": [
+     "= للإسناد و == للمقارنة",
+     "= للمقارنة و == للإسناد",
+     "الاثنين للمقارنة",
+     "الاثنين للإسناد"
+    ],
+    "why": "= تحط قيمة، و == تسأل هل متساويين.",
+    "id": "TM105-q5"
+   },
+   {
+    "q": "كم مرة تطبع: ⁦for (int i=0; i<5; i++)⁩ ؟",
+    "options": [
+     "⁦5⁩ مرات",
+     "⁦4⁩ مرات",
+     "⁦6⁩ مرات",
+     "ما تطبع شي"
+    ],
+    "why": "⁦i⁩ تاخذ ⁦0⁩ و⁦1⁩ و⁦2⁩ و⁦3⁩ و⁦4⁩.",
+    "id": "TM105-q6"
+   },
+   {
+    "q": "رقم أول خانة بالمصفوفة:",
+    "options": [
+     "⁦0⁩",
+     "⁦1⁩",
+     "⁦-1⁩",
+     "يعتمد على حجمها"
+    ],
+    "why": "العد يبدأ من صفر.",
+    "id": "TM105-q7"
+   },
+   {
+    "q": "إذا ⁦a.length = 4⁩، آخر خانة هي:",
+    "options": [
+     "⁦a[3]⁩",
+     "⁦a[4]⁩",
+     "⁦a[5]⁩",
+     "⁦a[1]⁩"
+    ],
+    "why": "آخر رقم هو ⁦length - 1⁩.",
+    "id": "TM105-q8"
+   },
+   {
+    "q": "الدالة اللي ما ترجع شي نكتب نوعها:",
+    "options": [
+     "⁦void⁩",
+     "⁦null⁩",
+     "⁦int⁩",
+     "⁦empty⁩"
+    ],
+    "why": "⁦void⁩ يعني بدون ناتج.",
+    "id": "TM105-q9"
+   },
+   {
+    "q": "للمقارنة بين نصين ⁦s1⁩ و ⁦s2⁩ الصح نكتب:",
+    "options": [
+     "⁦s1.equals(s2)⁩",
+     "⁦s1 == s2⁩",
+     "⁦s1 = s2⁩",
+     "⁦compare s1 s2⁩"
+    ],
+    "why": "== تقارن المرجع مو المحتوى.",
+    "id": "TM105-q10"
+   },
+   {
+    "q": "أي حلقة تنفذ مرة وحدة على الأقل؟",
+    "options": [
+     "⁦do-while⁩",
+     "⁦while⁩",
+     "⁦for⁩",
+     "⁦for-each⁩"
+    ],
+    "why": "تنفذ أول وبعدها تفحص الشرط.",
+    "id": "TM105-q11"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "زوجي أو فردي",
+    "lang": "java",
+    "task": "اكتب برنامج يفحص الرقم ⁦14⁩ ويطبع ⁦Even⁩ إذا زوجي، و⁦Odd⁩ إذا فردي.",
+    "steps": [
+     "عرّف متغير ⁦int⁩ قيمته ⁦14⁩",
+     "استخدم ⁦% 2⁩ عشان تعرف الباقي",
+     "إذا الباقي ⁦0⁩ اطبع ⁦Even⁩، غير جذي ⁦Odd⁩"
+    ],
+    "hint": "الزوجي باقي قسمته على ⁦2⁩ يساوي ⁦0⁩.",
+    "solution": "public class Main {\n  public static void main(String[] args) {\n    int n = 14;\n    if (n % 2 == 0) {\n      System.out.println(\"Even\");\n    } else {\n      System.out.println(\"Odd\");\n    }\n  }\n}",
+    "output": "Even",
+    "id": "TM105-e1"
+   },
+   {
+    "title": "مجموع الأعداد من ⁦1⁩ إلى ⁦10⁩",
+    "lang": "java",
+    "task": "استخدم حلقة ⁦for⁩ وجمّع الأعداد من ⁦1⁩ إلى ⁦10⁩ واطبع المجموع.",
+    "steps": [
+     "عرّف ⁦sum = 0⁩ قبل الحلقة",
+     "لف من ⁦1⁩ إلى ⁦10⁩",
+     "زيد ⁦i⁩ على ⁦sum⁩ كل لفة",
+     "اطبع ⁦sum⁩ بعد الحلقة"
+    ],
+    "hint": "لا تعرّف ⁦sum⁩ داخل الحلقة، بيرجع صفر كل مرة.",
+    "solution": "public class Main {\n  public static void main(String[] args) {\n    int sum = 0;\n    for (int i = 1; i <= 10; i++) {\n      sum += i;\n    }\n    System.out.println(sum);\n  }\n}",
+    "output": "55",
+    "id": "TM105-e2"
+   },
+   {
+    "title": "أكبر رقم بالمصفوفة",
+    "lang": "java",
+    "task": "عندك ⁦{4, 19, 7, 12}⁩. اكتب دالة ⁦max⁩ ترجع أكبر رقم، واطبعه.",
+    "steps": [
+     "اعتبر أول رقم هو الأكبر",
+     "لف على الباقي",
+     "إذا لقيت أكبر منه، بدّله",
+     "ارجع الناتج"
+    ],
+    "hint": "ابدأ من ⁦a[0]⁩ مو من ⁦0⁩، عشان تشتغل مع الأرقام السالبة.",
+    "solution": "public class Main {\n  static int max(int[] a) {\n    int m = a[0];\n    for (int i = 1; i < a.length; i++) {\n      if (a[i] > m) m = a[i];\n    }\n    return m;\n  }\n  public static void main(String[] args) {\n    int[] a = {4, 19, 7, 12};\n    System.out.println(max(a));\n  }\n}",
+    "output": "19",
+    "id": "TM105-e3"
+   },
+   {
+    "title": "اقلب الكلمة",
+    "lang": "java",
+    "task": "اطبع كلمة ⁦Kuwait⁩ بالمقلوب.",
+    "steps": [
+     "عرّف نص فاضي للناتج",
+     "لف من آخر حرف إلى الأول",
+     "زيد كل حرف على الناتج"
+    ],
+    "hint": "آخر حرف مكانه ⁦length() - 1⁩، وتجيبه بـ ⁦charAt⁩.",
+    "solution": "public class Main {\n  public static void main(String[] args) {\n    String s = \"Kuwait\";\n    String r = \"\";\n    for (int i = s.length() - 1; i >= 0; i--) {\n      r += s.charAt(i);\n    }\n    System.out.println(r);\n  }\n}",
+    "output": "tiawuK",
+    "id": "TM105-e4"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦W3Schools⁩⁩ جافا",
+    "note": "تمارين جافا من الصفر",
+    "url": "https://www.w3schools.com/java/java_exercises.asp"
+   },
+   {
+    "name": "⁦⁦CodingBat⁩⁩ جافا",
+    "note": "مسائل صغيرة ويصححها لك فوراً",
+    "url": "https://codingbat.com/java"
+   },
+   {
+    "name": "⁦⁦OnlineGDB⁩⁩ جافا",
+    "note": "شغّل كود جافا من الآيفون",
+    "url": "https://www.onlinegdb.com/online_java_compiler"
+   },
+   {
+    "name": "⁦⁦⁦⁦⁦Python Tutor⁩⁩⁩⁩⁩",
+    "note": "يوريك الكود يشتغل خطوة بخطوة",
+    "url": "https://pythontutor.com/"
+   }
+  ]
+ },
+ {
+  "code": "M110",
+  "name": "البرمجة بلغة البايثون",
+  "en": "Python Programming",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 18,
+  "stage": 2,
+  "level": "متوسطة",
+  "icon": "terminal",
+  "about": "التفكير الحسابي والخوارزميات، وبعدها تطبيقها بالبايثون: قوائم، قواميس، دوال وملفات.",
+  "prereq": [],
+  "prereqNote": "المتطلب السابق: ⁦EL111 (⁩إنجليزي)",
+  "videos": [
+   {
+    "title": "شرح ⁦M110⁩ كامل",
+    "channel": "⁦Youssef Shalaby⁩",
+    "count": 23,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=8FNoDY2rg3g&list=PLXHaJTgp94Lm-dXMzVhqotWdsZz7qLNOm",
+    "id": "M110-v1"
+   },
+   {
+    "title": "⁦M110⁩ المنهج الحديث",
+    "channel": "أيمن متولي",
+    "count": 23,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=RK-Rn3a888Y&list=PLypVrIK5pYz3_hs7kRMe-gc3S85OIEvtO",
+    "id": "M110-v2"
+   },
+   {
+    "title": "⁦Mastering Python⁩ من الصفر",
+    "channel": "⁦Elzero Web School⁩",
+    "count": 0,
+    "tag": "تأسيس",
+    "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs",
+    "id": "M110-v3"
+   },
+   {
+    "title": "مراجعة نهائية ⁦M110⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 22,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=ROX8r5ZSNoQ&list=PLIjkbUyd1yxk",
+    "id": "M110-v4"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "الخوارزمية قبل الكود",
+    "body": "اكتب الخطوات بالعربي أو ⁦Pseudocode⁩ أو ⁦Flowchart⁩، وبعدها حوّلها لكود. نص الحل هني.",
+    "code": "1. اقرأ الدرجة\n2. إذا >= 60 اطبع ناجح\n3. غير جذي اطبع راسب",
+    "id": "M110-l1"
+   },
+   {
+    "title": "المتغيرات والإدخال",
+    "body": "بايثون يعرف النوع بروحه. ⁦input⁩ ترجع نص دايم، فحوّلها بـ ⁦int⁩ إذا تبي رقم.",
+    "code": "name = input(\"Name: \")\nage = int(input(\"Age: \"))\nprint(name, age + 1)",
+    "id": "M110-l2"
+   },
+   {
+    "title": "الشروط والمسافات",
+    "body": "بايثون ما فيه أقواس { }، المسافات ⁦(indentation)⁩ هي اللي تحدد البلوك.",
+    "code": "if age >= 18:\n    print(\"Adult\")\nelif age >= 13:\n    print(\"Teen\")\nelse:\n    print(\"Child\")",
+    "id": "M110-l3"
+   },
+   {
+    "title": "التكرار",
+    "body": "⁦range(5)⁩ تعطي ⁦0⁩ إلى ⁦4⁩. وتقدر تلف على القائمة مباشرة.",
+    "code": "for i in range(5):\n    print(i)\n\nfor name in [\"Ali\", \"Sara\"]:\n    print(name)",
+    "id": "M110-l4"
+   },
+   {
+    "title": "القوائم والقواميس",
+    "body": "القائمة مرتبة ونوصلها بالرقم، والقاموس نوصله بالمفتاح.",
+    "code": "grades = [90, 75, 60]\ngrades.append(88)\n\nphone = {\"Ali\": 555}\nprint(phone[\"Ali\"])",
+    "id": "M110-l5"
+   },
+   {
+    "title": "الدوال",
+    "body": "عرّفها بـ ⁦def⁩، وارجع الناتج بـ ⁦return⁩.",
+    "code": "def average(nums):\n    return sum(nums) / len(nums)",
+    "id": "M110-l6"
+   },
+   {
+    "title": "الملفات",
+    "body": "استخدم ⁦with⁩ عشان يتسكر الملف بروحه.",
+    "code": "with open(\"notes.txt\") as f:\n    for line in f:\n        print(line.strip())",
+    "id": "M110-l7"
+   }
+  ],
+  "questions": [
+   {
+    "q": "شنو نوع الناتج من ⁦input()⁩ ؟",
+    "options": [
+     "نص ⁦str⁩",
+     "عدد ⁦int⁩",
+     "عشري ⁦float⁩",
+     "قائمة ⁦list⁩"
+    ],
+    "why": "دايم نص، وتحوله إنت.",
+    "id": "M110-q1"
+   },
+   {
+    "q": "شنو يطبع: ⁦print(list(range(3)))⁩ ؟",
+    "options": [
+     "⁦[0, 1, 2]⁩",
+     "⁦[1, 2, 3]⁩",
+     "⁦[0, 1, 2, 3]⁩",
+     "⁦[3]⁩"
+    ],
+    "why": "⁦range⁩ توقف قبل الرقم.",
+    "id": "M110-q2"
+   },
+   {
+    "q": "كيف يعرف بايثون بداية ونهاية البلوك؟",
+    "options": [
+     "بالمسافات قبل السطر",
+     "بالأقواس { }",
+     "بالفاصلة المنقوطة",
+     "بكلمة ⁦end⁩"
+    ],
+    "why": "المسافات جزء من اللغة.",
+    "id": "M110-q3"
+   },
+   {
+    "q": "شنو ناتج ⁦7 // 2⁩ ؟",
+    "options": [
+     "⁦3⁩",
+     "⁦3.5⁩",
+     "⁦1⁩",
+     "⁦4⁩"
+    ],
+    "why": "// قسمة تحذف الكسر.",
+    "id": "M110-q4"
+   },
+   {
+    "q": "كيف تضيف عنصر آخر القائمة ⁦a⁩ ؟",
+    "options": [
+     "⁦a.append(5)⁩",
+     "⁦a.add(5)⁩",
+     "⁦a.push(5)⁩",
+     "⁦a.insert(5)⁩"
+    ],
+    "why": "⁦append⁩ تضيف بالآخر.",
+    "id": "M110-q5"
+   },
+   {
+    "q": "إذا ⁦a=[10,20,30]⁩، فـ ⁦a[-1]⁩ تساوي:",
+    "options": [
+     "⁦30⁩",
+     "⁦10⁩",
+     "خطأ",
+     "⁦20⁩"
+    ],
+    "why": "السالب يعد من الآخر.",
+    "id": "M110-q6"
+   },
+   {
+    "q": "أي وحدة تتخزن كـ مفتاح: قيمة ؟",
+    "options": [
+     "القاموس ⁦dict⁩",
+     "القائمة ⁦list⁩",
+     "المجموعة ⁦set⁩",
+     "النص ⁦str⁩"
+    ],
+    "why": "القاموس يربط مفتاح بقيمة.",
+    "id": "M110-q7"
+   },
+   {
+    "q": "الفرق بين ⁦list⁩ و ⁦tuple⁩ :",
+    "options": [
+     "⁦tuple⁩ ما تتعدل بعد إنشائها",
+     "⁦list⁩ ما تتعدل بعد إنشائها",
+     "⁦tuple⁩ تقبل الأرقام فقط",
+     "ما في فرق بينهم"
+    ],
+    "why": "⁦tuple⁩ ثابتة ⁦immutable⁩.",
+    "id": "M110-q8"
+   },
+   {
+    "q": "دالة بدون ⁦return⁩ ترجع:",
+    "options": [
+     "⁦None⁩",
+     "⁦0⁩",
+     "نص فاضي",
+     "خطأ"
+    ],
+    "why": "القيمة الافتراضية ⁦None⁩.",
+    "id": "M110-q9"
+   },
+   {
+    "q": "شنو يطبع: ⁦print(\"5\" + \"3\")⁩ ؟",
+    "options": [
+     "⁦53⁩",
+     "⁦8⁩",
+     "خطأ",
+     "⁦5 3⁩"
+    ],
+    "why": "هذي نصوص، فالجمع يلصقهم.",
+    "id": "M110-q10"
+   },
+   {
+    "q": "⁦break⁩ داخل الحلقة:",
+    "options": [
+     "توقف الحلقة كلها",
+     "تتخطى اللفة الحالية",
+     "تعيد الحلقة من أول",
+     "توقف البرنامج كله"
+    ],
+    "why": "اللي تتخطى لفة وحدة هي ⁦continue⁩.",
+    "id": "M110-q11"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "معدل الدرجات",
+    "lang": "python",
+    "task": "عندك ⁦[90, 75, 60, 95]⁩. اكتب دالة ⁦average⁩ واطبع المعدل.",
+    "steps": [
+     "عرّف دالة تاخذ قائمة",
+     "استخدم ⁦sum⁩ و ⁦len⁩",
+     "ارجع الناتج واطبعه"
+    ],
+    "hint": "المعدل = المجموع ÷ العدد.",
+    "solution": "def average(nums):\n    return sum(nums) / len(nums)\n\nprint(average([90, 75, 60, 95]))",
+    "output": "80.0",
+    "id": "M110-e1"
+   },
+   {
+    "title": "عد الحروف",
+    "lang": "python",
+    "task": "عد كم مرة يتكرر كل حرف بكلمة ⁦banana⁩، وخزنهم بقاموس.",
+    "steps": [
+     "ابدأ بقاموس فاضي",
+     "لف على الحروف",
+     "زيد ⁦1⁩ على عداد كل حرف"
+    ],
+    "hint": "⁦count.get(ch, 0)⁩ ترجع ⁦0⁩ إذا الحرف مو موجود.",
+    "solution": "count = {}\nfor ch in \"banana\":\n    count[ch] = count.get(ch, 0) + 1\nprint(count)",
+    "output": "{'b': 1, 'a': 3, 'n': 2}",
+    "id": "M110-e2"
+   },
+   {
+    "title": "⁦FizzBuzz⁩",
+    "lang": "python",
+    "task": "من ⁦1⁩ إلى ⁦15⁩: مضاعفات ⁦3⁩ اطبع ⁦Fizz⁩، ومضاعفات ⁦5⁩ اطبع ⁦Buzz⁩، ومضاعفات الاثنين ⁦FizzBuzz⁩. اطبعهم بسطر واحد.",
+    "steps": [
+     "ابدأ بفحص ⁦15⁩ أول",
+     "بعدها ⁦3⁩ وبعدها ⁦5⁩",
+     "غير جذي اطبع الرقم"
+    ],
+    "hint": "إذا فحصت ⁦3⁩ قبل ⁦15⁩ ما راح توصل لـ ⁦FizzBuzz⁩.",
+    "solution": "out = []\nfor i in range(1, 16):\n    if i % 15 == 0:\n        out.append(\"FizzBuzz\")\n    elif i % 3 == 0:\n        out.append(\"Fizz\")\n    elif i % 5 == 0:\n        out.append(\"Buzz\")\n    else:\n        out.append(str(i))\nprint(\" \".join(out))",
+    "output": "1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz",
+    "id": "M110-e3"
+   },
+   {
+    "title": "هل العدد أولي؟",
+    "lang": "python",
+    "task": "اكتب دالة ⁦is_prime⁩، واطبع كل الأعداد الأولية تحت ⁦20⁩.",
+    "steps": [
+     "أي رقم أقل من ⁦2⁩ مو أولي",
+     "جرب القسمة من ⁦2⁩ إلى جذر الرقم",
+     "إذا انقسم، ارجع ⁦False⁩"
+    ],
+    "hint": "ما تحتاج تجرب أكبر من الجذر.",
+    "solution": "def is_prime(n):\n    if n < 2:\n        return False\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += 1\n    return True\n\nprint([n for n in range(20) if is_prime(n)])",
+    "output": "[2, 3, 5, 7, 11, 13, 17, 19]",
+    "id": "M110-e4"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦W3Schools⁩⁩ بايثون",
+    "note": "تمارين قصيرة مرتبة حسب الموضوع",
+    "url": "https://www.w3schools.com/python/python_exercises.asp"
+   },
+   {
+    "name": "⁦⁦⁦⁦⁦Python Tutor⁩⁩⁩⁩⁩",
+    "note": "يوريك الكود يشتغل خطوة بخطوة",
+    "url": "https://pythontutor.com/"
+   }
+  ]
+ },
+ {
+  "code": "MT131",
+  "name": "الرياضيات المتقطعة",
+  "en": "Discrete Mathematics",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 24,
+  "stage": 2,
+  "level": "صعبة",
+  "icon": "point.3.connected.trianglepath.dotted",
+  "about": "المنطق والمجموعات والبراهين والعد والرسوم. هذي رياضيات الكمبيوتر الحقيقية، ومطلوبة قبل ⁦M269⁩.",
+  "prereq": [],
+  "prereqNote": "اسأل المرشد عن المتطلب السابق",
+  "videos": [
+   {
+    "title": "شرح ⁦MT131⁩ محدّث",
+    "channel": "⁦Hipper (⁩د. سهى الشيخ)",
+    "count": 12,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=E_uQksq5hUU&list=PLUQ79Lr0zjCSLf6TDl_G36pk7Vz_5aFNv",
+    "id": "MT131-v1"
+   },
+   {
+    "title": "⁦MT131⁩ كامل مع حل أسئلة",
+    "channel": "⁦UNI Lectures (⁩د. خالد خشان)",
+    "count": 12,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=2ak7sh3y3FE&list=PLAd8vF3r0FU30-6gPnjaJDS1EOUxSMRMR",
+    "id": "MT131-v2"
+   },
+   {
+    "title": "الرياضيات المتقطعة من الصفر",
+    "channel": "⁦Dr. Ahmed Hagag⁩",
+    "count": 60,
+    "tag": "تأسيس",
+    "url": "https://www.youtube.com/watch?v=eFDzhn1Inc4&list=PLxIvc-MGOs6gZlMVYOOEtUHJmfUquCjwz",
+    "id": "MT131-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "المنطق",
+    "body": "القضية جملة صح أو خطأ. الاقتران ∧ يعني الاثنين صح، والفصل ∨ يعني واحد على الأقل، و¬ يعني النفي.",
+    "code": "p → q  خطأ بحالة وحدة:\np صح و q خطأ",
+    "id": "MT131-l1"
+   },
+   {
+    "title": "قانون دي مورغان",
+    "body": "نفي (و) يصير (أو) مع نفي الطرفين، والعكس.",
+    "code": "¬(p ∧ q) ≡ ¬p ∨ ¬q\n¬(p ∨ q) ≡ ¬p ∧ ¬q",
+    "id": "MT131-l2"
+   },
+   {
+    "title": "المجموعات",
+    "body": "الاتحاد ∪ يجمع الكل، والتقاطع ∩ المشترك بس. مجموعة فيها ⁦n⁩ عنصر لها ⁦2ⁿ⁩ مجموعة جزئية.",
+    "code": "A={1,2}  B={2,3}\nA ∪ B = {1,2,3}\nA ∩ B = {2}",
+    "id": "MT131-l3"
+   },
+   {
+    "title": "البرهان بالاستقراء",
+    "body": "⁦1⁩) اثبتها لأول رقم. ⁦2⁩) افرضها صح عند ⁦k. 3⁩) اثبتها عند ⁦k+1⁩.",
+    "code": "1+2+...+n = n(n+1)/2",
+    "id": "MT131-l4"
+   },
+   {
+    "title": "العد",
+    "body": "التباديل يهمها الترتيب، والتوافيق ما يهمها.",
+    "code": "P(5,2) = 20\nC(5,2) = 10",
+    "id": "MT131-l5"
+   },
+   {
+    "title": "الرسوم والأشجار",
+    "body": "الرسم رؤوس وحواف. والشجرة رسم متصل بدون دورات، وحوافها ⁦n-1⁩.",
+    "code": "مجموع الدرجات = 2 × عدد الحواف",
+    "id": "MT131-l6"
+   }
+  ],
+  "questions": [
+   {
+    "q": "متى تكون ⁦p → q⁩ خطأ؟",
+    "options": [
+     "إذا ⁦p⁩ صح و ⁦q⁩ خطأ",
+     "إذا ⁦p⁩ خطأ و ⁦q⁩ صح",
+     "إذا الاثنين خطأ",
+     "إذا الاثنين صح"
+    ],
+    "why": "الوعد انكسر: الشرط تحقق والنتيجة لا.",
+    "id": "MT131-q1"
+   },
+   {
+    "q": "⁦¬(p ∧ q)⁩ تكافئ:",
+    "options": [
+     "⁦¬p ∨ ¬q⁩",
+     "⁦¬p ∧ ¬q⁩",
+     "⁦p ∨ q⁩",
+     "⁦¬p → q⁩"
+    ],
+    "why": "قانون دي مورغان.",
+    "id": "MT131-q2"
+   },
+   {
+    "q": "كم مجموعة جزئية لمجموعة فيها ⁦4⁩ عناصر؟",
+    "options": [
+     "⁦16⁩",
+     "⁦8⁩",
+     "⁦4⁩",
+     "⁦24⁩"
+    ],
+    "why": "⁦2⁴ = 16.⁩",
+    "id": "MT131-q3"
+   },
+   {
+    "q": "⁦A={1,2,3}⁩ و ⁦B={3,4}. A ∩ B⁩ تساوي:",
+    "options": [
+     "⁦{3}⁩",
+     "⁦{1,2,3,4}⁩",
+     "⁦{1,2}⁩",
+     "⁦{4}⁩"
+    ],
+    "why": "العنصر المشترك فقط.",
+    "id": "MT131-q4"
+   },
+   {
+    "q": "عكس العبارة المكافئ ⁦(contrapositive)⁩ لـ ⁦p → q⁩ هو:",
+    "options": [
+     "⁦¬q → ¬p⁩",
+     "⁦q → p⁩",
+     "⁦¬p → ¬q⁩",
+     "⁦p → ¬q⁩"
+    ],
+    "why": "هو الوحيد اللي يكافئ الأصل.",
+    "id": "MT131-q5"
+   },
+   {
+    "q": "كم طريقة نختار ⁦2⁩ من ⁦5⁩ بدون ترتيب؟",
+    "options": [
+     "⁦10⁩",
+     "⁦20⁩",
+     "⁦25⁩",
+     "⁦7⁩"
+    ],
+    "why": "⁦C(5,2) = 5×4/2 = 10.⁩",
+    "id": "MT131-q6"
+   },
+   {
+    "q": "كم ناتج ⁦17 mod 5⁩ ؟",
+    "options": [
+     "⁦2⁩",
+     "⁦3⁩",
+     "⁦5⁩",
+     "⁦12⁩"
+    ],
+    "why": "⁦17 = 5×3 + 2.⁩",
+    "id": "MT131-q7"
+   },
+   {
+    "q": "شجرة فيها ⁦8⁩ رؤوس، كم حافة لها؟",
+    "options": [
+     "⁦7⁩",
+     "⁦8⁩",
+     "⁦9⁩",
+     "⁦16⁩"
+    ],
+    "why": "الشجرة حوافها ⁦n-1⁩.",
+    "id": "MT131-q8"
+   },
+   {
+    "q": "رسم فيه ⁦6⁩ حواف، مجموع درجات رؤوسه:",
+    "options": [
+     "⁦12⁩",
+     "⁦6⁩",
+     "⁦3⁩",
+     "⁦36⁩"
+    ],
+    "why": "كل حافة تنحسب مرتين.",
+    "id": "MT131-q9"
+   },
+   {
+    "q": "أول خطوة بالاستقراء الرياضي:",
+    "options": [
+     "إثبات الحالة الأساسية",
+     "فرض صحة العبارة عند ⁦k⁩",
+     "إثباتها عند ⁦k+1⁩",
+     "إيجاد مثال مضاد"
+    ],
+    "why": "لازم تبدأ من أول رقم.",
+    "id": "MT131-q10"
+   },
+   {
+    "q": "الدالة المتباينة ⁦(one-to-one)⁩ يعني:",
+    "options": [
+     "ما في مدخلين لهم نفس المخرج",
+     "كل عنصر بالمدى له مدخل",
+     "كل المدخلات لها نفس المخرج",
+     "المجال يساوي المدى"
+    ],
+    "why": "كل مخرج يجي من مدخل واحد كحد أقصى.",
+    "id": "MT131-q11"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "جدول الصدق بالبايثون",
+    "lang": "python",
+    "task": "اطبع جدول الصدق لـ ⁦p → q⁩.",
+    "steps": [
+     "لف على ⁦True⁩ و ⁦False⁩ لـ ⁦p⁩",
+     "ولـ ⁦q⁩ جواها",
+     "⁦p → q⁩ تساوي ⁦(not p) or q⁩"
+    ],
+    "hint": "تذكر: خطأ بحالة وحدة فقط.",
+    "solution": "for p in (True, False):\n    for q in (True, False):\n        print(p, q, (not p) or q)",
+    "output": "True True True\nTrue False False\nFalse True True\nFalse False True",
+    "id": "MT131-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦⁦⁦⁦Python Tutor⁩⁩⁩⁩⁩",
+    "note": "يوريك الكود يشتغل خطوة بخطوة",
+    "url": "https://pythontutor.com/"
+   },
+   {
+    "name": "⁦⁦VisuAlgo⁩⁩",
+    "note": "شوف الخوارزميات بالحركة",
+    "url": "https://visualgo.net/en"
+   }
+  ]
+ },
+ {
+  "code": "M251",
+  "name": "البرمجة الشيئية بجافا",
+  "en": "Object-Oriented Programming",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 47,
+  "stage": 3,
+  "level": "صعبة",
+  "icon": "cube.transparent",
+  "about": "تبني برامجك من كائنات: كلاسات، وراثة، واجهات واستثناءات. نفس الفكرة اللي تنبني فيها تطبيقات الآيفون.",
+  "prereq": [
+   "TM105"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "شرح ⁦M251⁩ بالعربي",
+    "channel": "بلال شهابات",
+    "count": 13,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=-ZJKWRfWcu0&list=PLGsUcwQtjt4pb9dktp2HMnbvHfnsXJREv",
+    "id": "M251-v1"
+   },
+   {
+    "title": "شرح ⁦M251⁩ كامل",
+    "channel": "أيمن متولي",
+    "count": 26,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=Ku7x5oc9cHM&list=PLypVrIK5pYz3UeDKF3iSvKFpmSSQgIZwA",
+    "id": "M251-v2"
+   },
+   {
+    "title": "البرمجة الشيئية بجافا من الصفر",
+    "channel": "عادل نسيم",
+    "count": 0,
+    "tag": "تأسيس",
+    "url": "https://www.youtube.com/playlist?list=PLCInYL3l2AagY7fFlhCrjpLiIFybW3yQv",
+    "id": "M251-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "الكلاس والكائن",
+    "body": "الكلاس مخطط، والكائن نسخة حقيقية منه.",
+    "code": "class Car {\n  String model;\n  void start() { System.out.println(\"Go\"); }\n}\nCar c = new Car();",
+    "id": "M251-l1"
+   },
+   {
+    "title": "الباني ⁦Constructor⁩",
+    "body": "دالة تشتغل أول ما تنشئ الكائن، واسمها نفس اسم الكلاس وبدون نوع إرجاع.",
+    "code": "class Car {\n  String model;\n  Car(String m) { this.model = m; }\n}",
+    "id": "M251-l2"
+   },
+   {
+    "title": "التغليف",
+    "body": "خل المتغيرات ⁦private⁩، وتحكم فيها بـ ⁦getter⁩ و ⁦setter⁩.",
+    "code": "private double balance;\npublic double getBalance() { return balance; }",
+    "id": "M251-l3"
+   },
+   {
+    "title": "الوراثة",
+    "body": "⁦extends⁩ تخلي كلاس ياخذ صفات كلاس ثاني، و⁦super⁩ تنادي باني الأب.",
+    "code": "class Dog extends Animal {\n  Dog(String n) { super(n); }\n}",
+    "id": "M251-l4"
+   },
+   {
+    "title": "تعدد الأشكال",
+    "body": "متغير من نوع الأب يشيل كائن من الابن، والدالة اللي تشتغل هي دالة الابن.",
+    "code": "Animal a = new Dog(\"Rex\");\na.sound();  // Woof",
+    "id": "M251-l5"
+   },
+   {
+    "title": "⁦abstract⁩ و ⁦interface⁩",
+    "body": "⁦abstract⁩ ما تنشئ منها كائن. والواجهة عقد: أي كلاس يطبقها لازم يكتب دوالها.",
+    "code": "interface Shape { double area(); }",
+    "id": "M251-l6"
+   },
+   {
+    "title": "الاستثناءات",
+    "body": "⁦try⁩ تجرب، و⁦catch⁩ تمسك الخطأ، و⁦finally⁩ تشتغل بكل الأحوال.",
+    "code": "try {\n  int x = 5 / 0;\n} catch (ArithmeticException e) {\n  System.out.println(\"Error\");\n}",
+    "id": "M251-l7"
+   }
+  ],
+  "questions": [
+   {
+    "q": "شنو العلاقة بين الكلاس والكائن؟",
+    "options": [
+     "الكلاس مخطط والكائن نسخة منه",
+     "الكائن مخطط والكلاس نسخة منه",
+     "الاثنين نفس الشي",
+     "الكلاس دالة داخل الكائن"
+    ],
+    "why": "من كلاس واحد تنشئ كائنات كثيرة.",
+    "id": "M251-q1"
+   },
+   {
+    "q": "الكلمة اللي تنشئ كائن جديد:",
+    "options": [
+     "⁦new⁩",
+     "⁦create⁩",
+     "⁦this⁩",
+     "⁦class⁩"
+    ],
+    "why": "مثال: ⁦new Car()⁩",
+    "id": "M251-q2"
+   },
+   {
+    "q": "⁦private⁩ تعني إن العضو:",
+    "options": [
+     "ينشاف داخل نفس الكلاس فقط",
+     "ينشاف من كل مكان",
+     "ينشاف داخل نفس الباكج",
+     "ينشاف بالكلاسات الوارثة"
+    ],
+    "why": "وهذا أساس التغليف.",
+    "id": "M251-q3"
+   },
+   {
+    "q": "الكلمة المستخدمة للوراثة من كلاس:",
+    "options": [
+     "⁦extends⁩",
+     "⁦implements⁩",
+     "⁦inherits⁩",
+     "⁦super⁩"
+    ],
+    "why": "⁦implements⁩ للواجهات.",
+    "id": "M251-q4"
+   },
+   {
+    "q": "⁦super()⁩ تنادي:",
+    "options": [
+     "باني الكلاس الأب",
+     "باني نفس الكلاس",
+     "دالة ⁦main⁩",
+     "الكلاس الابن"
+    ],
+    "why": "ولازم تكون أول سطر بالباني.",
+    "id": "M251-q5"
+   },
+   {
+    "q": "⁦Overriding⁩ يعني:",
+    "options": [
+     "الابن يعيد كتابة دالة الأب بنفس التوقيع",
+     "دالتين بنفس الاسم ومدخلات مختلفة",
+     "حذف دالة الأب نهائياً",
+     "استدعاء الدالة أكثر من مرة"
+    ],
+    "why": "أما المدخلات المختلفة فهي ⁦Overloading⁩.",
+    "id": "M251-q6"
+   },
+   {
+    "q": "كلاس ⁦abstract⁩:",
+    "options": [
+     "ما تقدر تنشئ منه كائن مباشرة",
+     "ما تقدر ترث منه",
+     "لازم كل دواله تكون فاضية",
+     "ما يقبل متغيرات"
+    ],
+    "why": "لازم ترث منه أول.",
+    "id": "M251-q7"
+   },
+   {
+    "q": "كم كلاس يقدر الكلاس يرث منه مباشرة بجافا؟",
+    "options": [
+     "واحد",
+     "اثنين",
+     "بلا حد",
+     "ولا واحد"
+    ],
+    "why": "بس يقدر يطبق أكثر من واجهة.",
+    "id": "M251-q8"
+   },
+   {
+    "q": "بلوك ⁦finally⁩:",
+    "options": [
+     "يشتغل صار خطأ أو ما صار",
+     "يشتغل إذا صار خطأ فقط",
+     "يشتغل إذا ما صار خطأ فقط",
+     "يوقف البرنامج"
+    ],
+    "why": "نستخدمه لإغلاق الملفات مثلاً.",
+    "id": "M251-q9"
+   },
+   {
+    "q": "عضو ⁦static⁩:",
+    "options": [
+     "تابع للكلاس نفسه",
+     "تابع لكل كائن بروحه",
+     "ما تتغير قيمته أبداً",
+     "ينشاف من نفس الدالة فقط"
+    ],
+    "why": "كل الكائنات تتشارك فيه.",
+    "id": "M251-q10"
+   },
+   {
+    "q": "⁦ArrayList⁩ تختلف عن المصفوفة إنها:",
+    "options": [
+     "تكبر وتصغر",
+     "أسرع بكل العمليات",
+     "تقبل الأرقام فقط",
+     "ما تسمح بالتكرار"
+    ],
+    "why": "المصفوفة حجمها ثابت.",
+    "id": "M251-q11"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "كلاس طالب",
+    "lang": "java",
+    "task": "اكتب كلاس ⁦Student⁩ فيه اسم ودرجة، ودالة ⁦passed⁩ ترجع ⁦true⁩ إذا الدرجة ⁦60⁩ أو أكثر.",
+    "steps": [
+     "عرّف المتغيرات ⁦private⁩",
+     "اكتب الباني",
+     "اكتب ⁦passed⁩",
+     "أنشئ طالب وجربه"
+    ],
+    "hint": "⁦passed⁩ ترجع مقارنة مباشرة: ⁦return grade >= 60;⁩",
+    "solution": "class Student {\n  private String name;\n  private int grade;\n  Student(String name, int grade) {\n    this.name = name;\n    this.grade = grade;\n  }\n  boolean passed() { return grade >= 60; }\n  String getName() { return name; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Student s = new Student(\"Ali\", 72);\n    System.out.println(s.getName() + \" \" + s.passed());\n  }\n}",
+    "output": "Ali true",
+    "id": "M251-e1"
+   },
+   {
+    "title": "أشكال وواجهة",
+    "lang": "java",
+    "task": "واجهة ⁦Shape⁩ فيها ⁦area⁩. طبّقها بـ ⁦Square⁩ و ⁦Rect⁩، واطبع مساحة مربع ⁦4⁩ ومستطيل ⁦3×5⁩.",
+    "steps": [
+     "اكتب الواجهة",
+     "اكتب الكلاسين مع ⁦implements⁩",
+     "حطهم بمصفوفة ⁦Shape⁩ ولف عليهم"
+    ],
+    "hint": "المصفوفة من نوع ⁦Shape⁩ تشيل الاثنين، وهذا هو تعدد الأشكال.",
+    "solution": "interface Shape { int area(); }\nclass Square implements Shape {\n  int s;\n  Square(int s) { this.s = s; }\n  public int area() { return s * s; }\n}\nclass Rect implements Shape {\n  int w, h;\n  Rect(int w, int h) { this.w = w; this.h = h; }\n  public int area() { return w * h; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Shape[] all = { new Square(4), new Rect(3, 5) };\n    for (Shape x : all) System.out.println(x.area());\n  }\n}",
+    "output": "16\n15",
+    "id": "M251-e2"
+   },
+   {
+    "title": "حساب بنكي آمن",
+    "lang": "java",
+    "task": "كلاس ⁦Account⁩ يرفض السحب إذا الرصيد ما يكفي ويرمي استثناء. جرب تسحب ⁦80⁩ من ⁦50⁩.",
+    "steps": [
+     "خل الرصيد ⁦private⁩",
+     "بدالة ⁦withdraw⁩ افحص المبلغ",
+     "ارمي ⁦IllegalArgumentException⁩",
+     "امسكه بـ ⁦catch⁩ واطبع رسالته"
+    ],
+    "hint": "⁦throw new IllegalArgumentException(\"...\")⁩",
+    "solution": "class Account {\n  private int balance;\n  Account(int b) { balance = b; }\n  void withdraw(int x) {\n    if (x > balance) throw new IllegalArgumentException(\"Not enough\");\n    balance -= x;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Account a = new Account(50);\n    try {\n      a.withdraw(80);\n    } catch (IllegalArgumentException e) {\n      System.out.println(e.getMessage());\n    }\n  }\n}",
+    "output": "Not enough",
+    "id": "M251-e3"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦W3Schools⁩⁩ جافا",
+    "note": "تمارين جافا من الصفر",
+    "url": "https://www.w3schools.com/java/java_exercises.asp"
+   },
+   {
+    "name": "⁦⁦CodingBat⁩⁩ جافا",
+    "note": "مسائل صغيرة ويصححها لك فوراً",
+    "url": "https://codingbat.com/java"
+   },
+   {
+    "name": "⁦⁦OnlineGDB⁩⁩ جافا",
+    "note": "شغّل كود جافا من الآيفون",
+    "url": "https://www.onlinegdb.com/online_java_compiler"
+   }
+  ]
+ },
+ {
+  "code": "TM112",
+  "name": "مقدمة في الحوسبة وتقنية المعلومات ⁦(II)⁩",
+  "en": "Computing and IT 2",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 13,
+  "stage": 3,
+  "level": "متوسطة",
+  "icon": "desktopcomputer",
+  "about": "تكملة البايثون مع معمارية الكمبيوتر والسحابة والشبكات اللاسلكية وأمن المعلومات.",
+  "prereq": [
+   "M110"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "⁦TM112⁩ المنهج الجديد",
+    "channel": "محمد تمّام",
+    "count": 17,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=rqo8kUmEFeI&list=PLWzHi5gXsmk4",
+    "id": "TM112-v1"
+   },
+   {
+    "title": "شرح ⁦TM112⁩",
+    "channel": "أيمن متولي",
+    "count": 15,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=R_2EIzt1ZnE&list=PLypVrIK5pYz3e5rK3vpREBZWkIGcvFQaL",
+    "id": "TM112-v2"
+   },
+   {
+    "title": "⁦TM112⁩ أسبوع بأسبوع",
+    "channel": "⁦AOU courses⁩",
+    "count": 12,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=DDD-qB4x00U&list=PLcR0DY7tndFplEHwuIbsvctoy6HdH6_bh",
+    "id": "TM112-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "داخل الكمبيوتر",
+    "body": "المعالج ⁦CPU⁩ ينفذ الأوامر، و⁦RAM⁩ ذاكرة مؤقتة تنمسح إذا طفى الجهاز، والتخزين دائم.",
+    "code": "Fetch → Decode → Execute",
+    "id": "TM112-l1"
+   },
+   {
+    "title": "الحوسبة السحابية",
+    "body": "تستأجر موارد عبر الإنترنت: ⁦IaaS⁩ أجهزة، ⁦PaaS⁩ بيئة تطوير، ⁦SaaS⁩ برنامج جاهز.",
+    "code": "SaaS: Gmail\nIaaS: Virtual Machine",
+    "id": "TM112-l2"
+   },
+   {
+    "title": "اللاسلكي وتحديد الموقع",
+    "body": "⁦GPS⁩ يحسب موقعك من توقيت إشارات ⁦4⁩ أقمار أو أكثر. و⁦Wi-Fi⁩ للمسافات القريبة.",
+    "code": "",
+    "id": "TM112-l3"
+   },
+   {
+    "title": "أمن المعلومات",
+    "body": "مثلث ⁦CIA⁩: السرية، السلامة، والتوفر. التشفير يحمي السرية والـ ⁦hash⁩ يكشف التعديل.",
+    "code": "Confidentiality\nIntegrity\nAvailability",
+    "id": "TM112-l4"
+   },
+   {
+    "title": "تقسيم المشكلة",
+    "body": "قسّم البرنامج لدوال صغيرة، وكل دالة تسوي شي واحد بس.",
+    "code": "def read_data(): ...\ndef process(data): ...\ndef show(result): ...",
+    "id": "TM112-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "أي ذاكرة تنمسح إذا طفى الجهاز؟",
+    "options": [
+     "⁦RAM⁩",
+     "⁦SSD⁩",
+     "⁦ROM⁩",
+     "القرص الصلب"
+    ],
+    "why": "⁦RAM⁩ ذاكرة متطايرة.",
+    "id": "TM112-q1"
+   },
+   {
+    "q": "الترتيب الصحيح لدورة المعالج:",
+    "options": [
+     "⁦Fetch⁩ ثم ⁦Decode⁩ ثم ⁦Execute⁩",
+     "⁦Decode⁩ ثم ⁦Fetch⁩ ثم ⁦Execute⁩",
+     "⁦Execute⁩ ثم ⁦Fetch⁩ ثم ⁦Decode⁩",
+     "⁦Fetch⁩ ثم ⁦Execute⁩ ثم ⁦Decode⁩"
+    ],
+    "why": "يجلب الأمر، يفهمه، ينفذه.",
+    "id": "TM112-q2"
+   },
+   {
+    "q": "⁦Gmail⁩ مثال على:",
+    "options": [
+     "⁦SaaS⁩",
+     "⁦IaaS⁩",
+     "⁦PaaS⁩",
+     "⁦LAN⁩"
+    ],
+    "why": "برنامج جاهز تستخدمه من المتصفح.",
+    "id": "TM112-q3"
+   },
+   {
+    "q": "كم قمر على الأقل يحتاج ⁦GPS⁩ لموقع ثلاثي الأبعاد؟",
+    "options": [
+     "⁦4⁩",
+     "⁦1⁩",
+     "⁦2⁩",
+     "⁦10⁩"
+    ],
+    "why": "ثلاثة للموقع والرابع لتصحيح الوقت.",
+    "id": "TM112-q4"
+   },
+   {
+    "q": "ضمان إن البيانات ما تعدلت هو:",
+    "options": [
+     "السلامة ⁦Integrity⁩",
+     "السرية ⁦Confidentiality⁩",
+     "التوفر ⁦Availability⁩",
+     "التخزين ⁦Storage⁩"
+    ],
+    "why": "السلامة تعني إنها وصلت بدون تغيير.",
+    "id": "TM112-q5"
+   },
+   {
+    "q": "هجوم يغرق الموقع بالطلبات لين يطيح يضرب:",
+    "options": [
+     "التوفر",
+     "السرية",
+     "السلامة",
+     "الملكية الفكرية"
+    ],
+    "why": "هذا ⁦DoS⁩، والمستخدمين ما يقدرون يدخلون.",
+    "id": "TM112-q6"
+   },
+   {
+    "q": "رسالة مزورة تطلب كلمة السر اسمها:",
+    "options": [
+     "⁦Phishing⁩",
+     "⁦Firewall⁩",
+     "⁦Backup⁩",
+     "⁦Compiler⁩"
+    ],
+    "why": "التصيد يعتمد على خداع الشخص.",
+    "id": "TM112-q7"
+   },
+   {
+    "q": "فايدة تقسيم البرنامج لدوال:",
+    "options": [
+     "أسهل بالقراءة والاختبار",
+     "يصير الكود أطول دايم",
+     "يلغي الحاجة للمتغيرات",
+     "يمنع كل الأخطاء"
+    ],
+    "why": "كل دالة تختبرها بروحها.",
+    "id": "TM112-q8"
+   },
+   {
+    "q": "كم ⁦byte⁩ بالـ ⁦kilobyte⁩ بالنظام العشري؟",
+    "options": [
+     "⁦1000⁩",
+     "⁦1024⁩",
+     "⁦100⁩",
+     "⁦8⁩"
+    ],
+    "why": "⁦KB = 1000⁩، أما ⁦KiB = 1024⁩.",
+    "id": "TM112-q9"
+   },
+   {
+    "q": "المصادقة الثنائية تعني:",
+    "options": [
+     "كلمة سر مع إثبات ثاني",
+     "كلمتين سر متشابهتين",
+     "حسابين لنفس الشخص",
+     "تغيير كلمة السر مرتين"
+    ],
+    "why": "شي تعرفه وشي تملكه.",
+    "id": "TM112-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "فاحص كلمة السر",
+    "lang": "python",
+    "task": "اكتب دالة ⁦strong⁩ ترجع ⁦True⁩ إذا الكلمة ⁦8⁩ أحرف أو أكثر وفيها رقم وحرف كبير. جربها على ⁦Kuwait2026⁩ وعلى ⁦hello⁩.",
+    "steps": [
+     "افحص الطول",
+     "افحص وجود رقم بـ ⁦any⁩",
+     "افحص حرف كبير",
+     "اربطهم بـ ⁦and⁩"
+    ],
+    "hint": "⁦any(c.isdigit() for c in p)⁩",
+    "solution": "def strong(p):\n    return (len(p) >= 8\n            and any(c.isdigit() for c in p)\n            and any(c.isupper() for c in p))\n\nprint(strong(\"Kuwait2026\"), strong(\"hello\"))",
+    "output": "True False",
+    "id": "TM112-e1"
+   },
+   {
+    "title": "تشفير قيصر",
+    "lang": "python",
+    "task": "حرّك كل حرف ⁦3⁩ خانات بكلمة ⁦hello⁩.",
+    "steps": [
+     "⁦ord⁩ يحول الحرف لرقم",
+     "زيد ⁦3⁩ وخذ الباقي على ⁦26⁩",
+     "⁦chr⁩ يرجعه حرف"
+    ],
+    "hint": "⁦(ord(c) - 97 + 3) % 26 + 97⁩",
+    "solution": "def caesar(text, k):\n    return \"\".join(chr((ord(c) - 97 + k) % 26 + 97) for c in text)\n\nprint(caesar(\"hello\", 3))",
+    "output": "khoor",
+    "id": "TM112-e2"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦W3Schools⁩⁩ بايثون",
+    "note": "تمارين قصيرة مرتبة حسب الموضوع",
+    "url": "https://www.w3schools.com/python/python_exercises.asp"
+   },
+   {
+    "name": "⁦⁦⁦⁦⁦Python Tutor⁩⁩⁩⁩⁩",
+    "note": "يوريك الكود يشتغل خطوة بخطوة",
+    "url": "https://pythontutor.com/"
+   }
+  ]
+ },
+ {
+  "code": "M269",
+  "name": "الخوارزميات وهياكل البيانات والحاسوبية",
+  "en": "Algorithms & Data Structures",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 19,
+  "stage": 4,
+  "level": "الأصعب",
+  "icon": "square.stack.3d.up",
+  "about": "أهم مادة بالتخصص، ومنها تجي أسئلة مقابلات الشغل. لغتها بايثون.",
+  "prereq": [
+   "M110",
+   "MT131"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "محاضرات ⁦M269⁩",
+    "channel": "مبادرة رفاد (أ. نهى يحيى)",
+    "count": 20,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=mCaWw8yA06Y&list=PLAPXoy_nri4A",
+    "id": "M269-v1"
+   },
+   {
+    "title": "⁦M269⁩ محاضرات كاملة",
+    "channel": "⁦AOU courses⁩",
+    "count": 20,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=RRHmAkIqHls&list=PLcR0DY7tndFodMZwwjNAQQn0VVrAjjdZd",
+    "id": "M269-v2"
+   },
+   {
+    "title": "الخوارزميات وحل المشاكل",
+    "channel": "⁦Programming Advices⁩",
+    "count": 50,
+    "tag": "تأسيس",
+    "url": "https://www.youtube.com/watch?v=1w_YxCT1Maw&list=PL3X--QIIK-OEUIwbQU79V76RHelBUQKiz",
+    "id": "M269-v3"
+   },
+   {
+    "title": "مراجعة نهائية ⁦M269⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 24,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=Pd4AyO316f4&list=PLIeHuzPQUswk",
+    "id": "M269-v4"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "⁦Big-O⁩",
+    "body": "يقيس شلون يزيد وقت الخوارزمية إذا كبرت البيانات، مو الوقت بالثواني.",
+    "code": "O(1) < O(log n) < O(n)\n< O(n log n) < O(n²) < O(2ⁿ)",
+    "id": "M269-l1"
+   },
+   {
+    "title": "المكدس والطابور",
+    "body": "المكدس ⁦Stack⁩: آخر من يدخل أول من يطلع. الطابور ⁦Queue⁩: أول من يدخل أول من يطلع.",
+    "code": "s = []\ns.append(1); s.append(2)\ns.pop()   # 2",
+    "id": "M269-l2"
+   },
+   {
+    "title": "البحث",
+    "body": "البحث الخطي يفحص الكل. والثنائي يقسم النص كل مرة، بس لازم القائمة تكون مرتبة.",
+    "code": "Linear: O(n)\nBinary: O(log n)",
+    "id": "M269-l3"
+   },
+   {
+    "title": "الترتيب",
+    "body": "⁦Selection⁩ و⁦Insertion⁩ بطيئين ⁦O(n²)⁩، و⁦Merge⁩ دايم ⁦O(n log n)⁩.",
+    "code": "",
+    "id": "M269-l4"
+   },
+   {
+    "title": "الاستدعاء الذاتي",
+    "body": "دالة تنادي نفسها على مشكلة أصغر. لازم حالة أساسية توقفها.",
+    "code": "def fact(n):\n    if n == 0:\n        return 1\n    return n * fact(n-1)",
+    "id": "M269-l5"
+   },
+   {
+    "title": "الأشجار والهاش",
+    "body": "شجرة البحث الثنائية: الأصغر يسار والأكبر يمين. وجدول الهاش يوصل للقيمة بمتوسط ⁦O(1)⁩.",
+    "code": "",
+    "id": "M269-l6"
+   },
+   {
+    "title": "الرسوم",
+    "body": "⁦BFS⁩ يمشي طبقة طبقة بطابور، و⁦DFS⁩ ينزل للآخر بمكدس. و⁦Dijkstra⁩ لأقصر طريق بأوزان غير سالبة.",
+    "code": "",
+    "id": "M269-l7"
+   },
+   {
+    "title": "حدود الحوسبة",
+    "body": "في مشاكل ما لها خوارزمية تحلها أبداً، مثل مشكلة التوقف ⁦Halting Problem⁩.",
+    "code": "",
+    "id": "M269-l8"
+   }
+  ],
+  "questions": [
+   {
+    "q": "تعقيد البحث الثنائي:",
+    "options": [
+     "⁦O(log n)⁩",
+     "⁦O(n)⁩",
+     "⁦O(n²)⁩",
+     "⁦O(1)⁩"
+    ],
+    "why": "كل خطوة تقسم المجال للنص.",
+    "id": "M269-q1"
+   },
+   {
+    "q": "شرط البحث الثنائي:",
+    "options": [
+     "القائمة مرتبة",
+     "القائمة فيها أرقام فقط",
+     "عدد العناصر زوجي",
+     "العناصر ما تتكرر"
+    ],
+    "why": "بدون ترتيب ما تعرف أي نص تحذف.",
+    "id": "M269-q2"
+   },
+   {
+    "q": "المكدس ⁦Stack⁩ يشتغل بمبدأ:",
+    "options": [
+     "⁦LIFO⁩",
+     "⁦FIFO⁩",
+     "عشوائي",
+     "حسب الأولوية"
+    ],
+    "why": "آخر من يدخل أول من يطلع.",
+    "id": "M269-q3"
+   },
+   {
+    "q": "زر التراجع ⁦Undo⁩ ينبني عادة بـ:",
+    "options": [
+     "⁦Stack⁩",
+     "⁦Queue⁩",
+     "⁦Graph⁩",
+     "⁦Hash table⁩"
+    ],
+    "why": "آخر عملية أول وحدة ترجع.",
+    "id": "M269-q4"
+   },
+   {
+    "q": "تعقيد ⁦Merge Sort⁩ بأسوأ حالة:",
+    "options": [
+     "⁦O(n log n)⁩",
+     "⁦O(n²)⁩",
+     "⁦O(n)⁩",
+     "⁦O(log n)⁩"
+    ],
+    "why": "⁦log n⁩ مستوى، وكل مستوى ⁦n⁩ عملية.",
+    "id": "M269-q5"
+   },
+   {
+    "q": "شنو يصير لدالة ⁦recursion⁩ بدون حالة أساسية؟",
+    "options": [
+     "ما توقف لين يطلع خطأ",
+     "ترجع صفر",
+     "تشتغل مرة وحدة",
+     "تصير أسرع"
+    ],
+    "why": "تعبّي مكدس الاستدعاءات.",
+    "id": "M269-q6"
+   },
+   {
+    "q": "متوسط وقت البحث بجدول الهاش:",
+    "options": [
+     "⁦O(1)⁩",
+     "⁦O(n)⁩",
+     "⁦O(log n)⁩",
+     "⁦O(n log n)⁩"
+    ],
+    "why": "دالة الهاش توديك للمكان مباشرة.",
+    "id": "M269-q7"
+   },
+   {
+    "q": "بشجرة البحث الثنائية، العناصر الأصغر من الجذر:",
+    "options": [
+     "بالجهة اليسار",
+     "بالجهة اليمين",
+     "بأي جهة",
+     "بآخر مستوى فقط"
+    ],
+    "why": "هذا تعريفها.",
+    "id": "M269-q8"
+   },
+   {
+    "q": "⁦BFS⁩ يستخدم:",
+    "options": [
+     "⁦Queue⁩",
+     "⁦Stack⁩",
+     "⁦Heap⁩",
+     "⁦Array⁩ ثابت"
+    ],
+    "why": "عشان يخلص كل طبقة قبل اللي بعدها.",
+    "id": "M269-q9"
+   },
+   {
+    "q": "حلقتين متداخلتين كل وحدة ⁦n⁩ مرة تعقيدهم:",
+    "options": [
+     "⁦O(n²)⁩",
+     "⁦O(2n)⁩",
+     "⁦O(n)⁩",
+     "⁦O(log n)⁩"
+    ],
+    "why": "⁦n × n.⁩",
+    "id": "M269-q10"
+   },
+   {
+    "q": "⁦Dijkstra⁩ ما تنفع إذا الرسم فيه:",
+    "options": [
+     "أوزان سالبة",
+     "دورات",
+     "أكثر من ⁦100⁩ رأس",
+     "حواف باتجاهين"
+    ],
+    "why": "تفترض إن الطريق ما يرخص بعد ما تثبته.",
+    "id": "M269-q11"
+   },
+   {
+    "q": "مشكلة التوقف ⁦Halting Problem⁩:",
+    "options": [
+     "ما لها خوارزمية عامة تحلها",
+     "تنحل بـ ⁦O(n²)⁩",
+     "تنحل بكمبيوتر أسرع",
+     "تنحل للبرامج بلغة بايثون فقط"
+    ],
+    "why": "تورنق أثبت إنها غير قابلة للحل.",
+    "id": "M269-q12"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "بحث ثنائي",
+    "lang": "python",
+    "task": "اكتب ⁦binary_search⁩ ترجع مكان الرقم أو ⁦-1⁩. دوّر على ⁦23⁩ بـ ⁦[4, 8, 15, 16, 23, 42]⁩.",
+    "steps": [
+     "عرّف ⁦low⁩ و ⁦high⁩",
+     "خذ النص ⁦mid⁩",
+     "إذا أصغر روح يمين، وإذا أكبر روح يسار",
+     "كرر لين تلقاه أو تخلص"
+    ],
+    "hint": "الشرط: ⁦while low <= high⁩",
+    "solution": "def binary_search(a, x):\n    low, high = 0, len(a) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if a[mid] == x:\n            return mid\n        if a[mid] < x:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1\n\nprint(binary_search([4, 8, 15, 16, 23, 42], 23))",
+    "output": "4",
+    "id": "M269-e1"
+   },
+   {
+    "title": "الأقواس المتوازنة",
+    "lang": "python",
+    "task": "افحص إذا الأقواس مضبوطة. جرب '([]){}' و '([)]'.",
+    "steps": [
+     "افتح مكدس فاضي",
+     "القوس المفتوح ادفعه",
+     "المسكر طابقه مع آخر واحد",
+     "بالنهاية لازم المكدس فاضي"
+    ],
+    "hint": "استخدم قاموس يربط المسكر بالمفتوح.",
+    "solution": "def balanced(s):\n    pairs = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    stack = []\n    for c in s:\n        if c in \"([{\":\n            stack.append(c)\n        elif c in pairs:\n            if not stack or stack.pop() != pairs[c]:\n                return False\n    return not stack\n\nprint(balanced(\"([]){}\"), balanced(\"([)]\"))",
+    "output": "True False",
+    "id": "M269-e2"
+   },
+   {
+    "title": "⁦Merge Sort⁩",
+    "lang": "python",
+    "task": "اكتب ترتيب الدمج ورتّب ⁦[5, 2, 9, 1, 5, 6]⁩.",
+    "steps": [
+     "إذا القائمة عنصر أو أقل ارجعها",
+     "قسمها نصين ورتب كل نص",
+     "ادمج النصين المرتبين"
+    ],
+    "hint": "بالدمج قارن أول عنصر من كل نص.",
+    "solution": "def merge_sort(a):\n    if len(a) <= 1:\n        return a\n    mid = len(a) // 2\n    left, right = merge_sort(a[:mid]), merge_sort(a[mid:])\n    out, i, j = [], 0, 0\n    while i < len(left) and j < len(right):\n        if left[i] <= right[j]:\n            out.append(left[i]); i += 1\n        else:\n            out.append(right[j]); j += 1\n    return out + left[i:] + right[j:]\n\nprint(merge_sort([5, 2, 9, 1, 5, 6]))",
+    "output": "[1, 2, 5, 5, 6, 9]",
+    "id": "M269-e3"
+   },
+   {
+    "title": "أقصر طريق بـ ⁦BFS⁩",
+    "lang": "python",
+    "task": "عندك رسم. اطبع أقل عدد خطوات من ⁦A⁩ إلى ⁦E⁩.",
+    "steps": [
+     "حط البداية بطابور مع مسافة ⁦0⁩",
+     "طلّع أول واحد",
+     "زيد جيرانه اللي ما انزاروا بمسافة ⁦+1⁩",
+     "وقف إذا وصلت"
+    ],
+    "hint": "استخدم ⁦deque⁩ و ⁦popleft⁩.",
+    "solution": "from collections import deque\ng = {\"A\": [\"B\", \"C\"], \"B\": [\"D\"], \"C\": [\"D\"], \"D\": [\"E\"], \"E\": []}\n\ndef bfs(start, goal):\n    q, seen = deque([(start, 0)]), {start}\n    while q:\n        node, d = q.popleft()\n        if node == goal:\n            return d\n        for n in g[node]:\n            if n not in seen:\n                seen.add(n)\n                q.append((n, d + 1))\n    return -1\n\nprint(bfs(\"A\", \"E\"))",
+    "output": "3",
+    "id": "M269-e4"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦⁦VisuAlgo⁩⁩",
+    "note": "شوف الخوارزميات بالحركة",
+    "url": "https://visualgo.net/en"
+   },
+   {
+    "name": "⁦⁦⁦⁦⁦Python Tutor⁩⁩⁩⁩⁩",
+    "note": "يوريك الكود يشتغل خطوة بخطوة",
+    "url": "https://pythontutor.com/"
+   },
+   {
+    "name": "⁦LeetCode⁩",
+    "note": "ابدأ بمسائل ⁦Easy⁩",
+    "url": "https://leetcode.com/problemset/"
+   }
+  ]
+ },
+ {
+  "code": "MST129",
+  "name": "حساب التفاضل والتكامل التطبيقي",
+  "en": "Applied Calculus",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 23,
+  "stage": 4,
+  "level": "صعبة",
+  "icon": "sum",
+  "about": "المشتقة تقيس سرعة التغير، والتكامل يجمع المساحة. يعتمد كثير على الجبر من ⁦MT101⁩.",
+  "prereq": [],
+  "prereqNote": "يفضّل بعد ⁦MT101⁩",
+  "videos": [
+   {
+    "title": "شرح ⁦MST129⁩",
+    "channel": "⁦Mohamed ERM⁩",
+    "count": 9,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=hqgVllNCNaA&list=PLV-OgY45pHAk",
+    "id": "MST129-v1"
+   },
+   {
+    "title": "⁦MST129⁩ شرح بالتفصيل",
+    "channel": "⁦Information Technology⁩",
+    "count": 56,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=ihWROudi7O8&list=PLsu1ozgUEp6SEwZy-nART4zLcdfgM7U0d",
+    "id": "MST129-v2"
+   },
+   {
+    "title": "⁦MST129⁩ محاضرات",
+    "channel": "د. مفيد أبوموسى",
+    "count": 15,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=TnXW7FZNFko&list=PLGtV_1NmeIwTcTs7slbN71vO0MZWTDqmD",
+    "id": "MST129-v3"
+   },
+   {
+    "title": "مراجعة نهائية ⁦MST129⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 13,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=P81RGNtLr_Y&list=PLDd5C2CGwvpo",
+    "id": "MST129-v4"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "النهاية",
+    "body": "القيمة اللي تقرب لها الدالة إذا قرب ⁦x⁩ من رقم.",
+    "code": "lim (x²-4)/(x-2) = 4   (x→2)",
+    "id": "MST129-l1"
+   },
+   {
+    "title": "قواعد الاشتقاق",
+    "body": "نزّل الأس ونقّص واحد. ومشتقة الثابت صفر.",
+    "code": "(xⁿ)' = n·xⁿ⁻¹\n(eˣ)' = eˣ\n(ln x)' = 1/x",
+    "id": "MST129-l2"
+   },
+   {
+    "title": "الضرب والسلسلة",
+    "body": "قاعدة السلسلة: مشتقة الخارج ضرب مشتقة الداخل.",
+    "code": "(uv)' = u'v + uv'\nf(g(x))' = f'(g(x))·g'(x)",
+    "id": "MST129-l3"
+   },
+   {
+    "title": "القيم العظمى والصغرى",
+    "body": "خل المشتقة صفر، وافحص الثانية: موجبة يعني صغرى، وسالبة يعني عظمى.",
+    "code": "",
+    "id": "MST129-l4"
+   },
+   {
+    "title": "التكامل",
+    "body": "عكس الاشتقاق. لا تنسى الثابت ⁦C⁩ بالتكامل غير المحدود.",
+    "code": "∫xⁿ dx = xⁿ⁺¹/(n+1) + C   (n ≠ -1)",
+    "id": "MST129-l5"
+   },
+   {
+    "title": "المشتقات الجزئية",
+    "body": "تشتق لمتغير وتعتبر الباقي ثوابت.",
+    "code": "f = x²y\n∂f/∂x = 2xy\n∂f/∂y = x²",
+    "id": "MST129-l6"
+   }
+  ],
+  "questions": [
+   {
+    "q": "مشتقة ⁦x³⁩ هي:",
+    "options": [
+     "⁦3x²⁩",
+     "⁦x²⁩",
+     "⁦3x³⁩",
+     "⁦x⁴/4⁩"
+    ],
+    "why": "نزل الأس ونقصه واحد.",
+    "id": "MST129-q1"
+   },
+   {
+    "q": "مشتقة العدد ⁦7⁩:",
+    "options": [
+     "⁦0⁩",
+     "⁦7⁩",
+     "⁦1⁩",
+     "⁦7x⁩"
+    ],
+    "why": "الثابت ما يتغير.",
+    "id": "MST129-q2"
+   },
+   {
+    "q": "مشتقة ⁦eˣ⁩:",
+    "options": [
+     "⁦eˣ⁩",
+     "⁦x·eˣ⁻¹⁩",
+     "⁦1/x⁩",
+     "⁦ln x⁩"
+    ],
+    "why": "مشتقتها نفسها.",
+    "id": "MST129-q3"
+   },
+   {
+    "q": "مشتقة ⁦(2x+1)³⁩ :",
+    "options": [
+     "⁦6(2x+1)²⁩",
+     "⁦3(2x+1)²⁩",
+     "⁦2(2x+1)²⁩",
+     "⁦6(2x+1)³⁩"
+    ],
+    "why": "⁦3⁩ للأس، ضرب ⁦2⁩ مشتقة الداخل.",
+    "id": "MST129-q4"
+   },
+   {
+    "q": "إذا ⁦f'(a)=0⁩ و ⁦f''(a)>0⁩ فعند ⁦a⁩:",
+    "options": [
+     "قيمة صغرى محلية",
+     "قيمة عظمى محلية",
+     "نقطة انقطاع",
+     "خط مقارب"
+    ],
+    "why": "المنحنى مقعر لفوق.",
+    "id": "MST129-q5"
+   },
+   {
+    "q": "⁦∫2x dx⁩ يساوي:",
+    "options": [
+     "⁦x² + C⁩",
+     "⁦2x² + C⁩",
+     "⁦2 + C⁩",
+     "⁦x + C⁩"
+    ],
+    "why": "مشتقة ⁦x²⁩ هي ⁦2x⁩.",
+    "id": "MST129-q6"
+   },
+   {
+    "q": "∫ من ⁦0⁩ إلى ⁦2⁩ لـ ⁦x dx⁩ :",
+    "options": [
+     "⁦2⁩",
+     "⁦4⁩",
+     "⁦1⁩",
+     "⁦0⁩"
+    ],
+    "why": "⁦x²/2⁩ عند ⁦2⁩ تساوي ⁦2⁩.",
+    "id": "MST129-q7"
+   },
+   {
+    "q": "المشتقة هندسياً هي:",
+    "options": [
+     "ميل المماس",
+     "المساحة تحت المنحنى",
+     "طول المنحنى",
+     "نقطة التقاطع"
+    ],
+    "why": "المساحة هي التكامل.",
+    "id": "MST129-q8"
+   },
+   {
+    "q": "مشتقة ⁦ln x⁩ :",
+    "options": [
+     "⁦1/x⁩",
+     "⁦x⁩",
+     "⁦eˣ⁩",
+     "⁦ln x / x⁩"
+    ],
+    "why": "من القواعد الأساسية.",
+    "id": "MST129-q9"
+   },
+   {
+    "q": "إذا ⁦f = x²y⁩ فـ ⁦∂f/∂y⁩ :",
+    "options": [
+     "⁦x²⁩",
+     "⁦2xy⁩",
+     "⁦2x⁩",
+     "⁦y⁩"
+    ],
+    "why": "نعتبر ⁦x⁩ ثابت.",
+    "id": "MST129-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "تأكد من المشتقة بالكود",
+    "lang": "python",
+    "task": "احسب ميل ⁦x²⁩ عند ⁦x=3⁩ تقريبياً بخطوة صغيرة.",
+    "steps": [
+     "عرّف ⁦f(x)⁩",
+     "استخدم ⁦(f(x+h)-f(x-h))/(2h)⁩",
+     "قرّب الناتج"
+    ],
+    "hint": "المشتقة الحقيقية ⁦2x = 6⁩.",
+    "solution": "def f(x):\n    return x ** 2\n\nh = 0.001\nprint(round((f(3 + h) - f(3 - h)) / (2 * h), 3))",
+    "output": "6.0",
+    "id": "MST129-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "أكاديمية خان: الجبر",
+    "note": "دروس وتمارين بالعربي",
+    "url": "https://ar.khanacademy.org/math/algebra"
+   },
+   {
+    "name": "⁦Desmos⁩",
+    "note": "ارسم الدوال وشوف الميل",
+    "url": "https://www.desmos.com/calculator"
+   }
+  ]
+ },
+ {
+  "code": "MT132",
+  "name": "الجبر الخطي",
+  "en": "Linear Algebra",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 24,
+  "stage": 4,
+  "level": "متوسطة",
+  "icon": "square.grid.3x3",
+  "about": "المصفوفات والمتجهات. أساس الرسوميات والذكاء الاصطناعي ومعالجة الصور.",
+  "prereq": [],
+  "prereqNote": "اسأل المرشد عن المتطلب السابق",
+  "videos": [
+   {
+    "title": "محاضرات ⁦MT132⁩",
+    "channel": "شروحات طلاب ⁦AOU (⁩د. لمياء)",
+    "count": 16,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=oJntIekOWUg&list=PL92gDuhcy9Xzlw4ck2DA2HV_erOC4a4i0",
+    "id": "MT132-v1"
+   },
+   {
+    "title": "⁦MT132⁩ مع أسئلة اختبارات",
+    "channel": "⁦Hipper⁩",
+    "count": 16,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=38lvbg4fWUk&list=PLUQ79Lr0zjCQG15446ri-vNEgBe0UWn94",
+    "id": "MT132-v2"
+   },
+   {
+    "title": "جبر خطي من الصفر",
+    "channel": "⁦Dr. Ahmed Hagag⁩",
+    "count": 33,
+    "tag": "تأسيس",
+    "url": "https://www.youtube.com/watch?v=1RnKXrJwseo&list=PLxIvc-MGOs6iQXFnjF_STbhGdrZBphrv_",
+    "id": "MT132-v3"
+   },
+   {
+    "title": "مراجعة نصفية ⁦MT132⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 39,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=gLZ-JdqJ7CU&list=PLetHbHJnT2oc",
+    "id": "MT132-v4"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "أنظمة المعادلات",
+    "body": "اكتبها كمصفوفة موسعة وبسطها بعمليات الصفوف ⁦(Gauss)⁩.",
+    "code": "",
+    "id": "MT132-l1"
+   },
+   {
+    "title": "ضرب المصفوفات",
+    "body": "صف ضرب عمود. لازم أعمدة الأولى تساوي صفوف الثانية، والترتيب يفرق.",
+    "code": "(2×3)·(3×4) = (2×4)\nAB ≠ BA غالباً",
+    "id": "MT132-l2"
+   },
+   {
+    "title": "المحدد والمعكوس",
+    "body": "إذا المحدد صفر، المصفوفة ما لها معكوس.",
+    "code": "A = [a b; c d]\ndet(A) = ad - bc",
+    "id": "MT132-l3"
+   },
+   {
+    "title": "المتجهات والاستقلال",
+    "body": "متجهات مستقلة يعني ما تقدر تكوّن واحد من الباقي. والأساس مستقل ويولد الفضاء كله.",
+    "code": "",
+    "id": "MT132-l4"
+   },
+   {
+    "title": "القيم الذاتية",
+    "body": "متجه إذا ضربته بالمصفوفة يتغير طوله بس مو اتجاهه.",
+    "code": "A·v = λ·v\ndet(A - λI) = 0",
+    "id": "MT132-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "محدد ⁦[[2,3],[1,4]]⁩ :",
+    "options": [
+     "⁦5⁩",
+     "⁦11⁩",
+     "⁦8⁩",
+     "⁦-5⁩"
+    ],
+    "why": "⁦2×4 - 3×1 = 5.⁩",
+    "id": "MT132-q1"
+   },
+   {
+    "q": "متى ما يكون للمصفوفة معكوس؟",
+    "options": [
+     "إذا المحدد يساوي صفر",
+     "إذا المحدد سالب",
+     "إذا فيها أصفار",
+     "إذا المحدد يساوي ⁦1⁩"
+    ],
+    "why": "المعكوس فيه قسمة على المحدد.",
+    "id": "MT132-q2"
+   },
+   {
+    "q": "ناتج ضرب ⁦(2×3)⁩ في ⁦(3×5)⁩ حجمه:",
+    "options": [
+     "⁦2×5⁩",
+     "⁦3×3⁩",
+     "⁦5×2⁩",
+     "ما ينضربون"
+    ],
+    "why": "صفوف الأولى وأعمدة الثانية.",
+    "id": "MT132-q3"
+   },
+   {
+    "q": "ضرب المصفوفات ⁦AB⁩ و ⁦BA⁩ :",
+    "options": [
+     "غالباً ما يتساوون",
+     "دايم متساويين",
+     "يتساوون إذا مربعة",
+     "دايم مختلفين"
+    ],
+    "why": "الضرب مو إبدالي.",
+    "id": "MT132-q4"
+   },
+   {
+    "q": "أي مصفوفة ضرب مصفوفة الوحدة ⁦I⁩ تساوي:",
+    "options": [
+     "نفس المصفوفة",
+     "⁦I⁩",
+     "صفر",
+     "معكوسها"
+    ],
+    "why": "⁦I⁩ مثل الرقم ⁦1⁩.",
+    "id": "MT132-q5"
+   },
+   {
+    "q": "منقول المصفوفة ⁦(transpose)⁩ يعني:",
+    "options": [
+     "الصفوف تصير أعمدة",
+     "تغيير كل الإشارات",
+     "قسمة على المحدد",
+     "عكس ترتيب الصفوف"
+    ],
+    "why": "العنصر ⁦(i,j)⁩ يروح ⁦(j,i)⁩.",
+    "id": "MT132-q6"
+   },
+   {
+    "q": "الضرب النقطي لـ ⁦(1,2)⁩ و ⁦(3,4)⁩:",
+    "options": [
+     "⁦11⁩",
+     "⁦10⁩",
+     "⁦7⁩",
+     "⁦(3,8)⁩"
+    ],
+    "why": "⁦1×3 + 2×4 = 11.⁩",
+    "id": "MT132-q7"
+   },
+   {
+    "q": "إذا الضرب النقطي لمتجهين غير صفريين ⁦= 0⁩ فهم:",
+    "options": [
+     "متعامدين",
+     "متوازيين",
+     "متساويين",
+     "متعاكسين"
+    ],
+    "why": "الزاوية بينهم ⁦90⁩.",
+    "id": "MT132-q8"
+   },
+   {
+    "q": "نظام معادلات خطية ممكن يكون له:",
+    "options": [
+     "لا حل، أو حل واحد، أو ما لا نهاية",
+     "حلين بالضبط",
+     "ثلاث حلول بالضبط",
+     "حل واحد دايم"
+    ],
+    "why": "ما في احتمال رابع.",
+    "id": "MT132-q9"
+   },
+   {
+    "q": "القيم الذاتية نجيبها من:",
+    "options": [
+     "⁦det(A - λI) = 0⁩",
+     "⁦A + λI = 0⁩",
+     "⁦det(A) = λ⁩",
+     "⁦A·λ = I⁩"
+    ],
+    "why": "المعادلة المميزة.",
+    "id": "MT132-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "ضرب مصفوفتين",
+    "lang": "python",
+    "task": "اضرب ⁦[[1,2],[3,4]]⁩ في ⁦[[5,6],[7,8]]⁩ بدون مكتبات.",
+    "steps": [
+     "ثلاث حلقات متداخلة",
+     "أو ⁦list comprehension⁩",
+     "كل خانة مجموع ضرب صف بعمود"
+    ],
+    "hint": "⁦zip(*B)⁩ تعطيك الأعمدة.",
+    "solution": "A = [[1, 2], [3, 4]]\nB = [[5, 6], [7, 8]]\nC = [[sum(a * b for a, b in zip(row, col)) for col in zip(*B)] for row in A]\nprint(C)",
+    "output": "[[19, 22], [43, 50]]",
+    "id": "MT132-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "أكاديمية خان: الجبر",
+    "note": "دروس وتمارين بالعربي",
+    "url": "https://ar.khanacademy.org/math/algebra"
+   },
+   {
+    "name": "⁦GeoGebra⁩",
+    "note": "ارسم المتجهات والتحويلات",
+    "url": "https://www.geogebra.org/calculator"
+   }
+  ]
+ },
+ {
+  "code": "TM255",
+  "name": "تكنولوجيا الاتصالات والمعلومات",
+  "en": "Communication & IT",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 13,
+  "stage": 5,
+  "level": "متوسطة",
+  "icon": "antenna.radiowaves.left.and.right",
+  "about": "الاتصالات اللاسلكية، والعمل الجماعي عن بعد، وتصميم التفاعل، وأمن الكمبيوتر.",
+  "prereq": [
+   "TM112"
+  ],
+  "prereqNote": "",
+  "videos": [],
+  "lessons": [
+   {
+    "title": "الإشارة والتردد",
+    "body": "التردد عدد الموجات بالثانية ⁦(Hz)⁩. ترددات أعلى تعطي سرعة أكبر بس مسافة أقل.",
+    "code": "الطول الموجي = سرعة الضوء ÷ التردد",
+    "id": "TM255-l1"
+   },
+   {
+    "title": "الشبكات اللاسلكية",
+    "body": "⁦Bluetooth⁩ لأمتار قليلة، ⁦Wi-Fi⁩ للبيت، والخلوي للمدن.",
+    "code": "",
+    "id": "TM255-l2"
+   },
+   {
+    "title": "العمل التعاوني",
+    "body": "متزامن مثل المكالمة، وغير متزامن مثل الإيميل.",
+    "code": "",
+    "id": "TM255-l3"
+   },
+   {
+    "title": "تصميم التفاعل",
+    "body": "صمم للمستخدم: اعرف حاجته، سو نموذج أولي، جربه عليه، وعدّل.",
+    "code": "Research → Prototype → Test → Improve",
+    "id": "TM255-l4"
+   },
+   {
+    "title": "أمن الكمبيوتر",
+    "body": "الفيروس يحتاج ملف ينتقل معاه، والدودة تنتشر بروحها. والتحديثات تسد الثغرات.",
+    "code": "",
+    "id": "TM255-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "وحدة قياس التردد:",
+    "options": [
+     "هرتز ⁦Hz⁩",
+     "فولت ⁦V⁩",
+     "بايت ⁦B⁩",
+     "متر ⁦m⁩"
+    ],
+    "why": "موجة وحدة بالثانية ⁦= 1⁩ هرتز.",
+    "id": "TM255-q1"
+   },
+   {
+    "q": "إذا زاد التردد، الطول الموجي:",
+    "options": [
+     "يقل",
+     "يزيد",
+     "ما يتغير",
+     "يصير صفر"
+    ],
+    "why": "العلاقة عكسية.",
+    "id": "TM255-q2"
+   },
+   {
+    "q": "أي تقنية تناسب سماعة قريبة من الجوال؟",
+    "options": [
+     "⁦Bluetooth⁩",
+     "⁦Satellite⁩",
+     "⁦Fibre⁩",
+     "⁦DSL⁩"
+    ],
+    "why": "مسافة قصيرة وطاقة قليلة.",
+    "id": "TM255-q3"
+   },
+   {
+    "q": "مثال على تواصل غير متزامن:",
+    "options": [
+     "الإيميل",
+     "المكالمة",
+     "اجتماع الفيديو",
+     "المحادثة وجهاً لوجه"
+    ],
+    "why": "ما يحتاج الطرفين بنفس الوقت.",
+    "id": "TM255-q4"
+   },
+   {
+    "q": "أول خطوة بالتصميم المتمحور حول المستخدم:",
+    "options": [
+     "فهم احتياج المستخدم",
+     "كتابة الكود",
+     "نشر التطبيق",
+     "اختيار الألوان"
+    ],
+    "why": "بدونها تبني شي ما يحتاجه.",
+    "id": "TM255-q5"
+   },
+   {
+    "q": "النموذج الأولي ⁦Prototype⁩ فايدته:",
+    "options": [
+     "تجربة الفكرة بدري وبتكلفة قليلة",
+     "بيعه كمنتج نهائي",
+     "حماية البيانات",
+     "تسريع الإنترنت"
+    ],
+    "why": "تكتشف الأخطاء قبل البرمجة.",
+    "id": "TM255-q6"
+   },
+   {
+    "q": "الفرق بين الدودة والفيروس:",
+    "options": [
+     "الدودة تنتشر بروحها بدون ملف",
+     "الفيروس ينتشر بدون ملف",
+     "الدودة ما تضر أبداً",
+     "ما في فرق بينهم"
+    ],
+    "why": "الفيروس يحتاج مضيف.",
+    "id": "TM255-q7"
+   },
+   {
+    "q": "جدار الحماية ⁦Firewall⁩:",
+    "options": [
+     "يفلتر حركة الشبكة حسب قواعد",
+     "يسرّع المعالج",
+     "ينسخ الملفات احتياطياً",
+     "يحذف كل الفيروسات"
+    ],
+    "why": "يسمح ويمنع حسب القواعد.",
+    "id": "TM255-q8"
+   },
+   {
+    "q": "قابلية الاستخدام ⁦Usability⁩ تعني:",
+    "options": [
+     "سهولة وكفاءة الاستخدام",
+     "عدد المستخدمين",
+     "سرعة الخادم",
+     "جمال الشعار"
+    ],
+    "why": "المستخدم يوصل لهدفه بسهولة.",
+    "id": "TM255-q9"
+   }
+  ],
+  "exercises": [],
+  "practice": [
+   {
+    "name": "⁦Nielsen Norman Group⁩",
+    "note": "مقالات عن تصميم التفاعل",
+    "url": "https://www.nngroup.com/articles/"
+   }
+  ]
+ },
+ {
+  "code": "TM103",
+  "name": "تنظيم وعمارة الحاسوب",
+  "en": "Computer Organization & Architecture",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 24,
+  "stage": 5,
+  "level": "متوسطة",
+  "icon": "cpu",
+  "about": "شلون الكمبيوتر يشتغل من الداخل: الثنائي، البوابات، المعالج والذاكرة. مهمة لك إذا تحب الهندسة العكسية.",
+  "prereq": [],
+  "prereqNote": "المتطلب السابق: ⁦EL111 (⁩إنجليزي)",
+  "videos": [
+   {
+    "title": "شرح ⁦TM103⁩ كامل",
+    "channel": "أيمن متولي",
+    "count": 24,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=cqEv1115MZg&list=PLypVrIK5pYz1sQiiKeV6RyQ8gCNnz78-4",
+    "id": "TM103-v1"
+   },
+   {
+    "title": "⁦TM103 Full Course⁩",
+    "channel": "⁦CS Tech Boy⁩",
+    "count": 13,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=Atl6BCgmyCQ&list=PLQskkx1vdBegRFY0W96RD03XEs17bfFDM",
+    "id": "TM103-v2"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "أنظمة الأعداد",
+    "body": "الثنائي أساسه ⁦2⁩، والسداسي عشر ⁦16⁩. كل خانة ⁦hex⁩ تساوي ⁦4⁩ بت.",
+    "code": "1011₂ = 8+2+1 = 11\n2F₁₆ = 2×16+15 = 47",
+    "id": "TM103-l1"
+   },
+   {
+    "title": "الأعداد السالبة",
+    "body": "المتمم الثنائي: اقلب البتات وزيد ⁦1⁩.",
+    "code": "5  = 0101\n-5 = 1010 + 1 = 1011",
+    "id": "TM103-l2"
+   },
+   {
+    "title": "البوابات المنطقية",
+    "body": "⁦AND⁩ و⁦OR⁩ و⁦NOT⁩ و⁦XOR⁩. منهم ينبني كل المعالج.",
+    "code": "1 XOR 1 = 0\n1 XOR 0 = 1",
+    "id": "TM103-l3"
+   },
+   {
+    "title": "المعالج",
+    "body": "⁦ALU⁩ تحسب، و⁦CU⁩ تتحكم، والمسجلات أسرع تخزين.",
+    "code": "PC → عنوان الأمر التالي\nIR → الأمر الحالي",
+    "id": "TM103-l4"
+   },
+   {
+    "title": "هرم الذاكرة",
+    "body": "كل ما قربنا للمعالج صارت أسرع وأغلى وأصغر.",
+    "code": "Registers > Cache > RAM > SSD",
+    "id": "TM103-l5"
+   },
+   {
+    "title": "⁦Pipelining⁩",
+    "body": "ينفذ مراحل أوامر مختلفة بنفس الوقت، مثل خط الإنتاج.",
+    "code": "",
+    "id": "TM103-l6"
+   }
+  ],
+  "questions": [
+   {
+    "q": "كم يساوي ⁦1101⁩ الثنائي بالعشري؟",
+    "options": [
+     "⁦13⁩",
+     "⁦11⁩",
+     "⁦14⁩",
+     "⁦12⁩"
+    ],
+    "why": "⁦8+4+0+1.⁩",
+    "id": "TM103-q1"
+   },
+   {
+    "q": "كم يساوي ⁦1A⁩ السداسي عشر؟",
+    "options": [
+     "⁦26⁩",
+     "⁦16⁩",
+     "⁦27⁩",
+     "⁦110⁩"
+    ],
+    "why": "⁦1×16 + 10.⁩",
+    "id": "TM103-q2"
+   },
+   {
+    "q": "كل خانة ⁦hex⁩ تمثل كم بت؟",
+    "options": [
+     "⁦4⁩",
+     "⁦2⁩",
+     "⁦8⁩",
+     "⁦16⁩"
+    ],
+    "why": "⁦16 = 2⁴.⁩",
+    "id": "TM103-q3"
+   },
+   {
+    "q": "المتمم الثنائي لـ ⁦0011 (4⁩ بت):",
+    "options": [
+     "⁦1101⁩",
+     "⁦1100⁩",
+     "⁦0100⁩",
+     "⁦1011⁩"
+    ],
+    "why": "اقلب: ⁦1100⁩، وزيد ⁦1⁩.",
+    "id": "TM103-q4"
+   },
+   {
+    "q": "⁦1 XOR 1⁩ يساوي:",
+    "options": [
+     "⁦0⁩",
+     "⁦1⁩",
+     "⁦2⁩",
+     "⁦10⁩"
+    ],
+    "why": "⁦XOR⁩ تعطي ⁦1⁩ إذا اختلفوا.",
+    "id": "TM103-q5"
+   },
+   {
+    "q": "أسرع ذاكرة هي:",
+    "options": [
+     "المسجلات ⁦Registers⁩",
+     "الكاش ⁦Cache⁩",
+     "⁦RAM⁩",
+     "⁦SSD⁩"
+    ],
+    "why": "داخل المعالج نفسه.",
+    "id": "TM103-q6"
+   },
+   {
+    "q": "المسجل اللي يشيل عنوان الأمر التالي:",
+    "options": [
+     "⁦Program Counter⁩",
+     "⁦Instruction Register⁩",
+     "⁦ALU⁩",
+     "⁦Stack⁩"
+    ],
+    "why": "⁦PC⁩ يتقدم مع كل أمر.",
+    "id": "TM103-q7"
+   },
+   {
+    "q": "وحدة ⁦ALU⁩ مسؤولة عن:",
+    "options": [
+     "الحساب والمنطق",
+     "تخزين الملفات",
+     "عرض الشاشة",
+     "الاتصال بالشبكة"
+    ],
+    "why": "⁦Arithmetic Logic Unit.⁩",
+    "id": "TM103-q8"
+   },
+   {
+    "q": "فايدة الكاش:",
+    "options": [
+     "يقلل انتظار المعالج للذاكرة",
+     "يزيد حجم القرص",
+     "يحفظ البيانات بعد الإطفاء",
+     "يبرد المعالج"
+    ],
+    "why": "يحتفظ بالبيانات المستخدمة كثير.",
+    "id": "TM103-q9"
+   },
+   {
+    "q": "كم قيمة مختلفة تتمثل بـ ⁦8⁩ بت؟",
+    "options": [
+     "⁦256⁩",
+     "⁦128⁩",
+     "⁦255⁩",
+     "⁦64⁩"
+    ],
+    "why": "⁦2⁸ = 256.⁩",
+    "id": "TM103-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "محول للثنائي",
+    "lang": "python",
+    "task": "حوّل ⁦47⁩ للثنائي بدون ⁦bin⁩.",
+    "steps": [
+     "اقسم على ⁦2⁩",
+     "سجل الباقي",
+     "كرر لين يصير صفر",
+     "اقلب الناتج"
+    ],
+    "hint": "البواقي تطلع بالعكس.",
+    "solution": "n, bits = 47, \"\"\nwhile n > 0:\n    bits = str(n % 2) + bits\n    n //= 2\nprint(bits)",
+    "output": "101111",
+    "id": "TM103-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦Nand Game⁩",
+    "note": "ابني كمبيوتر من البوابات",
+    "url": "https://nandgame.com/"
+   }
+  ]
+ },
+ {
+  "code": "TM260",
+  "name": "الأمن والأخلاق والخصوصية",
+  "en": "Security, Ethics & Privacy",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 14,
+  "stage": 5,
+  "level": "سهلة",
+  "icon": "lock.shield",
+  "about": "مسؤوليتك كمبرمج: الخصوصية، الملكية الفكرية، الجرائم الإلكترونية وأخلاقيات المهنة.",
+  "prereq": [],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "مقدمة في أخلاقيات الكمبيوتر (إنجليزي)",
+    "channel": "⁦Learners Coach⁩",
+    "count": 1,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=b2SoQwjB9VU",
+    "id": "TM260-v1"
+   },
+   {
+    "title": "مفاهيم ⁦AAA⁩ بالأمن السيبراني",
+    "channel": "⁦IT Dose⁩",
+    "count": 1,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=U4-srtqfIBc",
+    "id": "TM260-v2"
+   },
+   {
+    "title": "أمن تكنولوجيا المعلومات ⁦ICDL⁩",
+    "channel": "⁦Mohammad Jawish⁩",
+    "count": 1,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=jn8R9-HJUkg",
+    "id": "TM260-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "أخلاقيات المهنة",
+    "body": "جمعية ⁦ACM⁩ عندها ميثاق للمبرمجين: تجنب الضرر، كن صادق، واحترم الخصوصية.",
+    "code": "",
+    "id": "TM260-l1"
+   },
+   {
+    "title": "الخصوصية",
+    "body": "اجمع أقل بيانات ممكنة، وقول للمستخدم ليش، وخذ موافقته.",
+    "code": "",
+    "id": "TM260-l2"
+   },
+   {
+    "title": "الملكية الفكرية",
+    "body": "حقوق النشر تحمي الكود نفسه، وبراءة الاختراع تحمي الاختراع، والعلامة التجارية تحمي الاسم والشعار.",
+    "code": "",
+    "id": "TM260-l3"
+   },
+   {
+    "title": "المصادقة والتفويض",
+    "body": "المصادقة: من إنت؟ التفويض: شنو مسموح لك؟",
+    "code": "Authentication → Authorization",
+    "id": "TM260-l4"
+   },
+   {
+    "title": "التشفير والهاش",
+    "body": "المتماثل مفتاح واحد، وغير المتماثل مفتاحين. وكلمات السر تتخزن ⁦hash⁩ مع ⁦salt⁩، مو كنص.",
+    "code": "",
+    "id": "TM260-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "التأكد من هوية المستخدم اسمه:",
+    "options": [
+     "⁦Authentication⁩",
+     "⁦Authorization⁩",
+     "⁦Accounting⁩",
+     "⁦Encryption⁩"
+    ],
+    "why": "أول تثبت من إنت.",
+    "id": "TM260-q1"
+   },
+   {
+    "q": "تحديد الصلاحيات المسموحة اسمه:",
+    "options": [
+     "⁦Authorization⁩",
+     "⁦Authentication⁩",
+     "⁦Hashing⁩",
+     "⁦Backup⁩"
+    ],
+    "why": "بعد ما تنعرف هويتك.",
+    "id": "TM260-q2"
+   },
+   {
+    "q": "الطريقة الصحيحة لتخزين كلمات السر:",
+    "options": [
+     "⁦Hash⁩ مع ⁦salt⁩",
+     "نص عادي",
+     "ملف مخفي",
+     "بالإيميل"
+    ],
+    "why": "ما ترجع لأصلها حتى لو انسرقت.",
+    "id": "TM260-q3"
+   },
+   {
+    "q": "التشفير غير المتماثل يستخدم:",
+    "options": [
+     "مفتاح عام ومفتاح خاص",
+     "مفتاح واحد مشترك",
+     "بدون مفاتيح",
+     "كلمة سر المستخدم فقط"
+    ],
+    "why": "العام يشفر والخاص يفك.",
+    "id": "TM260-q4"
+   },
+   {
+    "q": "حقوق النشر تحمي:",
+    "options": [
+     "الكود المكتوب نفسه",
+     "الفكرة العامة للبرنامج",
+     "اسم الشركة",
+     "لغة البرمجة"
+    ],
+    "why": "الفكرة المجردة ما تنحمي بحقوق النشر.",
+    "id": "TM260-q5"
+   },
+   {
+    "q": "مبدأ تقليل البيانات يعني:",
+    "options": [
+     "تجمع اللي تحتاجه بس",
+     "تضغط الملفات",
+     "تحذف المستخدمين القدامى",
+     "تخفي البيانات عن الإدارة"
+    ],
+    "why": "بيانات أقل يعني ضرر أقل.",
+    "id": "TM260-q6"
+   },
+   {
+    "q": "اكتشفت ثغرة بموقع شركة، التصرف الأخلاقي:",
+    "options": [
+     "تبلغ الشركة بشكل خاص",
+     "تنشرها فوراً",
+     "تستغلها للتجربة",
+     "تبيعها"
+    ],
+    "why": "اسمه الإفصاح المسؤول.",
+    "id": "TM260-q7"
+   },
+   {
+    "q": "اختبار الاختراق يكون قانوني إذا:",
+    "options": [
+     "عندك إذن مكتوب",
+     "ما أخذت شي",
+     "الموقع ضعيف",
+     "تتعلم فقط"
+    ],
+    "why": "بدون إذن ممكن تكون جريمة حتى لو نيتك طيبة.",
+    "id": "TM260-q8"
+   },
+   {
+    "q": "ميثاق أخلاقيات معروف لأهل الكمبيوتر تصدره:",
+    "options": [
+     "⁦ACM⁩",
+     "⁦HTML⁩",
+     "⁦NASA⁩",
+     "⁦USB⁩"
+    ],
+    "why": "⁦Association for Computing Machinery.⁩",
+    "id": "TM260-q9"
+   }
+  ],
+  "exercises": [],
+  "practice": [
+   {
+    "name": "ميثاق ⁦ACM⁩",
+    "note": "ميثاق أخلاقيات المهنة",
+    "url": "https://www.acm.org/code-of-ethics"
+   }
+  ]
+ },
+ {
+  "code": "T215B",
+  "name": "تقنيات الاتصالات والمعلومات ⁦2⁩",
+  "en": "Communication & IT (II)",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 0,
+  "stage": 6,
+  "level": "متوسطة",
+  "icon": "wave.3.right",
+  "about": "حماية البيانات والتشفير والقياسات الحيوية، وترميز الصوت والفيديو والتواصل أونلاين.",
+  "prereq": [
+   "TM255"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "شرح ⁦T215B⁩ كامل",
+    "channel": "⁦Expert Academy⁩",
+    "count": 48,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=Wr48DrC10ek&list=PLf3ZoOIARB-3tqatZX0wY9PH_McHq8isu",
+    "id": "T215B-v1"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "التشفير",
+    "body": "المتماثل سريع مثل ⁦AES⁩، وغير المتماثل أبطأ مثل ⁦RSA⁩ ونستخدمه لتبادل المفاتيح.",
+    "code": "",
+    "id": "T215B-l1"
+   },
+   {
+    "title": "القياسات الحيوية",
+    "body": "بصمة أو وجه. تنقاس بنسبة القبول الخطأ ⁦FAR⁩ والرفض الخطأ ⁦FRR⁩.",
+    "code": "",
+    "id": "T215B-l2"
+   },
+   {
+    "title": "رقمنة الصوت",
+    "body": "نأخذ عينات بالثانية. حسب نايكويست لازم ضعف أعلى تردد.",
+    "code": "تردد 20 kHz  →  40 kHz على الأقل",
+    "id": "T215B-l3"
+   },
+   {
+    "title": "ضغط الفيديو",
+    "body": "يخزن إطار كامل ⁦(I)⁩ وبعده التغييرات بس (⁦P⁩ و⁦B⁩).",
+    "code": "",
+    "id": "T215B-l4"
+   },
+   {
+    "title": "الضغط الفاقد وغير الفاقد",
+    "body": "الفاقد أصغر بس يخسر تفاصيل مثل ⁦MP3⁩ و⁦JPEG⁩. وغير الفاقد يرجع الأصل مثل ⁦PNG⁩ و⁦ZIP⁩.",
+    "code": "",
+    "id": "T215B-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "⁦AES⁩ نوعه:",
+    "options": [
+     "تشفير متماثل",
+     "تشفير غير متماثل",
+     "دالة هاش",
+     "ضغط صور"
+    ],
+    "why": "نفس المفتاح للتشفير والفك.",
+    "id": "T215B-q1"
+   },
+   {
+    "q": "⁦RSA⁩ غالباً يستخدم لـ:",
+    "options": [
+     "تبادل المفاتيح والتوقيع",
+     "تشفير الأفلام كاملة",
+     "ضغط الصوت",
+     "تسريع الشبكة"
+    ],
+    "why": "بطيء على البيانات الكبيرة.",
+    "id": "T215B-q2"
+   },
+   {
+    "q": "⁦FAR⁩ بالأنظمة الحيوية يعني:",
+    "options": [
+     "قبول شخص غلط",
+     "رفض الشخص الصح",
+     "سرعة القارئ",
+     "عدد البصمات"
+    ],
+    "why": "⁦False Acceptance Rate.⁩",
+    "id": "T215B-q3"
+   },
+   {
+    "q": "لتسجيل تردد ⁦10 kHz⁩ نحتاج عينات على الأقل:",
+    "options": [
+     "⁦20 kHz⁩",
+     "⁦10 kHz⁩",
+     "⁦5 kHz⁩",
+     "⁦100 kHz⁩"
+    ],
+    "why": "ضعف أعلى تردد.",
+    "id": "T215B-q4"
+   },
+   {
+    "q": "أي صيغة ضغطها فاقد؟",
+    "options": [
+     "⁦JPEG⁩",
+     "⁦PNG⁩",
+     "⁦ZIP⁩",
+     "⁦FLAC⁩"
+    ],
+    "why": "⁦JPEG⁩ تحذف تفاصيل ما تلاحظها العين.",
+    "id": "T215B-q5"
+   },
+   {
+    "q": "⁦I-frame⁩ بالفيديو:",
+    "options": [
+     "إطار كامل مستقل",
+     "تغييرات عن السابق فقط",
+     "الصوت المرافق",
+     "عنوان الفيديو"
+    ],
+    "why": "ومنه يبدأ فك الباقي.",
+    "id": "T215B-q6"
+   },
+   {
+    "q": "كل ما زاد عدد البتات للعينة:",
+    "options": [
+     "زادت الدقة وحجم الملف",
+     "قل حجم الملف",
+     "زاد طول المقطع",
+     "قلت الجودة"
+    ],
+    "why": "تفاصيل أكثر تحتاج مساحة أكثر.",
+    "id": "T215B-q7"
+   },
+   {
+    "q": "كم حجم ثانية صوت: ⁦8000⁩ عينة ⁦× 8⁩ بت مونو؟",
+    "options": [
+     "⁦64,000⁩ بت",
+     "⁦8,000⁩ بت",
+     "⁦16,000⁩ بت",
+     "⁦1,000⁩ بت"
+    ],
+    "why": "⁦8000 × 8.⁩",
+    "id": "T215B-q8"
+   },
+   {
+    "q": "التوقيع الرقمي يثبت:",
+    "options": [
+     "المرسل وعدم تعديل الرسالة",
+     "سرعة الإرسال",
+     "سرية المحتوى فقط",
+     "مكان المرسل"
+    ],
+    "why": "يتوقع بالمفتاح الخاص ويتأكد بالعام.",
+    "id": "T215B-q9"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "ضغط ⁦RLE⁩",
+    "lang": "python",
+    "task": "حوّل ⁦aaabbc⁩ إلى ⁦a3b2c1⁩.",
+    "steps": [
+     "لف على الحروف",
+     "عد المتكرر المتتالي",
+     "إذا تغير الحرف سجله"
+    ],
+    "hint": "⁦itertools.groupby⁩ تختصرها.",
+    "solution": "from itertools import groupby\n\nprint(\"\".join(k + str(len(list(g))) for k, g in groupby(\"aaabbc\")))",
+    "output": "a3b2c1",
+    "id": "T215B-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦CyberChef⁩",
+    "note": "جرب التشفير والهاش بنفسك",
+    "url": "https://gchq.github.io/CyberChef/"
+   }
+  ]
+ },
+ {
+  "code": "TM351",
+  "name": "إدارة البيانات وتحليلها",
+  "en": "Data Management & Analysis",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 13,
+  "stage": 6,
+  "level": "متوسطة",
+  "icon": "cylinder.split.1x2",
+  "about": "قواعد البيانات ⁦SQL⁩ و ⁦NoSQL⁩، وتحليل البيانات ورسمها بالبايثون. مطلوبة كثير بسوق العمل.",
+  "prereq": [
+   "M269"
+  ],
+  "prereqNote": "المتطلب: ⁦M269⁩ أو ⁦M251⁩",
+  "videos": [
+   {
+    "title": "محاضرات ⁦TM351⁩",
+    "channel": "شروحات طلاب ⁦AOU⁩",
+    "count": 14,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=RcCQAjkKWmM&list=PL92gDuhcy9XxqEOrz2XTSm8QHGEeUXcuV",
+    "id": "TM351-v1"
+   },
+   {
+    "title": "⁦TM351⁩ كامل",
+    "channel": "⁦ISA (⁩د. عمر عبدالقادر)",
+    "count": 32,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=fv1ajYjjvZs&list=PLVENzoOoKpbn3GqdJHxUPfIA0W0r3xbZl",
+    "id": "TM351-v2"
+   },
+   {
+    "title": "مراجعة الواجب ⁦TMA⁩",
+    "channel": "مبادرة رفاد ⁦AOU⁩",
+    "count": 15,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=UKJNidqmJKQ&list=PLIn7wGTnaX2g",
+    "id": "TM351-v3"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "الجداول والمفاتيح",
+    "body": "المفتاح الأساسي يميز كل صف، والأجنبي يربط جدولين.",
+    "code": "",
+    "id": "TM351-l1"
+   },
+   {
+    "title": "استعلام ⁦SELECT⁩",
+    "body": "تختار أعمدة، وتفلتر بـ ⁦WHERE⁩، وترتب بـ ⁦ORDER BY⁩.",
+    "code": "SELECT name, grade\nFROM students\nWHERE grade >= 60\nORDER BY grade DESC;",
+    "id": "TM351-l2"
+   },
+   {
+    "title": "الربط ⁦JOIN⁩",
+    "body": "يجمع صفوف جدولين حسب مفتاح مشترك.",
+    "code": "SELECT s.name, c.title\nFROM students s\nJOIN courses c ON s.course_id = c.id;",
+    "id": "TM351-l3"
+   },
+   {
+    "title": "التجميع",
+    "body": "⁦GROUP BY⁩ تجمع، و⁦HAVING⁩ تفلتر المجموعات.",
+    "code": "SELECT course_id, AVG(grade)\nFROM students\nGROUP BY course_id;",
+    "id": "TM351-l4"
+   },
+   {
+    "title": "خصائص ⁦ACID⁩",
+    "body": "ذرية، اتساق، عزل، دوام. تضمن إن التحويل البنكي ما ينقطع بالنص.",
+    "code": "",
+    "id": "TM351-l5"
+   },
+   {
+    "title": "⁦NoSQL⁩",
+    "body": "مرنة بدون جدول ثابت، مثل ⁦MongoDB⁩ اللي تخزن مستندات تشبه ⁦JSON⁩.",
+    "code": "",
+    "id": "TM351-l6"
+   },
+   {
+    "title": "⁦pandas⁩",
+    "body": "مكتبة بايثون لتحليل الجداول.",
+    "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\ndf.groupby(\"city\")[\"sales\"].mean()",
+    "id": "TM351-l7"
+   }
+  ],
+  "questions": [
+   {
+    "q": "المفتاح الأساسي ⁦Primary Key⁩:",
+    "options": [
+     "يميز كل صف وما يتكرر",
+     "يقبل التكرار",
+     "يربط بقاعدة ثانية",
+     "يشفر الجدول"
+    ],
+    "why": "وما يكون فاضي بعد.",
+    "id": "TM351-q1"
+   },
+   {
+    "q": "أي أمر يفلتر الصفوف قبل التجميع؟",
+    "options": [
+     "⁦WHERE⁩",
+     "⁦HAVING⁩",
+     "⁦ORDER BY⁩",
+     "⁦GROUP BY⁩"
+    ],
+    "why": "⁦HAVING⁩ بعد التجميع.",
+    "id": "TM351-q2"
+   },
+   {
+    "q": "⁦INNER JOIN⁩ يرجع:",
+    "options": [
+     "الصفوف المتطابقة بالجدولين",
+     "كل صفوف الجدولين",
+     "كل صفوف اليسار",
+     "الصفوف غير المتطابقة"
+    ],
+    "why": "اللي ما له مقابل ما يطلع.",
+    "id": "TM351-q3"
+   },
+   {
+    "q": "⁦COUNT(*)⁩ تعطي:",
+    "options": [
+     "عدد الصفوف",
+     "مجموع القيم",
+     "أكبر قيمة",
+     "عدد الأعمدة"
+    ],
+    "why": "المجموع هو ⁦SUM⁩.",
+    "id": "TM351-q4"
+   },
+   {
+    "q": "الذرية ⁦Atomicity⁩ تعني:",
+    "options": [
+     "العملية تكمل كلها أو تنلغي كلها",
+     "البيانات صغيرة جداً",
+     "كل المستخدمين يقرون بنفس الوقت",
+     "البيانات مشفرة"
+    ],
+    "why": "ما في نص عملية.",
+    "id": "TM351-q5"
+   },
+   {
+    "q": "⁦MongoDB⁩ مثال على:",
+    "options": [
+     "قاعدة مستندات ⁦NoSQL⁩",
+     "قاعدة علائقية",
+     "لغة برمجة",
+     "مكتبة رسم"
+    ],
+    "why": "تخزن ⁦JSON-like documents⁩.",
+    "id": "TM351-q6"
+   },
+   {
+    "q": "⁦CRUD⁩ اختصار لـ:",
+    "options": [
+     "⁦Create Read Update Delete⁩",
+     "⁦Copy Run Undo Delete⁩",
+     "⁦Create Rename Upload Drop⁩",
+     "⁦Code Read Use Deploy⁩"
+    ],
+    "why": "العمليات الأساسية على البيانات.",
+    "id": "TM351-q7"
+   },
+   {
+    "q": "الهدف من التطبيع ⁦Normalization⁩:",
+    "options": [
+     "تقليل تكرار البيانات",
+     "زيادة عدد الصفوف",
+     "إخفاء الجداول",
+     "تسريع الإنترنت"
+    ],
+    "why": "ويقلل أخطاء التعديل.",
+    "id": "TM351-q8"
+   },
+   {
+    "q": "أفضل رسم لتغير المبيعات مع الوقت:",
+    "options": [
+     "خطي ⁦Line⁩",
+     "دائري ⁦Pie⁩",
+     "صندوقي ⁦Box⁩",
+     "سحابة كلمات"
+    ],
+    "why": "الخطي يوضح الاتجاه.",
+    "id": "TM351-q9"
+   },
+   {
+    "q": "⁦DELETE FROM students;⁩ بدون ⁦WHERE⁩:",
+    "options": [
+     "تحذف كل الصفوف",
+     "تحذف أول صف",
+     "تعطي خطأ دايم",
+     "تحذف قاعدة البيانات"
+    ],
+    "why": "انتبه منها!",
+    "id": "TM351-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "أول استعلام",
+    "lang": "sql",
+    "task": "جدول ⁦students⁩ فيه ⁦name⁩ و ⁦grade⁩. طلع أسماء الناجحين ⁦(60+)⁩ من الأعلى للأقل.",
+    "steps": [
+     "اختار الأعمدة",
+     "فلتر بـ ⁦WHERE⁩",
+     "رتب بـ ⁦ORDER BY DESC⁩"
+    ],
+    "hint": "الترتيب: ⁦SELECT⁩ ثم ⁦FROM⁩ ثم ⁦WHERE⁩ ثم ⁦ORDER BY⁩.",
+    "solution": "SELECT name, grade\nFROM students\nWHERE grade >= 60\nORDER BY grade DESC;",
+    "output": "",
+    "id": "TM351-e1"
+   },
+   {
+    "title": "متوسط كل مادة",
+    "lang": "sql",
+    "task": "طلع متوسط الدرجة لكل ⁦course⁩، واعرض اللي متوسطهم ⁦70⁩ أو أكثر.",
+    "steps": [
+     "استخدم ⁦AVG⁩",
+     "جمّع بـ ⁦GROUP BY⁩",
+     "فلتر المجموعات بـ ⁦HAVING⁩"
+    ],
+    "hint": "⁦WHERE⁩ ما تشتغل مع ⁦AVG⁩.",
+    "solution": "SELECT course, AVG(grade) AS average\nFROM students\nGROUP BY course\nHAVING AVG(grade) >= 70;",
+    "output": "",
+    "id": "TM351-e2"
+   },
+   {
+    "title": "⁦SQL⁩ من داخل بايثون",
+    "lang": "python",
+    "task": "سو جدول بالذاكرة، حط فيه ⁦3⁩ طلبة، واطبع المتوسط.",
+    "steps": [
+     "استخدم مكتبة ⁦sqlite3⁩",
+     "سو الجدول",
+     "أضف الصفوف بـ ⁦executemany⁩",
+     "استعلم عن ⁦AVG⁩"
+    ],
+    "hint": "دايم استخدم ? بدل ما تلصق النص، عشان تمنع ⁦SQL Injection⁩.",
+    "solution": "import sqlite3\ndb = sqlite3.connect(\":memory:\")\ndb.execute(\"CREATE TABLE students (name TEXT, grade INT)\")\ndb.executemany(\"INSERT INTO students VALUES (?, ?)\",\n               [(\"Ali\", 80), (\"Sara\", 95), (\"Omar\", 65)])\nprint(db.execute(\"SELECT AVG(grade) FROM students\").fetchone()[0])",
+    "output": "80.0",
+    "id": "TM351-e3"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦SQLBolt⁩",
+    "note": "تعلم ⁦SQL⁩ بتمارين داخل المتصفح",
+    "url": "https://sqlbolt.com/"
+   },
+   {
+    "name": "⁦SQLZoo⁩",
+    "note": "تمارين ⁦SQL⁩ متدرجة",
+    "url": "https://sqlzoo.net/"
+   },
+   {
+    "name": "⁦Kaggle Learn⁩",
+    "note": "دورات بيانات قصيرة ومجانية",
+    "url": "https://www.kaggle.com/learn"
+   }
+  ]
+ },
+ {
+  "code": "TM354",
+  "name": "هندسة البرمجيات",
+  "en": "Software Engineering",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 13,
+  "stage": 7,
+  "level": "متوسطة",
+  "icon": "hammer",
+  "about": "شلون الفرق تبني برامج كبيرة: متطلبات، ⁦UML⁩، أنماط تصميم، أجايل واختبارات.",
+  "prereq": [
+   "M251"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "محاضرات ⁦TM354⁩",
+    "channel": "شروحات طلاب ⁦AOU⁩",
+    "count": 7,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=WhiUAXyRu4k&list=PL92gDuhcy9XxiAMJmHVVED3XWxV3CbSnS",
+    "id": "TM354-v1"
+   },
+   {
+    "title": "⁦Git⁩ و ⁦GitHub⁩ بالعربي",
+    "channel": "⁦Elzero Web School⁩",
+    "count": 20,
+    "tag": "مهارة",
+    "url": "https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF",
+    "id": "TM354-v2"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "المتطلبات",
+    "body": "وظيفية: شنو يسوي النظام. غير وظيفية: شلون يسويه، مثل السرعة والأمان.",
+    "code": "وظيفي: المستخدم يسجل دخول\nغير وظيفي: خلال أقل من ثانيتين",
+    "id": "TM354-l1"
+   },
+   {
+    "title": "الشلال وأجايل",
+    "body": "الشلال مراحل متتالية. وأجايل دورات قصيرة وتعديل مستمر.",
+    "code": "",
+    "id": "TM354-l2"
+   },
+   {
+    "title": "مخططات ⁦UML⁩",
+    "body": "⁦Use Case⁩ للمستخدمين، ⁦Class⁩ للكلاسات، ⁦Sequence⁩ لترتيب الرسائل.",
+    "code": "",
+    "id": "TM354-l3"
+   },
+   {
+    "title": "أنماط التصميم",
+    "body": "حلول جاهزة لمشاكل متكررة، مثل ⁦Singleton⁩ و⁦Observer⁩ و⁦Factory⁩.",
+    "code": "",
+    "id": "TM354-l4"
+   },
+   {
+    "title": "الاقتران والتماسك",
+    "body": "نبي اقتران قليل بين الأجزاء، وتماسك عالي داخل كل جزء.",
+    "code": "Low coupling, High cohesion",
+    "id": "TM354-l5"
+   },
+   {
+    "title": "الاختبار",
+    "body": "⁦Unit⁩ للدالة، ⁦Integration⁩ للأجزاء مع بعض، ⁦System⁩ للنظام كله، ⁦Acceptance⁩ للعميل.",
+    "code": "",
+    "id": "TM354-l6"
+   }
+  ],
+  "questions": [
+   {
+    "q": "أي متطلب غير وظيفي؟",
+    "options": [
+     "الصفحة تفتح خلال ثانيتين",
+     "المستخدم يضيف منتج",
+     "النظام يرسل فاتورة",
+     "المدير يحذف حساب"
+    ],
+    "why": "يوصف الجودة مو الوظيفة.",
+    "id": "TM354-q1"
+   },
+   {
+    "q": "⁦Agile⁩ تركز على:",
+    "options": [
+     "دورات قصيرة وتغذية راجعة",
+     "توثيق كل شي قبل البدء",
+     "تسليم واحد بالنهاية",
+     "منع تغيير المتطلبات"
+    ],
+    "why": "تتقبل التغيير.",
+    "id": "TM354-q2"
+   },
+   {
+    "q": "مخطط يوضح ترتيب الرسائل بين الكائنات:",
+    "options": [
+     "⁦Sequence Diagram⁩",
+     "⁦Class Diagram⁩",
+     "⁦Use Case Diagram⁩",
+     "⁦Gantt Chart⁩"
+    ],
+    "why": "الوقت ينزل من فوق لتحت.",
+    "id": "TM354-q3"
+   },
+   {
+    "q": "نمط يضمن كائن واحد فقط من الكلاس:",
+    "options": [
+     "⁦Singleton⁩",
+     "⁦Observer⁩",
+     "⁦Factory⁩",
+     "⁦Adapter⁩"
+    ],
+    "why": "⁦Single =⁩ واحد.",
+    "id": "TM354-q4"
+   },
+   {
+    "q": "نمط يبلّغ المشتركين إذا تغير شي:",
+    "options": [
+     "⁦Observer⁩",
+     "⁦Singleton⁩",
+     "⁦Decorator⁩",
+     "⁦Strategy⁩"
+    ],
+    "why": "مثل إشعارات القنوات.",
+    "id": "TM354-q5"
+   },
+   {
+    "q": "التصميم الجيد فيه:",
+    "options": [
+     "اقتران قليل وتماسك عالي",
+     "اقتران عالي وتماسك قليل",
+     "اقتران عالي وتماسك عالي",
+     "اقتران قليل وتماسك قليل"
+    ],
+    "why": "تغير جزء بدون ما تخرب الباقي.",
+    "id": "TM354-q6"
+   },
+   {
+    "q": "اختبار دالة وحدة بروحها اسمه:",
+    "options": [
+     "⁦Unit Test⁩",
+     "⁦System Test⁩",
+     "⁦Acceptance Test⁩",
+     "⁦Load Test⁩"
+    ],
+    "why": "أصغر وحدة بالكود.",
+    "id": "TM354-q7"
+   },
+   {
+    "q": "⁦Refactoring⁩ يعني:",
+    "options": [
+     "تحسين الكود بدون تغيير سلوكه",
+     "إضافة ميزة جديدة",
+     "حذف الاختبارات",
+     "تغيير لغة البرمجة"
+    ],
+    "why": "نفس النتيجة بكود أنظف.",
+    "id": "TM354-q8"
+   },
+   {
+    "q": "فايدة ⁦Git⁩:",
+    "options": [
+     "يحفظ تاريخ التغييرات ويسهل التعاون",
+     "يشغل الكود أسرع",
+     "يصمم الواجهات",
+     "يكتب الاختبارات بروحه"
+    ],
+    "why": "ترجع لأي نسخة سابقة.",
+    "id": "TM354-q9"
+   },
+   {
+    "q": "مدة الـ ⁦Sprint⁩ عادة:",
+    "options": [
+     "من أسبوع إلى ⁦4⁩ أسابيع",
+     "سنة كاملة",
+     "يوم واحد",
+     "⁦6⁩ شهور"
+    ],
+    "why": "دورة عمل قصيرة وثابتة.",
+    "id": "TM354-q10"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "نمط ⁦Observer⁩",
+    "lang": "java",
+    "task": "قناة ترسل اسم الفيديو لكل المشتركين.",
+    "steps": [
+     "واجهة ⁦Subscriber⁩ فيها ⁦update⁩",
+     "القناة تحفظ قائمة مشتركين",
+     "⁦upload⁩ تلف عليهم وتبلغهم"
+    ],
+    "hint": "القناة ما تعرف نوع المشترك، بس تعرف الواجهة.",
+    "solution": "import java.util.*;\ninterface Subscriber { void update(String video); }\nclass Channel {\n  private List<Subscriber> subs = new ArrayList<>();\n  void subscribe(Subscriber s) { subs.add(s); }\n  void upload(String v) { for (Subscriber s : subs) s.update(v); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Channel c = new Channel();\n    c.subscribe(v -> System.out.println(\"Ali: \" + v));\n    c.subscribe(v -> System.out.println(\"Sara: \" + v));\n    c.upload(\"Java 1\");\n  }\n}",
+    "output": "Ali: Java 1\nSara: Java 1",
+    "id": "TM354-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦Refactoring Guru⁩",
+    "note": "أنماط التصميم بالرسوم",
+    "url": "https://refactoring.guru/design-patterns"
+   },
+   {
+    "name": "⁦⁦⁦Learn Git Branching⁩⁩⁩",
+    "note": "تدرب على ⁦⁦⁦Git⁩⁩⁩ كأنه لعبة",
+    "url": "https://learngitbranching.js.org/"
+   }
+  ]
+ },
+ {
+  "code": "MT390",
+  "name": "معالجة الصور",
+  "en": "Image Processing",
+  "units": 3,
+  "price": 75,
+  "summer": 113,
+  "books": 18,
+  "stage": 7,
+  "level": "متوسطة",
+  "icon": "photo.on.rectangle",
+  "about": "الصورة مصفوفة أرقام. تتعلم التحسين والفلاتر والحواف والتقطيع، وغالباً ببرنامج ⁦MATLAB⁩.",
+  "prereq": [],
+  "prereqNote": "يفضّل بعد ⁦MT132⁩",
+  "videos": [
+   {
+    "title": "معالجة الصور بالعربي",
+    "channel": "⁦Dr. Ahmed Yousry⁩",
+    "count": 18,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=eMqpBbttYbo&list=PLPBnj6azlABbhxzgKfmwNFVXbq2UVEPtm",
+    "id": "MT390-v1"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "الصورة الرقمية",
+    "body": "شبكة بكسلات. الرمادية ⁦8⁩ بت قيمها من ⁦0 (⁩أسود) إلى ⁦255 (⁩أبيض).",
+    "code": "حجم 100×100 رمادي = 10,000 بايت",
+    "id": "MT390-l1"
+   },
+   {
+    "title": "تحويلات الشدة",
+    "body": "تغير كل بكسل بروحه: سالب الصورة، التباين، والعتبة.",
+    "code": "سالب: s = 255 - r",
+    "id": "MT390-l2"
+   },
+   {
+    "title": "الهيستوغرام",
+    "body": "يوريك توزيع الدرجات. وتسويته ترفع التباين.",
+    "code": "",
+    "id": "MT390-l3"
+   },
+   {
+    "title": "الفلاتر المكانية",
+    "body": "نافذة تمر على الصورة. المتوسط ينعّم، والوسيط ممتاز لضوضاء الملح والفلفل.",
+    "code": "",
+    "id": "MT390-l4"
+   },
+   {
+    "title": "الحواف والتقطيع",
+    "body": "⁦Sobel⁩ تكشف الحواف من فرق الشدة. والتقطيع يفصل الجسم عن الخلفية.",
+    "code": "",
+    "id": "MT390-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "قيمة البكسل الأبيض بصورة رمادية ⁦8⁩ بت:",
+    "options": [
+     "⁦255⁩",
+     "⁦0⁩",
+     "⁦1⁩",
+     "⁦256⁩"
+    ],
+    "why": "القيم من ⁦0⁩ إلى ⁦255⁩.",
+    "id": "MT390-q1"
+   },
+   {
+    "q": "أفضل فلتر لضوضاء الملح والفلفل:",
+    "options": [
+     "الوسيط ⁦Median⁩",
+     "المتوسط ⁦Mean⁩",
+     "⁦Sobel⁩",
+     "⁦Laplacian⁩"
+    ],
+    "why": "يتجاهل القيم الشاذة.",
+    "id": "MT390-q2"
+   },
+   {
+    "q": "⁦Sobel⁩ يستخدم لـ:",
+    "options": [
+     "كشف الحواف",
+     "ضغط الصورة",
+     "تلوين الصورة",
+     "تكبير الصورة"
+    ],
+    "why": "يحسب التدرج.",
+    "id": "MT390-q3"
+   },
+   {
+    "q": "سالب بكسل قيمته ⁦200 (8⁩ بت):",
+    "options": [
+     "⁦55⁩",
+     "⁦200⁩",
+     "⁦-200⁩",
+     "⁦155⁩"
+    ],
+    "why": "⁦255 - 200.⁩",
+    "id": "MT390-q4"
+   },
+   {
+    "q": "تسوية الهيستوغرام هدفها:",
+    "options": [
+     "تحسين التباين",
+     "تصغير الحجم",
+     "إضافة ألوان",
+     "تدوير الصورة"
+    ],
+    "why": "توزع الدرجات على كل المدى.",
+    "id": "MT390-q5"
+   },
+   {
+    "q": "العتبة ⁦Thresholding⁩ تعطي:",
+    "options": [
+     "صورة أبيض وأسود",
+     "صورة ملونة",
+     "صورة أكبر",
+     "صورة أوضح دايم"
+    ],
+    "why": "فوق الحد أبيض وتحته أسود.",
+    "id": "MT390-q6"
+   },
+   {
+    "q": "فلتر المتوسط يسبب:",
+    "options": [
+     "تنعيم وضبابية",
+     "حواف أحدّ",
+     "ألوان أقوى",
+     "ضوضاء أكثر"
+    ],
+    "why": "يخلط البكسل مع جيرانه.",
+    "id": "MT390-q7"
+   },
+   {
+    "q": "صورة ⁦RGB 100×100 (8⁩ بت لكل قناة) حجمها:",
+    "options": [
+     "⁦30,000⁩ بايت",
+     "⁦10,000⁩ بايت",
+     "⁦3,000⁩ بايت",
+     "⁦300⁩ بايت"
+    ],
+    "why": "⁦100×100×3.⁩",
+    "id": "MT390-q8"
+   },
+   {
+    "q": "التقطيع ⁦Segmentation⁩ يعني:",
+    "options": [
+     "فصل أجزاء الصورة عن بعض",
+     "قص حواف الصورة",
+     "ضغط الصورة",
+     "طباعتها على أجزاء"
+    ],
+    "why": "مثل فصل الجسم عن الخلفية.",
+    "id": "MT390-q9"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "عتبة وسالب",
+    "lang": "python",
+    "task": "عندك صف بكسلات ⁦[12, 130, 200, 90]⁩. اطبع السالب، وبعدها العتبة عند ⁦128⁩.",
+    "steps": [
+     "السالب ⁦255 - r⁩",
+     "العتبة: ⁦255⁩ إذا أكبر أو يساوي ⁦128⁩ وإلا ⁦0⁩"
+    ],
+    "hint": "⁦list comprehension⁩ بسطر واحد.",
+    "solution": "row = [12, 130, 200, 90]\nprint([255 - r for r in row])\nprint([255 if r >= 128 else 0 for r in row])",
+    "output": "[243, 125, 55, 165]\n[0, 255, 255, 0]",
+    "id": "MT390-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦OpenCV⁩ بايثون",
+    "note": "دروس معالجة صور بالكود",
+    "url": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html"
+   }
+  ]
+ },
+ {
+  "code": "TM471-I",
+  "name": "مشروع التخرج ⁦1⁩",
+  "en": "Graduation Project I",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 13,
+  "stage": 7,
+  "level": "تحتاج وقت",
+  "icon": "flag",
+  "about": "تختار فكرة وتكتب المقترح والمتطلبات والتصميم. عندك ميزة: إنت أصلاً تبني تطبيقات.",
+  "prereq": [],
+  "prereqNote": "المتطلب لمسار علوم الكمبيوتر: ⁦80⁩ وحدة على الأقل",
+  "videos": [
+   {
+    "title": "كتاب مشروع التخرج",
+    "channel": "⁦Bob⁩",
+    "count": 7,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=LpEWzlGYIh4&list=PLX_0q_AFIQEY",
+    "id": "TM471-I-v1"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "اختيار الفكرة",
+    "body": "مشكلة حقيقية، حجمها يناسب الوقت، وتقدر تجربها على مستخدمين.",
+    "code": "",
+    "id": "TM471-I-l1"
+   },
+   {
+    "title": "المقترح",
+    "body": "المشكلة، الهدف، النطاق، الأدوات، والخطة الزمنية.",
+    "code": "",
+    "id": "TM471-I-l2"
+   },
+   {
+    "title": "الدراسات السابقة",
+    "body": "قارن ⁦3⁩ إلى ⁦5⁩ أنظمة مشابهة، ووضح شنو الناقص فيها.",
+    "code": "",
+    "id": "TM471-I-l3"
+   },
+   {
+    "title": "المتطلبات والتصميم",
+    "body": "اكتب المتطلبات، وارسم ⁦Use Case⁩ و⁦Class⁩ و⁦ERD⁩، وصمم الشاشات.",
+    "code": "",
+    "id": "TM471-I-l4"
+   },
+   {
+    "title": "إدارة الوقت",
+    "body": "سو ⁦Gantt⁩، وقابل المشرف بانتظام، وسجل كل اجتماع.",
+    "code": "",
+    "id": "TM471-I-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "أهم شي بفكرة المشروع:",
+    "options": [
+     "تحل مشكلة ونطاقها واقعي",
+     "تكون أصعب فكرة ممكنة",
+     "ما أحد سمع فيها أبداً",
+     "تستخدم أكثر لغات ممكنة"
+    ],
+    "why": "الفكرة الكبيرة زيادة ما تخلص بالوقت.",
+    "id": "TM471-I-q1"
+   },
+   {
+    "q": "النطاق ⁦Scope⁩ يحدد:",
+    "options": [
+     "شنو داخل المشروع وشنو برا",
+     "لون الواجهة",
+     "اسم المشرف",
+     "عدد صفحات الكتاب"
+    ],
+    "why": "ويحميك من التوسع.",
+    "id": "TM471-I-q2"
+   },
+   {
+    "q": "مخطط ⁦Gantt⁩ يوضح:",
+    "options": [
+     "المهام على خط الزمن",
+     "علاقات الجداول",
+     "ترتيب الرسائل",
+     "تكلفة الأجهزة"
+    ],
+    "why": "تعرف منه إذا تأخرت.",
+    "id": "TM471-I-q3"
+   },
+   {
+    "q": "مخطط ⁦ERD⁩ يخص:",
+    "options": [
+     "قاعدة البيانات",
+     "الشبكة",
+     "الجدول الزمني",
+     "الواجهة"
+    ],
+    "why": "⁦Entity Relationship Diagram.⁩",
+    "id": "TM471-I-q4"
+   },
+   {
+    "q": "إذا نقلت فكرة من بحث لازم:",
+    "options": [
+     "تذكر المصدر",
+     "تغير كم كلمة",
+     "تحطها بآخر الكتاب بدون اسم",
+     "تستأذن الطلبة"
+    ],
+    "why": "غير جذي تعتبر سرقة علمية.",
+    "id": "TM471-I-q5"
+   }
+  ],
+  "exercises": [],
+  "practice": [
+   {
+    "name": "⁦⁦⁦Learn Git Branching⁩⁩⁩",
+    "note": "تدرب على ⁦⁦⁦Git⁩⁩⁩ كأنه لعبة",
+    "url": "https://learngitbranching.js.org/"
+   },
+   {
+    "name": "⁦Google Scholar⁩",
+    "note": "دور على دراسات سابقة",
+    "url": "https://scholar.google.com/"
+   }
+  ]
+ },
+ {
+  "code": "TM355",
+  "name": "تقنية الاتصالات",
+  "en": "Communications Technology",
+  "units": 8,
+  "price": 200,
+  "summer": 300,
+  "books": 13,
+  "stage": 8,
+  "level": "صعبة",
+  "icon": "cable.connector",
+  "about": "شلون البيانات تنتقل فعلياً: التعديل، الألياف، ⁦DSL⁩، تصحيح الأخطاء وقانون شانون.",
+  "prereq": [
+   "T215B"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "⁦TM355⁩ شرح وأنشطة",
+    "channel": "⁦Ruby San⁩",
+    "count": 29,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=Ej8Wo4Eo4ik&list=PLfp59bBubo4QhfA37cWk17cBCgHrEASR8",
+    "id": "TM355-v1"
+   },
+   {
+    "title": "مراجعة ⁦TM355⁩",
+    "channel": "⁦jasmen syria⁩",
+    "count": 7,
+    "tag": "مراجعة",
+    "url": "https://www.youtube.com/watch?v=Dfidi5yIfm4&list=PLMaM13Q1fZvCYXmqyu40cLtfg_0gFpQut",
+    "id": "TM355-v2"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "طبقات ⁦OSI⁩",
+    "body": "سبع طبقات. الأولى فيزيائية (الإشارة)، والثانية ربط البيانات (الإطارات).",
+    "code": "",
+    "id": "TM355-l1"
+   },
+   {
+    "title": "التعديل",
+    "body": "نحمّل البيانات على موجة بتغيير السعة أو التردد أو الطور. ⁦QAM⁩ تغير السعة والطور مع بعض.",
+    "code": "16-QAM = 4 بت لكل رمز",
+    "id": "TM355-l2"
+   },
+   {
+    "title": "قانون شانون",
+    "body": "يعطيك أقصى سرعة نظرية للقناة. ⁦S/N⁩ نسبة عادية مو ⁦dB⁩.",
+    "code": "C = B · log₂(1 + S/N)",
+    "id": "TM355-l3"
+   },
+   {
+    "title": "الديسيبل",
+    "body": "مقياس لوغاريتمي للقدرة.",
+    "code": "dB = 10·log₁₀(P2/P1)\nالضعف ≈ 3 dB",
+    "id": "TM355-l4"
+   },
+   {
+    "title": "كشف وتصحيح الأخطاء",
+    "body": "⁦Parity⁩ تكشف خطأ واحد. وهامنق تصححه.",
+    "code": "",
+    "id": "TM355-l5"
+   },
+   {
+    "title": "الألياف و⁦OFDMA⁩",
+    "body": "الألياف تنقل بالضوء بفقد قليل. و⁦OFDMA⁩ توزع حاملات فرعية على المستخدمين.",
+    "code": "",
+    "id": "TM355-l6"
+   }
+  ],
+  "questions": [
+   {
+    "q": "⁦16-QAM⁩ تحمل كم بت لكل رمز؟",
+    "options": [
+     "⁦4⁩",
+     "⁦16⁩",
+     "⁦2⁩",
+     "⁦8⁩"
+    ],
+    "why": "⁦log₂16 = 4.⁩",
+    "id": "TM355-q1"
+   },
+   {
+    "q": "قانون شانون يعطينا:",
+    "options": [
+     "أقصى سرعة نظرية للقناة",
+     "عدد المستخدمين",
+     "طول الكيبل",
+     "لون الضوء"
+    ],
+    "why": "حسب عرض النطاق ونسبة الإشارة للضوضاء.",
+    "id": "TM355-q2"
+   },
+   {
+    "q": "قناة ⁦B = 1 MHz⁩ و ⁦S/N = 15⁩، السعة:",
+    "options": [
+     "⁦4 Mbit/s⁩",
+     "⁦15 Mbit/s⁩",
+     "⁦16 Mbit/s⁩",
+     "⁦1 Mbit/s⁩"
+    ],
+    "why": "⁦log₂(16) = 4.⁩",
+    "id": "TM355-q3"
+   },
+   {
+    "q": "مضاعفة القدرة تساوي تقريباً:",
+    "options": [
+     "⁦3 dB⁩",
+     "⁦2 dB⁩",
+     "⁦10 dB⁩",
+     "⁦6 dB⁩"
+    ],
+    "why": "⁦10·log₁₀2 ≈ 3.01.⁩",
+    "id": "TM355-q4"
+   },
+   {
+    "q": "الطبقة الأولى بـ ⁦OSI⁩:",
+    "options": [
+     "الفيزيائية",
+     "ربط البيانات",
+     "الشبكة",
+     "التطبيقات"
+    ],
+    "why": "تتعامل مع الإشارة نفسها.",
+    "id": "TM355-q5"
+   },
+   {
+    "q": "بت الـ ⁦Parity⁩ الواحد يقدر:",
+    "options": [
+     "يكشف خطأ بت واحد",
+     "يصحح أي خطأ",
+     "يكشف خطأين دايم",
+     "يشفر الرسالة"
+    ],
+    "why": "خطأين يلغون بعض وما ينكشفون.",
+    "id": "TM355-q6"
+   },
+   {
+    "q": "ميزة الألياف على النحاس:",
+    "options": [
+     "فقد أقل وما تتأثر بالتشويش الكهربائي",
+     "أرخص بالتركيب دايم",
+     "تنقل كهرباء أكثر",
+     "ما تحتاج أجهزة"
+    ],
+    "why": "تنقل بالضوء.",
+    "id": "TM355-q7"
+   },
+   {
+    "q": "⁦QAM⁩ تغير بالموجة:",
+    "options": [
+     "السعة والطور",
+     "التردد فقط",
+     "السعة فقط",
+     "الاتجاه"
+    ],
+    "why": "عشان تحمل بتات أكثر.",
+    "id": "TM355-q8"
+   },
+   {
+    "q": "مسافة هامنق بين ⁦1010⁩ و ⁦1001⁩:",
+    "options": [
+     "⁦2⁩",
+     "⁦1⁩",
+     "⁦4⁩",
+     "⁦3⁩"
+    ],
+    "why": "يختلفون بخانتين.",
+    "id": "TM355-q9"
+   }
+  ],
+  "exercises": [
+   {
+    "title": "حاسبة شانون",
+    "lang": "python",
+    "task": "احسب السعة لقناة ⁦20 MHz⁩ ونسبة ⁦SNR = 30 dB⁩. الناتج بالـ ⁦Mbit/s⁩ وقرّبه لخانة.",
+    "steps": [
+     "حوّل ⁦dB⁩ إلى نسبة: ⁦10^(dB/10)⁩",
+     "طبق القانون",
+     "قرّب الناتج"
+    ],
+    "hint": "⁦30 dB⁩ تساوي نسبة ⁦1000⁩.",
+    "solution": "from math import log2\n\nsnr = 10 ** (30 / 10)\nprint(round(20 * log2(1 + snr), 1))",
+    "output": "199.3",
+    "id": "TM355-e1"
+   }
+  ],
+  "practice": [
+   {
+    "name": "⁦Cisco NetAcad⁩",
+    "note": "دورات شبكات و ⁦Packet Tracer⁩",
+    "url": "https://www.netacad.com/"
+   }
+  ]
+ },
+ {
+  "code": "TM471-II",
+  "name": "مشروع التخرج ⁦2⁩",
+  "en": "Graduation Project II",
+  "units": 4,
+  "price": 100,
+  "summer": 150,
+  "books": 13,
+  "stage": 8,
+  "level": "تحتاج وقت",
+  "icon": "graduationcap",
+  "about": "تبني المشروع وتختبره وتكتب الكتاب وتناقشه قدام اللجنة.",
+  "prereq": [
+   "TM471-I"
+  ],
+  "prereqNote": "",
+  "videos": [
+   {
+    "title": "كتاب مشروع التخرج وتنسيقه",
+    "channel": "⁦Bob⁩",
+    "count": 7,
+    "tag": "شرح",
+    "url": "https://www.youtube.com/watch?v=LpEWzlGYIh4&list=PLX_0q_AFIQEY",
+    "id": "TM471-II-v1"
+   },
+   {
+    "title": "⁦Git⁩ و ⁦GitHub⁩ بالعربي",
+    "channel": "⁦Elzero Web School⁩",
+    "count": 20,
+    "tag": "مهارة",
+    "url": "https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF",
+    "id": "TM471-II-v2"
+   }
+  ],
+  "lessons": [
+   {
+    "title": "البناء على مراحل",
+    "body": "خلص نسخة بسيطة تشتغل أول، وبعدها زيد المميزات.",
+    "code": "",
+    "id": "TM471-II-l1"
+   },
+   {
+    "title": "الاختبار",
+    "body": "سو جدول حالات اختبار: المدخل، المتوقع، الفعلي.",
+    "code": "",
+    "id": "TM471-II-l2"
+   },
+   {
+    "title": "كتابة الكتاب",
+    "body": "اكتب أول بأول. وكل صورة لها رقم وشرح.",
+    "code": "",
+    "id": "TM471-II-l3"
+   },
+   {
+    "title": "المناقشة",
+    "body": "⁦10⁩ إلى ⁦15⁩ شريحة، وعرض حي، ونسخة فيديو احتياط إذا خرب العرض.",
+    "code": "",
+    "id": "TM471-II-l4"
+   },
+   {
+    "title": "افهم كودك",
+    "body": "اللجنة تسأل: ليش اخترت هالحل؟ لازم تشرح كل جزء حتى لو استعنت بالذكاء الاصطناعي.",
+    "code": "",
+    "id": "TM471-II-l5"
+   }
+  ],
+  "questions": [
+   {
+    "q": "⁦MVP⁩ تعني:",
+    "options": [
+     "أبسط نسخة تشتغل وتحقق الهدف",
+     "النسخة النهائية الكاملة",
+     "عرض تقديمي للجنة",
+     "قاعدة بيانات"
+    ],
+    "why": "⁦Minimum Viable Product.⁩",
+    "id": "TM471-II-q1"
+   },
+   {
+    "q": "حالة الاختبار لازم يكون فيها:",
+    "options": [
+     "المدخل والناتج المتوقع والفعلي",
+     "اسم المشرف فقط",
+     "الكود كامل",
+     "رأي الزملاء"
+    ],
+    "why": "عشان تقارن وتثبت.",
+    "id": "TM471-II-q2"
+   },
+   {
+    "q": "أفضل احتياط لعطل العرض الحي:",
+    "options": [
+     "فيديو مسجل للبرنامج",
+     "إلغاء المناقشة",
+     "شرح بدون شي",
+     "تغيير المشروع"
+    ],
+    "why": "دايم جهزه قبل.",
+    "id": "TM471-II-q3"
+   },
+   {
+    "q": "إذا سألتك اللجنة عن شي ما تعرفه:",
+    "options": [
+     "قول ما أعرف واشرح شلون بتبحث",
+     "اخترع جواب",
+     "غيّر الموضوع",
+     "اسكت"
+    ],
+    "why": "الصدق أقوى من جواب غلط.",
+    "id": "TM471-II-q4"
+   },
+   {
+    "q": "متى تكتب الكتاب؟",
+    "options": [
+     "أول بأول مع الشغل",
+     "بآخر أسبوع",
+     "بعد المناقشة",
+     "ما يحتاج كتاب"
+    ],
+    "why": "تنسى التفاصيل إذا أجلت.",
+    "id": "TM471-II-q5"
+   }
+  ],
+  "exercises": [],
+  "practice": [
+   {
+    "name": "⁦⁦⁦Learn Git Branching⁩⁩⁩",
+    "note": "تدرب على ⁦⁦⁦Git⁩⁩⁩ كأنه لعبة",
+    "url": "https://learngitbranching.js.org/"
+   },
+   {
+    "name": "⁦GitHub⁩",
+    "note": "ارفع مشروعك وخله واجهة أعمالك",
+    "url": "https://github.com/"
+   }
+  ]
+ }
+]

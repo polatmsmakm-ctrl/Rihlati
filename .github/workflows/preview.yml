@@ -1,0 +1,24 @@
+name: Screenshots
+on:
+  workflow_dispatch:
+jobs:
+  shots:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen generate
+      - name: Build for simulator and capture
+        run: |
+          set -e
+          xcodebuild -project Rihlati.xcodeproj -scheme Rihlati -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath sim CODE_SIGNING_ALLOWED=NO build | tail -30
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k,v in d.items() if 'iOS' in k for x in v if 'iPhone' in x['name']][-1])")
+          xcrun simctl bootstatus "$ID" -b
+          xcrun simctl install "$ID" sim/Build/Products/Debug-iphonesimulator/Rihlati.app
+          mkdir shots
+          for t in 0 1 2 3 4; do
+            xcrun simctl launch --terminate-running-process "$ID" com.rashid.rihlati -startTab $t
+            sleep 6
+            xcrun simctl io "$ID" screenshot shots/tab$t.png
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: shots, path: shots }
