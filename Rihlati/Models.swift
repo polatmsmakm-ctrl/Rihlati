@@ -1,6 +1,8 @@
 import Foundation
 
-struct Video: Decodable, Identifiable { let id, title, channel, tag, url: String; let count: Int }
+struct Lecture: Decodable, Identifiable { let id, title: String }
+/// items فاضية إذا الجامعة تمنع تشغيل فيديوهاتها خارج يوتيوب.
+struct Video: Decodable, Identifiable { let id, title, channel, tag, url: String; let count: Int; let items: [Lecture] }
 struct Lesson: Decodable, Identifiable { let id, title, body, code: String }
 struct Exercise: Decodable, Identifiable { let id, title, lang, task: String; let steps: [String]; let hint, solution, output: String }
 struct Practice: Decodable, Identifiable { let name, note, url: String; var id: String { url } }
@@ -68,4 +70,6 @@ struct StudyProgress: Codable {
     var remindDays: Set<Int> = [1, 2, 3, 4, 5]   // 1 = الأحد
     var remindHour = 20
     var remindMinute = 0
+    /// اختياري لازم، عشان التقدم المحفوظ من النسخ القديمة ينقرا عادي.
+    var watched: Set<String>?
 }

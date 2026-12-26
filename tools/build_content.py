@@ -8,6 +8,18 @@ C = A + B
 from videos import VIDEOS
 assert set(VIDEOS)=={c["code"] for c in C}
 for c in C: c["videos"]=[dict(v) for v in VIDEOS[c["code"]]]
+# قوائم المحاضرات من فحص "Check videos". القائمة الفاضية معناها الجامعة تمنع التشغيل خارج يوتيوب.
+LISTS=json.load(open(pathlib.Path(__file__).parent/"playlists.json"))
+def clean(t):
+    t=re.sub(r"^\[CS161 FA25\] |^COMP1531 |^CS61B 2023, Lec 12 |^CS169 Fa19 (?=\d)|^College Algebra - (?=Lecture)|^Digital Circuits - (?=Lecture)|^Introduction to Algorithms - ","",t)
+    t=re.sub(r"\s*\| MIT .*$| - CS50's Understanding Technology 2017$| \(CMU Intro to Database Systems\)$| \((ETH Zurich, )?Spring 2017\)$| \(2020\)$","",t)
+    t=re.sub(r"\s*- (Carnegie Mellon|CMU) - (Comp\. Arch\.|Computer Architecture).*$","",t)
+    return re.sub(r"\s+"," ",t).strip()
+for c in C:
+    for v in c["videos"]:
+        items=LISTS[re.search(r"list=([\w-]+)|v=([\w-]+)$",v["url"]).group(0).split("=")[1]]
+        v["items"]=[dict(id=i,title=clean(t)) for i,t in items]
+        if items: v["count"]=len(items)
 order=[1,2,3,4,5,6,7,8]
 C.sort(key=lambda c: order.index(c["stage"]))
 errs=[]
@@ -69,6 +81,8 @@ for c in C:
     for k in ("name","about","prereqNote"): c[k]=iso(c[k])
     for l in c["lessons"]: l["title"]=iso(l["title"]); l["body"]=iso(l["body"])
     for v in c["videos"]: v["title"]=iso(v["title"]); v["channel"]=iso(v["channel"])
+    for v in c["videos"]:
+        for x in v["items"]: x["title"]=iso(x["title"])
     for e in c["exercises"]:
         for k in ("title","task","hint"): e[k]=iso(e[k])
         e["steps"]=[iso(x) for x in e["steps"]]

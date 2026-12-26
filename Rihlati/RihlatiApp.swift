@@ -2,6 +2,7 @@ import SwiftUI
 
 @main
 struct RihlatiApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @StateObject private var store = Store()
     var body: some Scene {
         WindowGroup {
@@ -54,6 +55,11 @@ struct StartView: View {
         if let shot = UserDefaults.standard.string(forKey: "shot"), let c = Library.courses.first(where: { $0.code == "TM105" }) {
             NavigationStack {
                 switch shot {
+                case "player", "land":
+                    PlayerView(PlayTarget(Library.courses.first { $0.code == "M269" }!.videos[0])!)
+                        .task { if shot == "land" { try? await Task.sleep(nanoseconds: 3_000_000_000); Orientation.rotate(.landscapeRight) } }
+                case "mylist":
+                    PlayerView(PlayTarget(MyLink(title: "قائمتي", url: "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J"))!)
                 case "videos": CourseView(course: c, part: .videos)
                 case "code": CourseView(course: c, part: .code)
                 case "quiz": QuizView(title: "كوز", questions: Array(Library.courses[0].questions.dropFirst(5)), course: nil, exam: false)

@@ -79,6 +79,15 @@ final class Store: ObservableObject {
         if p.lessons.contains(id) { p.lessons.remove(id) } else { p.lessons.insert(id); markToday() }
     }
 
+    func isWatched(_ id: String) -> Bool { p.watched?.contains(id) ?? false }
+
+    func setWatched(_ id: String, _ on: Bool) {
+        var s = p.watched ?? []
+        if on { s.insert(id) } else { s.remove(id) }
+        p.watched = s
+        if on { markToday() }
+    }
+
     func toggleExercise(_ id: String) {
         if p.exercises.contains(id) { p.exercises.remove(id) } else { p.exercises.insert(id); markToday() }
     }

@@ -172,6 +172,168 @@
     "count": 40,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=1Amt_-uB9QQ&list=PLD52B4F96C55F2750",
+    "items": [
+     {
+      "id": "1Amt_-uB9QQ",
+      "title": "⁦Lecture 1 - Numbers⁩"
+     },
+     {
+      "id": "N7xVAmn10Xg",
+      "title": "⁦Lecture 2 - Language of mathematics⁩"
+     },
+     {
+      "id": "SQI97IAUqo8",
+      "title": "⁦Lecture 3 - the Powers That Be - Exponents⁩"
+     },
+     {
+      "id": "N6UlqPA2RrQ",
+      "title": "⁦Lecture 4 Part I⁩"
+     },
+     {
+      "id": "SPznX3uQvp0",
+      "title": "⁦Lecture 4 P2 - Polynomial Expressions⁩"
+     },
+     {
+      "id": "eRErMP5sf-U",
+      "title": "⁦Lecture 5 - More Numbers and Geometry⁩"
+     },
+     {
+      "id": "G3xGqkzSSJ4",
+      "title": "⁦Lecture 6 - Graphs⁩"
+     },
+     {
+      "id": "s437HDMl-ok",
+      "title": "⁦Lecture 7 - Graphs⁩"
+     },
+     {
+      "id": "TpjB0SwQ_lQ",
+      "title": "⁦Lecture 8 - Graphs⁩"
+     },
+     {
+      "id": "PTf1-bOFPBg",
+      "title": "⁦Lecture 9 - Functions and Their Graphs⁩"
+     },
+     {
+      "id": "4xbSlU3_R2w",
+      "title": "⁦Lecture10 - Functions and Their Graphs⁩"
+     },
+     {
+      "id": "I6-Yaxh6vps",
+      "title": "⁦Lecture 11 - Functions and Their Graphs⁩"
+     },
+     {
+      "id": "hEwxPxFYJdQ",
+      "title": "⁦Lecture12 - Functions & Their Graphs⁩"
+     },
+     {
+      "id": "l4D9ulkubGU",
+      "title": "⁦Lecture 13 - Functions & Their Graphs⁩"
+     },
+     {
+      "id": "3Wb6zNAoqIc",
+      "title": "⁦Lecture 14 - Functions & Their Graphs⁩"
+     },
+     {
+      "id": "43an6fuCIU4",
+      "title": "⁦Lecture15 - Equations in One Variable⁩"
+     },
+     {
+      "id": "oZI0O91FYPU",
+      "title": "⁦Lecture 16 - Equations in One Variable⁩"
+     },
+     {
+      "id": "76ly608YlAA",
+      "title": "⁦Lecture 17 - Equations in One Variable⁩"
+     },
+     {
+      "id": "D9pYSbUzaVM",
+      "title": "⁦Lecture 18 - Equations in One Variable⁩"
+     },
+     {
+      "id": "iQgduCW4OtA",
+      "title": "⁦Lecture 19 - Equations in One Variable⁩"
+     },
+     {
+      "id": "JJC-v9NFrc0",
+      "title": "⁦Lecture 20⁩"
+     },
+     {
+      "id": "6xz19v_b5LU",
+      "title": "⁦Lecture 21 - Inequalities in One Variable⁩"
+     },
+     {
+      "id": "DrjAJAFV-Go",
+      "title": "⁦Lecture 22 - Inequalities in One Variable⁩"
+     },
+     {
+      "id": "7E3FfTr5nxw",
+      "title": "⁦Lecture 23 - Polynomial and Rational Functions⁩"
+     },
+     {
+      "id": "OzBUd5m4KHA",
+      "title": "⁦Lecture 24 - Polynomial and Rational Functions⁩"
+     },
+     {
+      "id": "RT1AJHgHGOo",
+      "title": "⁦Lecture 25 - Locating the Zeros of a Polynomial Function⁩"
+     },
+     {
+      "id": "tAfLEocGgDs",
+      "title": "⁦Lecture 26 - Locating the Zeroes of a Polynomial Function⁩"
+     },
+     {
+      "id": "sRgmtojZGFg",
+      "title": "⁦Lecture 27 - Rational Functions⁩"
+     },
+     {
+      "id": "5SFL2a_LqZE",
+      "title": "⁦Lecture 28 - Exponential Functions⁩"
+     },
+     {
+      "id": "VuL890FP6iQ",
+      "title": "⁦Lecture 29 - Logarithmic Functions⁩"
+     },
+     {
+      "id": "4sF2IuP5R0w",
+      "title": "⁦Lecture 30 - Logarithmic Functions⁩"
+     },
+     {
+      "id": "_EdC6SLrd_0",
+      "title": "⁦Lecture 31 - Exponential Functions⁩"
+     },
+     {
+      "id": "lQQSnWuX2PA",
+      "title": "⁦Lecture 32 - Systems of Linear Equations⁩"
+     },
+     {
+      "id": "OC3H2-IQaw4",
+      "title": "⁦Lecture 33 - Systems of Linear Equations⁩"
+     },
+     {
+      "id": "9VGvIyrR83M",
+      "title": "⁦Lecture 34 - System of Non-Linear Equations⁩"
+     },
+     {
+      "id": "uUSF1eJBAfI",
+      "title": "⁦Lecture 35 - Sequences⁩"
+     },
+     {
+      "id": "6TtWo-A2JSE",
+      "title": "⁦Lecture 36 - Sequences⁩"
+     },
+     {
+      "id": "kL41BVDKcrA",
+      "title": "⁦Lecture 37 - Series & Induction⁩"
+     },
+     {
+      "id": "hfvms_LAZtM",
+      "title": "⁦Lecture 38 - The Binominal Theorem⁩"
+     },
+     {
+      "id": "8956s-LzaLM",
+      "title": "⁦College Algebra Lecture 39⁩"
+     }
+    ],
     "id": "MT101-v1"
    }
   ]
@@ -446,6 +608,252 @@
     "count": 61,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=J_d1fJy90GY&list=PLbRMhDVUMngcx5xHChJ-f7ofxZI4JzuQR",
+    "items": [
+     {
+      "id": "J_d1fJy90GY",
+      "title": "⁦Programming in Java⁩"
+     },
+     {
+      "id": "OjdT2l-EZJA",
+      "title": "⁦Lecture 01: Introduction⁩"
+     },
+     {
+      "id": "VksxhzfD8kQ",
+      "title": "⁦Lecture 02: Java Programming Steps⁩"
+     },
+     {
+      "id": "1B5ppTif5ZY",
+      "title": "⁦Lecture 03: Java Tools and Resources⁩"
+     },
+     {
+      "id": "2duE6dWb6dY",
+      "title": "⁦Lecture 04: Demonstration - I⁩"
+     },
+     {
+      "id": "0pzR2FGTEhk",
+      "title": "⁦Lecture 05: Java Applet Programming⁩"
+     },
+     {
+      "id": "DLyCB2a4Tb4",
+      "title": "⁦Lecture 06: Demonstration-II⁩"
+     },
+     {
+      "id": "K9gQwLeNXyw",
+      "title": "⁦Lecture 07: Encapsulation⁩"
+     },
+     {
+      "id": "4wZ_3oLoYiY",
+      "title": "⁦Lecture 08: Demonstration-III⁩"
+     },
+     {
+      "id": "Ep1UB12YkzI",
+      "title": "⁦Lecture 09: Java Programming Insights⁩"
+     },
+     {
+      "id": "o_2f3rujJUo",
+      "title": "⁦Lecture 10: Demonstration-IV⁩"
+     },
+     {
+      "id": "VNvyB0wjE5Y",
+      "title": "⁦Lecture 11:Java Static Scope Rule⁩"
+     },
+     {
+      "id": "eKckLidjtP8",
+      "title": "⁦Lecture 12: Demonstration-V⁩"
+     },
+     {
+      "id": "rxsl1TzcEgg",
+      "title": "⁦Lecture 13: Inheritance⁩"
+     },
+     {
+      "id": "Xpw11pR41ps",
+      "title": "⁦Lecture 14: Demonstration-VI⁩"
+     },
+     {
+      "id": "t4GPGkLh4Vg",
+      "title": "⁦Lecture 15: Information Hiding⁩"
+     },
+     {
+      "id": "UarOS8o-_7Q",
+      "title": "⁦Lecture 16: Demonstration-VII⁩"
+     },
+     {
+      "id": "TwU3cv1FFis",
+      "title": "⁦Lecture 17: Packages-I⁩"
+     },
+     {
+      "id": "cXtUhpZJYz8",
+      "title": "⁦Lecture 18: Packages-II⁩"
+     },
+     {
+      "id": "ujwFdWjw8uY",
+      "title": "⁦Lecture 19: Demonstration-VIII⁩"
+     },
+     {
+      "id": "qgBv1_Plldo",
+      "title": "⁦Lecture 20: Interface-I⁩"
+     },
+     {
+      "id": "nFH-Hm8iTR0",
+      "title": "⁦Lecture 21: Interface-II⁩"
+     },
+     {
+      "id": "NfC_WDL5ugo",
+      "title": "⁦Lecture 22: Demonstration-IX⁩"
+     },
+     {
+      "id": "vUov8EkjZjU",
+      "title": "⁦Lecture 23: Exception Handling-I⁩"
+     },
+     {
+      "id": "QFbxzynUij4",
+      "title": "⁦Lecture 24: Exception Handling-II⁩"
+     },
+     {
+      "id": "W4Zve_x0o30",
+      "title": "⁦Lecture 25: Exception Handling-III⁩"
+     },
+     {
+      "id": "DATCrVTsPcU",
+      "title": "⁦Lecture 26: Demonstration-X⁩"
+     },
+     {
+      "id": "6rYOyIGfy3w",
+      "title": "⁦Lecture 27: Multithreading-I⁩"
+     },
+     {
+      "id": "Kni0HMvq1Ig",
+      "title": "⁦Lecture 28: Multithreading-II⁩"
+     },
+     {
+      "id": "gTUa53wRwA8",
+      "title": "⁦Lecture 29: Demonstration-XI⁩"
+     },
+     {
+      "id": "lYuj9nn0PBU",
+      "title": "⁦Lecture 30: I-O Stream-I⁩"
+     },
+     {
+      "id": "fnFQWtZZE-4",
+      "title": "⁦Lecture 31: I-O Stream-II⁩"
+     },
+     {
+      "id": "yaMB5waxHK4",
+      "title": "⁦Lecture 32: I-O Stream-III⁩"
+     },
+     {
+      "id": "nAmHYh-1_eI",
+      "title": "⁦Lecture 33: Demonstration-XII⁩"
+     },
+     {
+      "id": "cC_Ij7WmP_k",
+      "title": "⁦Lecture 34: Applet Programming—I⁩"
+     },
+     {
+      "id": "WA4FDPTZsQk",
+      "title": "⁦Lecture 35: Applet Programming—II⁩"
+     },
+     {
+      "id": "hDgPoi7PrzM",
+      "title": "⁦Lecture 36: Applet Programming--III⁩"
+     },
+     {
+      "id": "8bpt6loanHM",
+      "title": "⁦Lecture 37: Demonstration-XIII⁩"
+     },
+     {
+      "id": "2LuqZ9t0ciE",
+      "title": "⁦Lecture 38: Demonstration-XIV⁩"
+     },
+     {
+      "id": "Vtc-eipVgL0",
+      "title": "⁦Lecture 39: AWT Programming—I⁩"
+     },
+     {
+      "id": "QWg4D2Yvrak",
+      "title": "⁦Lecture 40: AWT Programming—II⁩"
+     },
+     {
+      "id": "uffpa4o7-9E",
+      "title": "⁦Lecture 41: Demonstration-XV⁩"
+     },
+     {
+      "id": "4La3ChRGCtY",
+      "title": "⁦Lecture 42: AWT Programming--III⁩"
+     },
+     {
+      "id": "mQj34vUhpts",
+      "title": "⁦Lecture 43: Swing—I⁩"
+     },
+     {
+      "id": "FY3g4gGPhio",
+      "title": "⁦Lecture 44: Swing—II⁩"
+     },
+     {
+      "id": "r8068SmxFXo",
+      "title": "⁦Lecture 45: Demonstration-XVI⁩"
+     },
+     {
+      "id": "QBLZ4aD-SiQ",
+      "title": "⁦Lecture 46: Demonstration-XVII⁩"
+     },
+     {
+      "id": "0Gnmx3mQeFA",
+      "title": "⁦Lecture 47: Demonstration-XVIII⁩"
+     },
+     {
+      "id": "A-nBeR_2s7I",
+      "title": "⁦Lecture 48: Networking with Java⁩"
+     },
+     {
+      "id": "iJUQHvsU68c",
+      "title": "⁦Lecture 49: Demonstration-XIX⁩"
+     },
+     {
+      "id": "ajhWv31oN1k",
+      "title": "⁦Lecture 50: JDBC—I⁩"
+     },
+     {
+      "id": "v5vLuCBv8vg",
+      "title": "⁦Lecture 51: JDBC—II⁩"
+     },
+     {
+      "id": "eEqPrlu28Sc",
+      "title": "⁦Lecture 52: JDBC—III⁩"
+     },
+     {
+      "id": "0PYh9Y-igz4",
+      "title": "⁦Lecture 53: Demonstration—XX⁩"
+     },
+     {
+      "id": "j7fpQ6U4jvI",
+      "title": "⁦Lecture 54: Demonstration—XXI⁩"
+     },
+     {
+      "id": "khXT_gUNlRc",
+      "title": "⁦Lecture 55: Demonstration—XXII⁩"
+     },
+     {
+      "id": "IWORtnqgzEQ",
+      "title": "⁦Lecture 56: Case Studies—I⁩"
+     },
+     {
+      "id": "1JH31fFyGjY",
+      "title": "⁦Lecture 57: Case Studies—II⁩"
+     },
+     {
+      "id": "1PgVAM5kkNs",
+      "title": "⁦Lecture 58: Case Studies—III⁩"
+     },
+     {
+      "id": "sRJPJVN1dJQ",
+      "title": "⁦Lecture 59: Case Studies—IV⁩"
+     },
+     {
+      "id": "Nwwtio_Qd2I",
+      "title": "⁦Lecture 60: Case Studies—V⁩"
+     }
+    ],
     "id": "TM105-v1"
    },
    {
@@ -454,6 +862,7 @@
     "count": 28,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=KkMDCCdjyW8&list=PL84A56BC7F4A1F852",
+    "items": [],
     "id": "TM105-v2"
    }
   ]
@@ -716,6 +1125,52 @@
     "count": 11,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V",
+    "items": [
+     {
+      "id": "OvKCESUCWII",
+      "title": "⁦CS50P - Introduction⁩"
+     },
+     {
+      "id": "JP7ITIXGpHk",
+      "title": "⁦CS50P - Lecture 0 - Functions, Variables⁩"
+     },
+     {
+      "id": "_b6NgY_pMdw",
+      "title": "⁦CS50P - Lecture 1 - Conditionals⁩"
+     },
+     {
+      "id": "-7xg8pGcP6w",
+      "title": "⁦CS50P - Lecture 2 - Loops⁩"
+     },
+     {
+      "id": "LW7g1169v7w",
+      "title": "⁦CS50P - Lecture 3 - Exceptions⁩"
+     },
+     {
+      "id": "MztLZWibctI",
+      "title": "⁦CS50P - Lecture 4 - Libraries⁩"
+     },
+     {
+      "id": "tIrcxwLqzjQ",
+      "title": "⁦CS50P - Lecture 5 - Unit Tests⁩"
+     },
+     {
+      "id": "KD-Yoel6EVQ",
+      "title": "⁦CS50P - Lecture 6 - File I/O⁩"
+     },
+     {
+      "id": "hy3sd9MOAcc",
+      "title": "⁦CS50P - Lecture 7 - Regular Expressions⁩"
+     },
+     {
+      "id": "e4fwY9ZsxPw",
+      "title": "⁦CS50P - Lecture 8 - Object-Oriented Programming⁩"
+     },
+     {
+      "id": "6pgodt1mezg",
+      "title": "⁦CS50P - Lecture 9 - Et Cetera⁩"
+     }
+    ],
     "id": "M110-v1"
    },
    {
@@ -724,6 +1179,160 @@
     "count": 38,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA",
+    "items": [
+     {
+      "id": "nykOeWgQcHM",
+      "title": "⁦1. What is Computation?⁩"
+     },
+     {
+      "id": "Y6J8I056Ffw",
+      "title": "⁦Shell vs. Editor⁩"
+     },
+     {
+      "id": "F-_PKUUM-qY",
+      "title": "⁦Python vs. Math⁩"
+     },
+     {
+      "id": "EFCdr_43qmU",
+      "title": "⁦Bindings⁩"
+     },
+     {
+      "id": "0jljZRnHwOI",
+      "title": "⁦2. Branching and Iteration⁩"
+     },
+     {
+      "id": "w4uxYDPsjbw",
+      "title": "⁦Strings⁩"
+     },
+     {
+      "id": "lniF6ys2CIk",
+      "title": "⁦Comparisons⁩"
+     },
+     {
+      "id": "jjbWNcIjmzc",
+      "title": "⁦Branching⁩"
+     },
+     {
+      "id": "P-0w8xWcnDQ",
+      "title": "⁦While Loops⁩"
+     },
+     {
+      "id": "mrvBnZIEsZY",
+      "title": "⁦For Loops⁩"
+     },
+     {
+      "id": "SE4P7IVCunE",
+      "title": "⁦3. String Manipulation, Guess and Check, Approximations, Bisection⁩"
+     },
+     {
+      "id": "-jjUoTiaSHw",
+      "title": "⁦String Manipulations⁩"
+     },
+     {
+      "id": "4WtaFLayz_w",
+      "title": "⁦For Loops With Strings⁩"
+     },
+     {
+      "id": "MjbuarJ7SE0",
+      "title": "⁦4. Decomposition, Abstraction, and Functions⁩"
+     },
+     {
+      "id": "4gPwo38MNss",
+      "title": "⁦Function Calls⁩"
+     },
+     {
+      "id": "QaOHeMnpnmU",
+      "title": "⁦Functions as Arguments⁩"
+     },
+     {
+      "id": "RvRKT-jXvko",
+      "title": "⁦5. Tuples, Lists, Aliasing, Mutability, and Cloning⁩"
+     },
+     {
+      "id": "ncpb4wIsQu8",
+      "title": "⁦Tuples⁩"
+     },
+     {
+      "id": "zYVWQpCitKQ",
+      "title": "⁦Simple Lists⁩"
+     },
+     {
+      "id": "SrkqbLOQcEo",
+      "title": "⁦List Operations⁩"
+     },
+     {
+      "id": "FKp-6sojt9A",
+      "title": "⁦List Aliasing/Mutation⁩"
+     },
+     {
+      "id": "WPSeyjX1-4s",
+      "title": "⁦6. Recursion and Dictionaries⁩"
+     },
+     {
+      "id": "9H6muyZjms0",
+      "title": "⁦7. Testing, Debugging, Exceptions, and Assertions⁩"
+     },
+     {
+      "id": "5McjE8e5gIg",
+      "title": "⁦Black Box and Glass Box Testing⁩"
+     },
+     {
+      "id": "-wz4iU2V-Yo",
+      "title": "⁦Errors⁩"
+     },
+     {
+      "id": "0Whyfs88TYE",
+      "title": "⁦Exceptions⁩"
+     },
+     {
+      "id": "-DP1i2ZU9gk",
+      "title": "⁦8. Object Oriented Programming⁩"
+     },
+     {
+      "id": "vqn_yk5aFcI",
+      "title": "⁦Class Definition⁩"
+     },
+     {
+      "id": "2__KumJsGXc",
+      "title": "⁦Class Instance⁩"
+     },
+     {
+      "id": "goalLDamePE",
+      "title": "⁦Methods⁩"
+     },
+     {
+      "id": "_ax4eNMI9Dw",
+      "title": "⁦Method Call⁩"
+     },
+     {
+      "id": "qq7I2MQNrtU",
+      "title": "⁦Special Methods⁩"
+     },
+     {
+      "id": "FlGjISF3l78",
+      "title": "⁦9. Python Classes and Inheritance⁩"
+     },
+     {
+      "id": "C_pgH5QhIZ8",
+      "title": "⁦Getters and Setters⁩"
+     },
+     {
+      "id": "8s0d87sjy1A",
+      "title": "⁦Subclass⁩"
+     },
+     {
+      "id": "o9nW0uBqvEo",
+      "title": "⁦10. Understanding Program Efficiency, Part 1⁩"
+     },
+     {
+      "id": "7lQXYl_L28w",
+      "title": "⁦11. Understanding Program Efficiency, Part 2⁩"
+     },
+     {
+      "id": "6LOwPhPDwVc",
+      "title": "⁦12. Searching and Sorting⁩"
+     }
+    ],
     "id": "M110-v2"
    }
   ]
@@ -938,6 +1547,104 @@
     "count": 24,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP61VNvICqk2HXJTonnKgAc9d",
+    "items": [
+     {
+      "id": "sbpCTjmw85g",
+      "title": "⁦Lecture 1: Predicates, Sets, and Proofs⁩"
+     },
+     {
+      "id": "_NYsYuzMLs0",
+      "title": "⁦Lecture 2: Contradiction and Induction⁩"
+     },
+     {
+      "id": "GOgA8JGUiwI",
+      "title": "⁦Lecture 3: Casework and Strong Induction⁩"
+     },
+     {
+      "id": "gVdrFsnOo_s",
+      "title": "⁦Lecture 4: State Machines⁩"
+     },
+     {
+      "id": "nqOPy2d6ihY",
+      "title": "⁦Lecture 5: Sums⁩"
+     },
+     {
+      "id": "6dQQAn4L24s",
+      "title": "⁦Lecture 6: Asymptotics⁩"
+     },
+     {
+      "id": "PvuwfciiH2U",
+      "title": "⁦Lecture 7: Recurrences⁩"
+     },
+     {
+      "id": "XW9xERSeenI",
+      "title": "⁦Lecture 8: Divisibility⁩"
+     },
+     {
+      "id": "Nn8nBPyzzQ0",
+      "title": "⁦Lecture 9: Modular Arithmetic⁩"
+     },
+     {
+      "id": "hRDOmMEZtPo",
+      "title": "⁦Lecture 10: Cryptography⁩"
+     },
+     {
+      "id": "cB0UijRfOCQ",
+      "title": "⁦Lecture 11: Graphs and Coloring⁩"
+     },
+     {
+      "id": "CEd313PPKXQ",
+      "title": "⁦Lecture 12: Matching⁩"
+     },
+     {
+      "id": "BVpOkj7W_xE",
+      "title": "⁦Lecture 13: Connectivity and Trees⁩"
+     },
+     {
+      "id": "E33i67e_X9Q",
+      "title": "⁦Lecture 14: Digraphs and DAGs⁩"
+     },
+     {
+      "id": "gwOxD51n3nc",
+      "title": "⁦Lecture 15: Relations and Counting⁩"
+     },
+     {
+      "id": "9X6HtUsxnDc",
+      "title": "⁦Lecture 16: Counting Techniques⁩"
+     },
+     {
+      "id": "sF5_cyLyyw0",
+      "title": "⁦Lecture 17: More Counting Techniques⁩"
+     },
+     {
+      "id": "Hjvy1w4ocQU",
+      "title": "⁦Lecture 18: Probability⁩"
+     },
+     {
+      "id": "wQBSalAFFC4",
+      "title": "⁦Lecture 19: Conditional Probability⁩"
+     },
+     {
+      "id": "qYia9FXN7Po",
+      "title": "⁦Lecture 20: Independence⁩"
+     },
+     {
+      "id": "WXIOdgaLCNM",
+      "title": "⁦Lecture 21: Random Variables⁩"
+     },
+     {
+      "id": "h6fbQD8NKKo",
+      "title": "⁦Lecture 22: Expectation⁩"
+     },
+     {
+      "id": "047B4UrEaNw",
+      "title": "⁦Lecture 23: Expectation and Variance⁩"
+     },
+     {
+      "id": "7FOFBqw1gMs",
+      "title": "⁦Lecture 24: Large Deviations: Chebyshev and Chernov Bound, Wrap Up⁩"
+     }
+    ],
     "id": "MT131-v1"
    }
   ]
@@ -1195,6 +1902,164 @@
     "count": 39,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=OT1kliTw0ko&list=PLu0nzW8Es1x3TmpwQRLMQwCtulEd43ZY8",
+    "items": [
+     {
+      "id": "OT1kliTw0ko",
+      "title": "⁦Lecture 1 Course Overview⁩"
+     },
+     {
+      "id": "13kyKkK37LM",
+      "title": "⁦Lecture 2 Using Objects⁩"
+     },
+     {
+      "id": "QR0wjehgaEs",
+      "title": "⁦Lecture 3 Defining Classes⁩"
+     },
+     {
+      "id": "ApqdElKE_ys",
+      "title": "⁦Lecture 4 Types and Conditionals⁩"
+     },
+     {
+      "id": "22faPDaUwWY",
+      "title": "⁦Lecture 5 Iteration and Arrays I⁩"
+     },
+     {
+      "id": "UxSsxKg8ciY",
+      "title": "⁦Lecture 6 Iteration and Arrays II⁩"
+     },
+     {
+      "id": "EC4nC_-p6d4",
+      "title": "⁦Lecture 7 Linked Lists I⁩"
+     },
+     {
+      "id": "aMyAAWJYKd8",
+      "title": "⁦Lecture 8 Linked Lists II⁩"
+     },
+     {
+      "id": "X9QFc3W-2uQ",
+      "title": "⁦Lecture 9 Stack Frames⁩"
+     },
+     {
+      "id": "JK5MAHsw280",
+      "title": "⁦Lecture 10 Testing⁩"
+     },
+     {
+      "id": "etLsBXBGG3M",
+      "title": "⁦Lecture 11 Inheritances⁩"
+     },
+     {
+      "id": "-pBbZzpZbVU",
+      "title": "⁦Lecture 12 Abstract Classes⁩"
+     },
+     {
+      "id": "Q5vPgxOr2yw",
+      "title": "⁦Lecture 13 Java Packages⁩"
+     },
+     {
+      "id": "uj6HGDjdCKg",
+      "title": "⁦Lecture 14 Exceptions⁩"
+     },
+     {
+      "id": "smGuamxO-3c",
+      "title": "⁦Lecture 15 More Java⁩"
+     },
+     {
+      "id": "fqqSeo1CCog",
+      "title": "⁦Lecture 16 Game Trees⁩"
+     },
+     {
+      "id": "gwK5iFy3F4w",
+      "title": "⁦Lecture 17 Encapsulation⁩"
+     },
+     {
+      "id": "COCAbcNcMIg",
+      "title": "⁦Lecture 18 Encapsulated Lists⁩"
+     },
+     {
+      "id": "fMVxOsYDnxI",
+      "title": "⁦Lecture 19 Asymptotic Analysis⁩"
+     },
+     {
+      "id": "KOP0PZYHzPs",
+      "title": "⁦Lecture 20 Algorithm Analysis⁩"
+     },
+     {
+      "id": "CH9L3Up0XNw",
+      "title": "⁦Lecture 21 Hash Tables⁩"
+     },
+     {
+      "id": "DbLHMV-_fN4",
+      "title": "⁦Lecture 22 Stacks and Queues⁩"
+     },
+     {
+      "id": "-ZA-P3TcDE8",
+      "title": "⁦Lecture 23 Trees and Traversals⁩"
+     },
+     {
+      "id": "-RkoMFWLJ-4",
+      "title": "⁦Lecture 24 Priority Queues⁩"
+     },
+     {
+      "id": "hDD6AkYvBxg",
+      "title": "⁦Lecture 25 Binary Search Trees⁩"
+     },
+     {
+      "id": "DsMSFvQ26AQ",
+      "title": "⁦Lecture 26 Balanced Search Trees⁩"
+     },
+     {
+      "id": "x9ECbz7OW5Q",
+      "title": "⁦Lecture 27 Graphs⁩"
+     },
+     {
+      "id": "qx1mhA8xuKI",
+      "title": "⁦Lecture 28 Weighted Graphs⁩"
+     },
+     {
+      "id": "MjRWXeoSL8M",
+      "title": "⁦Lecture 29 Sorting I⁩"
+     },
+     {
+      "id": "AfNCQdLRTbA",
+      "title": "⁦Lecture 30 Sorting II⁩"
+     },
+     {
+      "id": "tggclhtdUGg",
+      "title": "⁦Lecture 31 Disjoint Sets⁩"
+     },
+     {
+      "id": "4XUeIZxtLTc",
+      "title": "⁦Lecture 32 Sorting III⁩"
+     },
+     {
+      "id": "rQLiV8xdtzU",
+      "title": "⁦Lecture 33 Sorting V⁩"
+     },
+     {
+      "id": "3glbBfhHL1o",
+      "title": "⁦Lecture 34 Splay Trees⁩"
+     },
+     {
+      "id": "pxMyz36VZ_s",
+      "title": "⁦Lecture 35 Amortized Analysis⁩"
+     },
+     {
+      "id": "GnnBdQ0g748",
+      "title": "⁦Lecture 36 Randomized Analysis⁩"
+     },
+     {
+      "id": "YncucjnRPUo",
+      "title": "⁦Lecture 37 Expression Parsing⁩"
+     },
+     {
+      "id": "97eXWzarJlk",
+      "title": "⁦Lecture 38 Garbage Collection⁩"
+     },
+     {
+      "id": "tQUKe-OdKZw",
+      "title": "⁦Lecture 39 Augmenting Data Structures⁩"
+     }
+    ],
     "id": "M251-v1"
    },
    {
@@ -1203,6 +2068,40 @@
     "count": 8,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=mBeUFtA6dZ0&list=PL8FaHk7qbOD64f0vO7ouRCX1cPEcR0XqW",
+    "items": [
+     {
+      "id": "mBeUFtA6dZ0",
+      "title": "⁦Announcements⁩"
+     },
+     {
+      "id": "YpCZjgoBYJA",
+      "title": "⁦ArraySet and Setting the Stage⁩"
+     },
+     {
+      "id": "r5hp67RfWaY",
+      "title": "⁦Part 3 - exceptions⁩"
+     },
+     {
+      "id": "Gv6LjusNBU0",
+      "title": "⁦Part 4 Iterable⁩"
+     },
+     {
+      "id": "AKnMv0ootkg",
+      "title": "⁦Part 5 toString⁩"
+     },
+     {
+      "id": "VqADpNHJm8s",
+      "title": "⁦Part 6 - ==, this, equals⁩"
+     },
+     {
+      "id": "fm34ffDekgc",
+      "title": "⁦Part 7 Summary⁩"
+     },
+     {
+      "id": "tjLpeVD0KWc",
+      "title": "⁦Part 8 EXTRA fancier to String and the of static method⁩"
+     }
+    ],
     "id": "M251-v2"
    }
   ]
@@ -1417,6 +2316,32 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=6mbFO0ZLMW8&list=PLhQjrBD2T382p8amnvUp1rws1p7n7gJ2p",
+    "items": [
+     {
+      "id": "6mbFO0ZLMW8",
+      "title": "⁦Hardware⁩"
+     },
+     {
+      "id": "n_KghQP86Sw",
+      "title": "⁦Internet⁩"
+     },
+     {
+      "id": "kccUxGDsMAQ",
+      "title": "⁦Multimedia⁩"
+     },
+     {
+      "id": "QQmFyybzon0",
+      "title": "⁦Security⁩"
+     },
+     {
+      "id": "U6hkOAnFJxM",
+      "title": "⁦Web Development⁩"
+     },
+     {
+      "id": "qDbsiVWA2Ag",
+      "title": "⁦Programming⁩"
+     }
+    ],
     "id": "TM112-v1"
    },
    {
@@ -1425,6 +2350,160 @@
     "count": 38,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA",
+    "items": [
+     {
+      "id": "nykOeWgQcHM",
+      "title": "⁦1. What is Computation?⁩"
+     },
+     {
+      "id": "Y6J8I056Ffw",
+      "title": "⁦Shell vs. Editor⁩"
+     },
+     {
+      "id": "F-_PKUUM-qY",
+      "title": "⁦Python vs. Math⁩"
+     },
+     {
+      "id": "EFCdr_43qmU",
+      "title": "⁦Bindings⁩"
+     },
+     {
+      "id": "0jljZRnHwOI",
+      "title": "⁦2. Branching and Iteration⁩"
+     },
+     {
+      "id": "w4uxYDPsjbw",
+      "title": "⁦Strings⁩"
+     },
+     {
+      "id": "lniF6ys2CIk",
+      "title": "⁦Comparisons⁩"
+     },
+     {
+      "id": "jjbWNcIjmzc",
+      "title": "⁦Branching⁩"
+     },
+     {
+      "id": "P-0w8xWcnDQ",
+      "title": "⁦While Loops⁩"
+     },
+     {
+      "id": "mrvBnZIEsZY",
+      "title": "⁦For Loops⁩"
+     },
+     {
+      "id": "SE4P7IVCunE",
+      "title": "⁦3. String Manipulation, Guess and Check, Approximations, Bisection⁩"
+     },
+     {
+      "id": "-jjUoTiaSHw",
+      "title": "⁦String Manipulations⁩"
+     },
+     {
+      "id": "4WtaFLayz_w",
+      "title": "⁦For Loops With Strings⁩"
+     },
+     {
+      "id": "MjbuarJ7SE0",
+      "title": "⁦4. Decomposition, Abstraction, and Functions⁩"
+     },
+     {
+      "id": "4gPwo38MNss",
+      "title": "⁦Function Calls⁩"
+     },
+     {
+      "id": "QaOHeMnpnmU",
+      "title": "⁦Functions as Arguments⁩"
+     },
+     {
+      "id": "RvRKT-jXvko",
+      "title": "⁦5. Tuples, Lists, Aliasing, Mutability, and Cloning⁩"
+     },
+     {
+      "id": "ncpb4wIsQu8",
+      "title": "⁦Tuples⁩"
+     },
+     {
+      "id": "zYVWQpCitKQ",
+      "title": "⁦Simple Lists⁩"
+     },
+     {
+      "id": "SrkqbLOQcEo",
+      "title": "⁦List Operations⁩"
+     },
+     {
+      "id": "FKp-6sojt9A",
+      "title": "⁦List Aliasing/Mutation⁩"
+     },
+     {
+      "id": "WPSeyjX1-4s",
+      "title": "⁦6. Recursion and Dictionaries⁩"
+     },
+     {
+      "id": "9H6muyZjms0",
+      "title": "⁦7. Testing, Debugging, Exceptions, and Assertions⁩"
+     },
+     {
+      "id": "5McjE8e5gIg",
+      "title": "⁦Black Box and Glass Box Testing⁩"
+     },
+     {
+      "id": "-wz4iU2V-Yo",
+      "title": "⁦Errors⁩"
+     },
+     {
+      "id": "0Whyfs88TYE",
+      "title": "⁦Exceptions⁩"
+     },
+     {
+      "id": "-DP1i2ZU9gk",
+      "title": "⁦8. Object Oriented Programming⁩"
+     },
+     {
+      "id": "vqn_yk5aFcI",
+      "title": "⁦Class Definition⁩"
+     },
+     {
+      "id": "2__KumJsGXc",
+      "title": "⁦Class Instance⁩"
+     },
+     {
+      "id": "goalLDamePE",
+      "title": "⁦Methods⁩"
+     },
+     {
+      "id": "_ax4eNMI9Dw",
+      "title": "⁦Method Call⁩"
+     },
+     {
+      "id": "qq7I2MQNrtU",
+      "title": "⁦Special Methods⁩"
+     },
+     {
+      "id": "FlGjISF3l78",
+      "title": "⁦9. Python Classes and Inheritance⁩"
+     },
+     {
+      "id": "C_pgH5QhIZ8",
+      "title": "⁦Getters and Setters⁩"
+     },
+     {
+      "id": "8s0d87sjy1A",
+      "title": "⁦Subclass⁩"
+     },
+     {
+      "id": "o9nW0uBqvEo",
+      "title": "⁦10. Understanding Program Efficiency, Part 1⁩"
+     },
+     {
+      "id": "7lQXYl_L28w",
+      "title": "⁦11. Understanding Program Efficiency, Part 2⁩"
+     },
+     {
+      "id": "6LOwPhPDwVc",
+      "title": "⁦12. Searching and Sorting⁩"
+     }
+    ],
     "id": "TM112-v2"
    },
    {
@@ -1433,6 +2512,32 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "items": [
+     {
+      "id": "kmJlnUfMd7I",
+      "title": "⁦CS50 Cybersecurity - Introduction⁩"
+     },
+     {
+      "id": "kUovJpWqEMk",
+      "title": "⁦CS50 Cybersecurity - Lecture 0 - Securing Accounts⁩"
+     },
+     {
+      "id": "X3DVaMnl5n8",
+      "title": "⁦CS50 Cybersecurity - Lecture 1 - Securing Data⁩"
+     },
+     {
+      "id": "9phdZjF8qOk",
+      "title": "⁦CS50 Cybersecurity - Lecture 2 - Securing Systems⁩"
+     },
+     {
+      "id": "5rsKrTh3fAo",
+      "title": "⁦CS50 Cybersecurity - Lecture 3 - Securing Software⁩"
+     },
+     {
+      "id": "6IeqJtudKnk",
+      "title": "⁦CS50 Cybersecurity - Lecture 4 - Preserving Privacy⁩"
+     }
+    ],
     "id": "TM112-v3"
    }
   ]
@@ -1723,6 +2828,136 @@
     "count": 32,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY",
+    "items": [
+     {
+      "id": "ZA-tUyM_y7s",
+      "title": "⁦1. Algorithms and Computation⁩"
+     },
+     {
+      "id": "CHhwJjR0mZA",
+      "title": "⁦2. Data Structures and Dynamic Arrays⁩"
+     },
+     {
+      "id": "IPSaG9RRc-k",
+      "title": "⁦Problem Session 1: Asymptotic Behavior of Functions and Double-ended...⁩"
+     },
+     {
+      "id": "oS9aPzUNG-s",
+      "title": "⁦3. Sets and Sorting⁩"
+     },
+     {
+      "id": "Nu8YGneFCWE",
+      "title": "⁦4. Hashing⁩"
+     },
+     {
+      "id": "KlQiwkhLBg0",
+      "title": "⁦Problem Session 2 (MIT 6.006 Introduction to Algorithms, Spring 2020)⁩"
+     },
+     {
+      "id": "yndgIDO0zQQ",
+      "title": "⁦5. Linear Sorting⁩"
+     },
+     {
+      "id": "g0bXSXuLVb0",
+      "title": "⁦Problem Session 3⁩"
+     },
+     {
+      "id": "76dhtgZt38A",
+      "title": "⁦6. Binary Trees, Part 1⁩"
+     },
+     {
+      "id": "U1JYwHcFfso",
+      "title": "⁦7. Binary Trees, Part 2: AVL⁩"
+     },
+     {
+      "id": "MAyraVVYB64",
+      "title": "⁦Problem Session 4⁩"
+     },
+     {
+      "id": "Xnpo1atN-Iw",
+      "title": "⁦8. Binary Heaps⁩"
+     },
+     {
+      "id": "oFVYVzlvk9c",
+      "title": "⁦9. Breadth-First Search⁩"
+     },
+     {
+      "id": "e98MPnMHLxE",
+      "title": "⁦Quiz 1 review⁩"
+     },
+     {
+      "id": "IBfWDYSffUU",
+      "title": "⁦10. Depth-First Search⁩"
+     },
+     {
+      "id": "5cF5Bgv59Sc",
+      "title": "⁦11. Weighted Shortest Paths⁩"
+     },
+     {
+      "id": "ZLdooNwP7Pw",
+      "title": "⁦Problem Session 5⁩"
+     },
+     {
+      "id": "f9cVS_URPc0",
+      "title": "⁦12. Bellman-Ford⁩"
+     },
+     {
+      "id": "NSHizBK9JD8",
+      "title": "⁦13. Dijkstra⁩"
+     },
+     {
+      "id": "Md9QOXomxFs",
+      "title": "⁦Problem Session 7⁩"
+     },
+     {
+      "id": "EmSmaW-ud6A",
+      "title": "⁦14. APSP and Johnson⁩"
+     },
+     {
+      "id": "vCIa2h1C9UQ",
+      "title": "⁦Quiz 2 Review⁩"
+     },
+     {
+      "id": "r4-cftqTcdI",
+      "title": "⁦15. Dynamic Programming, Part 1: SRTBOT, Fib, DAGs, Bowling⁩"
+     },
+     {
+      "id": "KLBCUx1is2c",
+      "title": "⁦16. Dynamic Programming, Part 2: LCS, LIS, Coins⁩"
+     },
+     {
+      "id": "UuxR0NCkg0k",
+      "title": "⁦Problem Session 8⁩"
+     },
+     {
+      "id": "TDo3r5M1LNo",
+      "title": "⁦17. Dynamic Programming, Part 3: APSP, Parens, Piano⁩"
+     },
+     {
+      "id": "i9OAOk0CUQE",
+      "title": "⁦18. Dynamic Programming, Part 4: Rods, Subset Sum, Pseudopolynomial⁩"
+     },
+     {
+      "id": "JbafQJx1CIA",
+      "title": "⁦19. Complexity⁩"
+     },
+     {
+      "id": "KPkOkiwAlbY",
+      "title": "⁦Problem Session 9⁩"
+     },
+     {
+      "id": "wEKFGdo4Sck",
+      "title": "⁦Quiz 3 Review⁩"
+     },
+     {
+      "id": "2NMtS1ecb3o",
+      "title": "⁦20. Course Review⁩"
+     },
+     {
+      "id": "4nXw-f6NJ9s",
+      "title": "⁦21. Algorithms—Next Steps⁩"
+     }
+    ],
     "id": "M269-v1"
    }
   ]
@@ -1926,6 +3161,148 @@
     "count": 35,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=7K1sB05pE0A&list=PL590CCC2BC5AF3BC1",
+    "items": [
+     {
+      "id": "7K1sB05pE0A",
+      "title": "⁦Lec 1⁩"
+     },
+     {
+      "id": "ryLdyDrBfvI",
+      "title": "⁦Lec 2⁩"
+     },
+     {
+      "id": "kCPVBl953eY",
+      "title": "⁦Lec 3⁩"
+     },
+     {
+      "id": "4sTKcvYMNxk",
+      "title": "⁦Lec 4⁩"
+     },
+     {
+      "id": "5q_3FDOkVRQ",
+      "title": "⁦Lec 5⁩"
+     },
+     {
+      "id": "9v25gg2qJYE",
+      "title": "⁦Lec 6⁩"
+     },
+     {
+      "id": "eHJuAByQf5A",
+      "title": "⁦Lec 7: Exam 1 review⁩"
+     },
+     {
+      "id": "BSAA0akmPEU",
+      "title": "⁦Lec 9⁩"
+     },
+     {
+      "id": "eRCN3daFCmU",
+      "title": "⁦Lec 10⁩"
+     },
+     {
+      "id": "twzGBqPeW0M",
+      "title": "⁦Lec 11⁩"
+     },
+     {
+      "id": "YN7k_bXXggY",
+      "title": "⁦Lec 12⁩"
+     },
+     {
+      "id": "sRIDVAcoG5A",
+      "title": "⁦Lec 13⁩"
+     },
+     {
+      "id": "4Q37iOyBq44",
+      "title": "⁦Lec 14⁩"
+     },
+     {
+      "id": "-MI0b4h3rS0",
+      "title": "⁦Lec 15⁩"
+     },
+     {
+      "id": "60VGKnYBpbg",
+      "title": "⁦Lec 16⁩"
+     },
+     {
+      "id": "hjZhPczMkL4",
+      "title": "⁦Lec 18⁩"
+     },
+     {
+      "id": "1RLctDS2hUQ",
+      "title": "⁦Lec 19⁩"
+     },
+     {
+      "id": "Pd2xP5zDsRw",
+      "title": "⁦Lec 20⁩"
+     },
+     {
+      "id": "_JXPe2J069c",
+      "title": "⁦Lec 21⁩"
+     },
+     {
+      "id": "ShGBRUx2ub8",
+      "title": "⁦Lec 22⁩"
+     },
+     {
+      "id": "R9a_NHXrBcg",
+      "title": "⁦Lec 23⁩"
+     },
+     {
+      "id": "jBkXbAgMj6s",
+      "title": "⁦Lec 24⁩"
+     },
+     {
+      "id": "zUEuKrxgHws",
+      "title": "⁦Lec 25⁩"
+     },
+     {
+      "id": "Bv9kVDcj7yo",
+      "title": "⁦Lec 27⁩"
+     },
+     {
+      "id": "CXKoCMVqM9s",
+      "title": "⁦Lec 28⁩"
+     },
+     {
+      "id": "HgEqXhsIq_g",
+      "title": "⁦Lec 29⁩"
+     },
+     {
+      "id": "aeXp1zC6Hls",
+      "title": "⁦Lec 30⁩"
+     },
+     {
+      "id": "TpWQlKHPyJ4",
+      "title": "⁦Lec 31⁩"
+     },
+     {
+      "id": "XRkgBWbWvg4",
+      "title": "⁦Lec 32⁩"
+     },
+     {
+      "id": "BGE3wb7H2PA",
+      "title": "⁦Lec 33⁩"
+     },
+     {
+      "id": "PNTnmH6jsRI",
+      "title": "⁦Lec 35⁩"
+     },
+     {
+      "id": "KhwQKE_tld0",
+      "title": "⁦Lec 36⁩"
+     },
+     {
+      "id": "MK_0QHbUnIA",
+      "title": "⁦Lec 37⁩"
+     },
+     {
+      "id": "wOHrNt9ScYs",
+      "title": "⁦Lec 38⁩"
+     },
+     {
+      "id": "--lPz7VFnKI",
+      "title": "⁦Lec 39⁩"
+     }
+    ],
     "id": "MST129-v1"
    },
    {
@@ -1934,6 +3311,148 @@
     "count": 35,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=PxCxlsl_YwY&list=PL4C4C8A7D06566F38",
+    "items": [
+     {
+      "id": "PxCxlsl_YwY",
+      "title": "⁦Lec 1: Dot product⁩"
+     },
+     {
+      "id": "9FLItlbBUPY",
+      "title": "⁦Lec 2: Determinants; cross product⁩"
+     },
+     {
+      "id": "bHdzkFrgRcA",
+      "title": "⁦Lec 3: Matrices; inverse matrices⁩"
+     },
+     {
+      "id": "YBajUR3EFSM",
+      "title": "⁦Lec 4: Square systems; equations of planes⁩"
+     },
+     {
+      "id": "57jzPlxf4fk",
+      "title": "⁦Lec 5: Parametric equations for lines and curves⁩"
+     },
+     {
+      "id": "0D4BbCa4gHo",
+      "title": "⁦Lec 6: Velocity, acceleration; Kepler's second law⁩"
+     },
+     {
+      "id": "U1EcnfTKXJ0",
+      "title": "⁦Lec 7: Review⁩"
+     },
+     {
+      "id": "dK3NEf13nPc",
+      "title": "⁦Lec 8: Level curves; partial derivatives; tangent plane⁩"
+     },
+     {
+      "id": "UYe98CcxPbs",
+      "title": "⁦Lec 9: Max-min problems; least squares⁩"
+     },
+     {
+      "id": "3_goGnJm5sA",
+      "title": "⁦Lec 10: Second derivative test; boundaries & infinity⁩"
+     },
+     {
+      "id": "7eZVshlT33Q",
+      "title": "⁦Lec 11: Differentials; chain rule⁩"
+     },
+     {
+      "id": "2XraaWefBd8",
+      "title": "⁦Lec 12: Gradient; directional derivative; tangent plane⁩"
+     },
+     {
+      "id": "15HVevXRsBA",
+      "title": "⁦Lec 13: Lagrange multipliers⁩"
+     },
+     {
+      "id": "23xbkrpQuAo",
+      "title": "⁦Lec 14: Non-independent variables⁩"
+     },
+     {
+      "id": "ChiM2-MV-qM",
+      "title": "⁦Lec 15: Partial differential equations; review⁩"
+     },
+     {
+      "id": "YP_B0AapU0c",
+      "title": "⁦Lec 16: Double integrals⁩"
+     },
+     {
+      "id": "60e4hdCi1D4",
+      "title": "⁦Lec 17: Double integrals in polar coords; applications⁩"
+     },
+     {
+      "id": "UZb9hZIAvL4",
+      "title": "⁦Lec 18: Change of variables⁩"
+     },
+     {
+      "id": "xrypSZU8cBE",
+      "title": "⁦Lec 19: Vector fields and line integrals in the plane⁩"
+     },
+     {
+      "id": "o7UCBjGsRTE",
+      "title": "⁦Lec 20: Path independence and conservative fields⁩"
+     },
+     {
+      "id": "z5TPjZrsp2k",
+      "title": "⁦Lec 21: Gradient fields and potential functions⁩"
+     },
+     {
+      "id": "tYdoS0tkAHA",
+      "title": "⁦Lec 22: Green's theorem⁩"
+     },
+     {
+      "id": "_CdoRiNSrqI",
+      "title": "⁦Lec 23: Flux; normal form of Green's theorem⁩"
+     },
+     {
+      "id": "PnPIqh7Frlw",
+      "title": "⁦Lec 24: Simply connected regions; review⁩"
+     },
+     {
+      "id": "44R5HgbrUmc",
+      "title": "⁦Lec 25: Triple integrals in rectangular & cylindrical⁩"
+     },
+     {
+      "id": "RMBGQtwkoyU",
+      "title": "⁦Lec 26: Spherical coordinates; surface area⁩"
+     },
+     {
+      "id": "phk05iSMezA",
+      "title": "⁦Lec 27: Vector fields in 3D; surface integrals & flux⁩"
+     },
+     {
+      "id": "WfEQabCGAqI",
+      "title": "⁦Lec 28: Divergence theorem⁩"
+     },
+     {
+      "id": "wu8kXZSAp20",
+      "title": "⁦Lec 29: Divergence theorem (cont.): applications & proof⁩"
+     },
+     {
+      "id": "seO7-TwXH_I",
+      "title": "⁦Lec 30: Line integrals in space, curl, exactness...⁩"
+     },
+     {
+      "id": "tzoYhe3H5dM",
+      "title": "⁦Lec 31: Stokes' theorem⁩"
+     },
+     {
+      "id": "sr7kCpzAuYw",
+      "title": "⁦Lec 32: Stokes' theorem (cont.); review⁩"
+     },
+     {
+      "id": "BChhAS1sFvA",
+      "title": "⁦Lec 33: Topological considerations; Maxwell's equations⁩"
+     },
+     {
+      "id": "ZwpwmGP5ITM",
+      "title": "⁦Lec 34: Final review⁩"
+     },
+     {
+      "id": "24v9onS9Kcg",
+      "title": "⁦Lec 35: Final review (cont.)⁩"
+     }
+    ],
     "id": "MST129-v2"
    }
   ]
@@ -2131,6 +3650,152 @@
     "count": 36,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8",
+    "items": [
+     {
+      "id": "7UJ4CFRGd-U",
+      "title": "⁦An Interview with Gilbert Strang on Teaching Linear Algebra⁩"
+     },
+     {
+      "id": "J7DzL2_Na80",
+      "title": "⁦1. The Geometry of Linear Equations⁩"
+     },
+     {
+      "id": "QVKj3LADCnA",
+      "title": "⁦2. Elimination with Matrices.⁩"
+     },
+     {
+      "id": "FX4C-JpTFgY",
+      "title": "⁦3. Multiplication and Inverse Matrices⁩"
+     },
+     {
+      "id": "MsIvs_6vC38",
+      "title": "⁦4. Factorization into A = LU⁩"
+     },
+     {
+      "id": "JibVXBElKL0",
+      "title": "⁦5. Transposes, Permutations, Spaces R^n⁩"
+     },
+     {
+      "id": "8o5Cmfpeo6g",
+      "title": "⁦6. Column Space and Nullspace⁩"
+     },
+     {
+      "id": "VqP2tREMvt0",
+      "title": "⁦7. Solving Ax = 0: Pivot Variables, Special Solutions⁩"
+     },
+     {
+      "id": "9Q1q7s1jTzU",
+      "title": "⁦8. Solving Ax = b: Row Reduced Form R⁩"
+     },
+     {
+      "id": "yjBerM5jWsc",
+      "title": "⁦9. Independence, Basis, and Dimension⁩"
+     },
+     {
+      "id": "nHlE7EgJFds",
+      "title": "⁦10. The Four Fundamental Subspaces⁩"
+     },
+     {
+      "id": "2IdtqGM6KWU",
+      "title": "⁦11. Matrix Spaces; Rank 1; Small World Graphs⁩"
+     },
+     {
+      "id": "6-wh6yvk6uc",
+      "title": "⁦12. Graphs, Networks, Incidence Matrices⁩"
+     },
+     {
+      "id": "l88D4r74gtM",
+      "title": "⁦13. Quiz 1 Review⁩"
+     },
+     {
+      "id": "YzZUIYRCE38",
+      "title": "⁦14. Orthogonal Vectors and Subspaces⁩"
+     },
+     {
+      "id": "Y_Ac6KiQ1t0",
+      "title": "⁦15. Projections onto Subspaces⁩"
+     },
+     {
+      "id": "osh80YCg_GM",
+      "title": "⁦16. Projection Matrices and Least Squares⁩"
+     },
+     {
+      "id": "0MtwqhIwdrI",
+      "title": "⁦17. Orthogonal Matrices and Gram-Schmidt⁩"
+     },
+     {
+      "id": "srxexLishgY",
+      "title": "⁦18. Properties of Determinants⁩"
+     },
+     {
+      "id": "23LLB9mNJvc",
+      "title": "⁦19. Determinant Formulas and Cofactors⁩"
+     },
+     {
+      "id": "QNpj-gOXW9M",
+      "title": "⁦20. Cramer's Rule, Inverse Matrix, and Volume⁩"
+     },
+     {
+      "id": "cdZnhQjJu4I",
+      "title": "⁦21. Eigenvalues and Eigenvectors⁩"
+     },
+     {
+      "id": "13r9QY6cmjc",
+      "title": "⁦22. Diagonalization and Powers of A⁩"
+     },
+     {
+      "id": "IZqwi0wJovM",
+      "title": "⁦23. Differential Equations and exp(At)⁩"
+     },
+     {
+      "id": "lGGDIGizcQ0",
+      "title": "⁦24. Markov Matrices; Fourier Series⁩"
+     },
+     {
+      "id": "QuZL5IKpO_U",
+      "title": "⁦24b. Quiz 2 Review⁩"
+     },
+     {
+      "id": "UCc9q_cAhho",
+      "title": "⁦25. Symmetric Matrices and Positive Definiteness⁩"
+     },
+     {
+      "id": "M0Sa8fLOajA",
+      "title": "⁦26. Complex Matrices; Fast Fourier Transform⁩"
+     },
+     {
+      "id": "vF7eyJ2g3kU",
+      "title": "⁦27. Positive Definite Matrices and Minima⁩"
+     },
+     {
+      "id": "TSdXJw83kyA",
+      "title": "⁦28. Similar Matrices and Jordan Form⁩"
+     },
+     {
+      "id": "TX_vooSnhm8",
+      "title": "⁦29. Singular Value Decomposition⁩"
+     },
+     {
+      "id": "Ts3o2I8_Mxc",
+      "title": "⁦30. Linear Transformations and Their Matrices⁩"
+     },
+     {
+      "id": "0h43aV4aH7I",
+      "title": "⁦31. Change of Basis; Image Compression⁩"
+     },
+     {
+      "id": "HgC1l_6ySkc",
+      "title": "⁦32. Quiz 3 Review⁩"
+     },
+     {
+      "id": "Go2aLo7ZOlU",
+      "title": "⁦33. Left and Right Inverses; Pseudoinverse⁩"
+     },
+     {
+      "id": "RWvi4Vx4CDc",
+      "title": "⁦34. Final Course Review⁩"
+     }
+    ],
     "id": "MT132-v1"
    },
    {
@@ -2139,6 +3804,7 @@
     "count": 54,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=oR6G1MUMveE&list=PLoROMvodv4rMz-WbFQtNUsUElIh2cPmN9",
+    "items": [],
     "id": "MT132-v2"
    }
   ]
@@ -2307,6 +3973,32 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=6mbFO0ZLMW8&list=PLhQjrBD2T382p8amnvUp1rws1p7n7gJ2p",
+    "items": [
+     {
+      "id": "6mbFO0ZLMW8",
+      "title": "⁦Hardware⁩"
+     },
+     {
+      "id": "n_KghQP86Sw",
+      "title": "⁦Internet⁩"
+     },
+     {
+      "id": "kccUxGDsMAQ",
+      "title": "⁦Multimedia⁩"
+     },
+     {
+      "id": "QQmFyybzon0",
+      "title": "⁦Security⁩"
+     },
+     {
+      "id": "U6hkOAnFJxM",
+      "title": "⁦Web Development⁩"
+     },
+     {
+      "id": "qDbsiVWA2Ag",
+      "title": "⁦Programming⁩"
+     }
+    ],
     "id": "TM255-v1"
    },
    {
@@ -2315,6 +4007,188 @@
     "count": 45,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=-BCmlDXGQws&list=PLyqSpQzTE6M-KVz-9blW7qq_LgDPSOtEE",
+    "items": [
+     {
+      "id": "-BCmlDXGQws",
+      "title": "⁦Human Computer Interaction (In English) - Intro video⁩"
+     },
+     {
+      "id": "IjrqtXlFGYA",
+      "title": "⁦Introduction to Human-Computer Interaction (HCI): Lecture 1 Part 1⁩"
+     },
+     {
+      "id": "sAShrCXzgC8",
+      "title": "⁦Introduction to Human-Computer Interaction (HCI):Lecture 1 Part 2⁩"
+     },
+     {
+      "id": "-3keSvD2soI",
+      "title": "⁦Good Design Vs Bad Design⁩"
+     },
+     {
+      "id": "JVFd0X_2qmQ",
+      "title": "⁦HCI Project⁩"
+     },
+     {
+      "id": "uWlYGq23EWk",
+      "title": "⁦Design:Lecture 2 Part 1⁩"
+     },
+     {
+      "id": "QH5B2H2Xukg",
+      "title": "⁦Design:Lecture 2 Part 2⁩"
+     },
+     {
+      "id": "QFBeY3Bl7BU",
+      "title": "⁦Inclusivity, Accessibility and Design Principles⁩"
+     },
+     {
+      "id": "NyrTi-iN9fI",
+      "title": "⁦Canva⁩"
+     },
+     {
+      "id": "r9qZQE09pa8",
+      "title": "⁦Interaction:Lecture 3 Part 1⁩"
+     },
+     {
+      "id": "zfHf3pLRFpQ",
+      "title": "⁦Interaction:Lecture 3 Part 2⁩"
+     },
+     {
+      "id": "f6mGOD6q0jo",
+      "title": "⁦Interaction Design Process⁩"
+     },
+     {
+      "id": "DyporfxwfBE",
+      "title": "⁦Prototyping with Figma⁩"
+     },
+     {
+      "id": "rTuaCUs6MUM",
+      "title": "⁦User Perspective: Lecture 4 part 1⁩"
+     },
+     {
+      "id": "IrKtprXPBNI",
+      "title": "⁦User Perspective: Lecture 4 part 2⁩"
+     },
+     {
+      "id": "FqRE7lVPpKs",
+      "title": "⁦User Perspective⁩"
+     },
+     {
+      "id": "KEekZ0_8aNw",
+      "title": "⁦Miro⁩"
+     },
+     {
+      "id": "mn0te1frLUg",
+      "title": "⁦Mental/conceptual model⁩"
+     },
+     {
+      "id": "DZ4yuNwwLSU",
+      "title": "⁦Interface⁩"
+     },
+     {
+      "id": "TlVwu8wWiSg",
+      "title": "⁦Interface - Part 2⁩"
+     },
+     {
+      "id": "PCICHQh2SQw",
+      "title": "⁦Cognitive Aspects in Human-Computer Interaction⁩"
+     },
+     {
+      "id": "PbGv883wu7g",
+      "title": "⁦Introduction to Behance⁩"
+     },
+     {
+      "id": "ZgWy-gLRmbw",
+      "title": "⁦Data Requirement, Gathering, and Analysis⁩"
+     },
+     {
+      "id": "tUIK1l8-cRA",
+      "title": "⁦Data Gathering and Analysis⁩"
+     },
+     {
+      "id": "bGnq8oYbosM",
+      "title": "⁦Panel Discussion: Ethics, Techniques, and Analysis in Data Gathering⁩"
+     },
+     {
+      "id": "pSwYzosG7j4",
+      "title": "⁦IRB Overview⁩"
+     },
+     {
+      "id": "l4t6cN5oU3Y",
+      "title": "⁦Prototyping and Smart UI - Part 1⁩"
+     },
+     {
+      "id": "r5LtEIiB7Dk",
+      "title": "⁦Prototyping and Smart UI - Part 2⁩"
+     },
+     {
+      "id": "oIX9It7cA_0",
+      "title": "⁦Hands-on Prototyping Techniques⁩"
+     },
+     {
+      "id": "frhu8bQ638w",
+      "title": "⁦Prototyping for Human-Computer Interaction⁩"
+     },
+     {
+      "id": "PmXS78uf-RQ",
+      "title": "⁦Evaluation⁩"
+     },
+     {
+      "id": "SifX9BS9DNs",
+      "title": "⁦Evaluation Techniques⁩"
+     },
+     {
+      "id": "J8Xl6hZmDvc",
+      "title": "⁦Illustrator⁩"
+     },
+     {
+      "id": "bX7nYQRTqao",
+      "title": "⁦Iterative design and evaluation⁩"
+     },
+     {
+      "id": "7h5Mt-CwgcU",
+      "title": "⁦IoT and HCI⁩"
+     },
+     {
+      "id": "6RyRsbZN018",
+      "title": "⁦IoT and HCI⁩"
+     },
+     {
+      "id": "ZYLj0ansRM4",
+      "title": "⁦HCI and AI⁩"
+     },
+     {
+      "id": "CpR6uHlYa8s",
+      "title": "⁦LLM and HCI Tutorial⁩"
+     },
+     {
+      "id": "77stH_H0a6M",
+      "title": "⁦AI-Powered Tools for Content Generation and Analysis: Kyron⁩"
+     },
+     {
+      "id": "GoFwNOvmnAI",
+      "title": "⁦AI-Powered Tools for Content Generation and Analysis: Firefly, Audino⁩"
+     },
+     {
+      "id": "xE_RJy-a-o0",
+      "title": "⁦Privacy, Security, and HCI⁩"
+     },
+     {
+      "id": "z439x_LUUqo",
+      "title": "⁦HCI and AI in Conversational Systems⁩"
+     },
+     {
+      "id": "LlaOXiKin_c",
+      "title": "⁦Human Centered AI for Autism Diagnosis⁩"
+     },
+     {
+      "id": "6Rs3odUA-l4",
+      "title": "⁦Conversational AI: Human-Centric Interaction through HCI and NLP⁩"
+     },
+     {
+      "id": "VbjE6C5_VY8",
+      "title": "⁦WAYV: Braille Assistive Gloves⁩"
+     }
+    ],
     "id": "TM255-v2"
    },
    {
@@ -2323,6 +4197,7 @@
     "count": 25,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=5aKZwKFFDYw&list=PLcPsX6cOVgCLWAh0dL2eFSwNo5plb78Rf",
+    "items": [],
     "id": "TM255-v3"
    },
    {
@@ -2331,6 +4206,32 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "items": [
+     {
+      "id": "kmJlnUfMd7I",
+      "title": "⁦CS50 Cybersecurity - Introduction⁩"
+     },
+     {
+      "id": "kUovJpWqEMk",
+      "title": "⁦CS50 Cybersecurity - Lecture 0 - Securing Accounts⁩"
+     },
+     {
+      "id": "X3DVaMnl5n8",
+      "title": "⁦CS50 Cybersecurity - Lecture 1 - Securing Data⁩"
+     },
+     {
+      "id": "9phdZjF8qOk",
+      "title": "⁦CS50 Cybersecurity - Lecture 2 - Securing Systems⁩"
+     },
+     {
+      "id": "5rsKrTh3fAo",
+      "title": "⁦CS50 Cybersecurity - Lecture 3 - Securing Software⁩"
+     },
+     {
+      "id": "6IeqJtudKnk",
+      "title": "⁦CS50 Cybersecurity - Lecture 4 - Preserving Privacy⁩"
+     }
+    ],
     "id": "TM255-v4"
    }
   ]
@@ -2530,6 +4431,100 @@
     "count": 23,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi-IXWTT7xoNYpst5-zdZQ6y",
+    "items": [
+     {
+      "id": "g7r16VYd544",
+      "title": "⁦Lecture 1: Basics of Computer Architecture⁩"
+     },
+     {
+      "id": "zX14zWngISI",
+      "title": "⁦Lecture 2: Three Mysteries in Computer Architecture⁩"
+     },
+     {
+      "id": "sv-nv5Y_sx0",
+      "title": "⁦Lecture 3: Intro to the FPGA and Labs⁩"
+     },
+     {
+      "id": "wOfPpVcr0FQ",
+      "title": "⁦Lecture 4: Combinational Circuits⁩"
+     },
+     {
+      "id": "MPV7KIiT02c",
+      "title": "⁦Lecture 5: Sequential Logic Design⁩"
+     },
+     {
+      "id": "p0ckdISxcgc",
+      "title": "⁦Lecture 6: MIPS Assembly⁩"
+     },
+     {
+      "id": "AA59aB_OnhY",
+      "title": "⁦Lecture 7: MIPS Programming⁩"
+     },
+     {
+      "id": "6giEeHR-EJU",
+      "title": "⁦Lecture 8: Microarchitecture⁩"
+     },
+     {
+      "id": "-AZ7W3T0T_o",
+      "title": "⁦Lecture 9: Microarchitecture Review⁩"
+     },
+     {
+      "id": "rRHaGtUMs_0",
+      "title": "⁦Lecture 13: Multi-Cycle Microarchitecture⁩"
+     },
+     {
+      "id": "-pkzzF9Foc0",
+      "title": "⁦Lecture 14: Microprogramming⁩"
+     },
+     {
+      "id": "vBGVRURaxl8",
+      "title": "⁦Lecture 15: Pipelining⁩"
+     },
+     {
+      "id": "B7bTbBRVdxA",
+      "title": "⁦Lecture 16: Dependence Handling in Pipelining⁩"
+     },
+     {
+      "id": "C5ViR0dGlLI",
+      "title": "⁦Lecture 17: Pipelining Issues⁩"
+     },
+     {
+      "id": "R5G05HstI3A",
+      "title": "⁦Lecture 18: Out-of-Order Execution⁩"
+     },
+     {
+      "id": "XE9ogMPEMLw",
+      "title": "⁦Lecture 19: Approaches to Concurrency⁩"
+     },
+     {
+      "id": "hRHs7xlP0Sg",
+      "title": "⁦Lecture 20: SIMD (Vector and Array) Processors⁩"
+     },
+     {
+      "id": "MUPTdxl3JKs",
+      "title": "⁦Lecture 21: GPUs⁩"
+     },
+     {
+      "id": "Z1zzrbVu8fM",
+      "title": "⁦Lecture 22: Memories⁩"
+     },
+     {
+      "id": "yd78JvLQmhg",
+      "title": "⁦Lecture 23: Memory Review⁩"
+     },
+     {
+      "id": "m_-zjdX7Lmw",
+      "title": "⁦Lecture 24: Systolic Arrays and Beyond⁩"
+     },
+     {
+      "id": "1fzqPslM0pI",
+      "title": "⁦Lecture 25: Exam Review 1⁩"
+     },
+     {
+      "id": "mgACRo9yn28",
+      "title": "⁦Lecture 26: Exam Review 2⁩"
+     }
+    ],
     "id": "TM103-v1"
    },
    {
@@ -2538,6 +4533,164 @@
     "count": 39,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq",
+    "items": [
+     {
+      "id": "zLP_X4wyHbY",
+      "title": "⁦Lecture 1. Introduction and Basics⁩"
+     },
+     {
+      "id": "NpC39uS4K4o",
+      "title": "⁦Lecture 2. Fundamental Concepts and ISA⁩"
+     },
+     {
+      "id": "QKdiZSfwg-g",
+      "title": "⁦Lecture 3. ISA Tradeoffs⁩"
+     },
+     {
+      "id": "RBgeCCW5Hjs",
+      "title": "⁦Lecture 4. ISA Tradeoffs & MIPS ISA⁩"
+     },
+     {
+      "id": "Z1jsJKAlWjw",
+      "title": "⁦Review Session 1⁩"
+     },
+     {
+      "id": "qJmTZwzf1L4",
+      "title": "⁦Lecture 5. Intro to Microarchitecture⁩"
+     },
+     {
+      "id": "b4Dl85FVSok",
+      "title": "⁦Lecture 6. Microarchitecture II⁩"
+     },
+     {
+      "id": "dKXbONPqBNY",
+      "title": "⁦Lecture 7. Pipelining⁩"
+     },
+     {
+      "id": "2Sa55D_Ve4U",
+      "title": "⁦Lecture 8. Pipelining II: Data and Control Dependence Handling⁩"
+     },
+     {
+      "id": "CkOPbj5KhP8",
+      "title": "⁦Lecture 9. Branch Prediction I⁩"
+     },
+     {
+      "id": "NCUDEgLfC_I",
+      "title": "⁦Lecture 10. Branch Prediction II⁩"
+     },
+     {
+      "id": "y94DjKHPYVk",
+      "title": "⁦Review Session 2⁩"
+     },
+     {
+      "id": "nMfbtzWizDA",
+      "title": "⁦Lecture 11. Precise Exceptions, State Maintenance/Recovery⁩"
+     },
+     {
+      "id": "P-mXr9adbCc",
+      "title": "⁦Lecture 12. Out of Order Execution⁩"
+     },
+     {
+      "id": "z0EknfZdlIs",
+      "title": "⁦Lecture 13. Out of Order Execution II and Data Flow⁩"
+     },
+     {
+      "id": "oGwvMk5re3Y",
+      "title": "⁦Lecture 14. SIMD (Vector Processors)⁩"
+     },
+     {
+      "id": "U8K13P6loyk",
+      "title": "⁦Lecture 15. GPUs, VLIW, Execution Models⁩"
+     },
+     {
+      "id": "isBEVkIjgGA",
+      "title": "⁦Lecture 16. Static Instruction Scheduling⁩"
+     },
+     {
+      "id": "AXf_C5qOm8o",
+      "title": "⁦Lecture 17. Memory Hierarchy and Caches⁩"
+     },
+     {
+      "id": "4_Z07m8tf6k",
+      "title": "⁦Lecture 18. Caches⁩"
+     },
+     {
+      "id": "jDHx2K9HxlM",
+      "title": "⁦Lecture 19. High Performance Caches⁩"
+     },
+     {
+      "id": "2RhGMpY18zw",
+      "title": "⁦Lecture 20. Virtual Memory⁩"
+     },
+     {
+      "id": "cIhExOjdFPI",
+      "title": "⁦Recitation 3⁩"
+     },
+     {
+      "id": "tXIO8JNwCi0",
+      "title": "⁦Midterm 1 Review⁩"
+     },
+     {
+      "id": "IUk9o9wvX1Y",
+      "title": "⁦Lecture 21: Main Memory and the DRAM System⁩"
+     },
+     {
+      "id": "tpQPN01i3GA",
+      "title": "⁦Lecture 22: Memory Controllers⁩"
+     },
+     {
+      "id": "WQL2yMciD2M",
+      "title": "⁦Lecture 23: Memory Management⁩"
+     },
+     {
+      "id": "RKyCrSUjd-Q",
+      "title": "⁦Lecture 24: Simulation & Memory Latency Tolerance⁩"
+     },
+     {
+      "id": "ibPL7T9iEwY",
+      "title": "⁦Lecture 25: Prefetching⁩"
+     },
+     {
+      "id": "TUFins4z6o4",
+      "title": "⁦Lecture 26. More Prefetching and Emerging Memory Technologies⁩"
+     },
+     {
+      "id": "PhUo1IMo6UU",
+      "title": "⁦Lecture 27. Multiprocessors⁩"
+     },
+     {
+      "id": "JfjT1a0vi4E",
+      "title": "⁦Lecture 28. Memory Consistency and Cache Coherence⁩"
+     },
+     {
+      "id": "X6DZchnMYcw",
+      "title": "⁦Lecture 29. Cache Coherence⁩"
+     },
+     {
+      "id": "r9HbMrb98CQ",
+      "title": "⁦Lecture 30. In-memory Processing⁩"
+     },
+     {
+      "id": "gQvaT_AU0Gg",
+      "title": "⁦Lecture 31. Predictable Performance⁩"
+     },
+     {
+      "id": "MB_mzk4dACo",
+      "title": "⁦Lecture 32. Heterogeneous Systems⁩"
+     },
+     {
+      "id": "B2PPyATuSvs",
+      "title": "⁦Midterm 2 Review⁩"
+     },
+     {
+      "id": "93CVEOXM3T4",
+      "title": "⁦Lecture 33. Interconnection Networks⁩"
+     },
+     {
+      "id": "5Oi7tvYE7fI",
+      "title": "⁦Final Review Session⁩"
+     }
+    ],
     "id": "TM103-v2"
    }
   ]
@@ -2704,6 +4857,32 @@
     "count": 6,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=kmJlnUfMd7I&list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE",
+    "items": [
+     {
+      "id": "kmJlnUfMd7I",
+      "title": "⁦CS50 Cybersecurity - Introduction⁩"
+     },
+     {
+      "id": "kUovJpWqEMk",
+      "title": "⁦CS50 Cybersecurity - Lecture 0 - Securing Accounts⁩"
+     },
+     {
+      "id": "X3DVaMnl5n8",
+      "title": "⁦CS50 Cybersecurity - Lecture 1 - Securing Data⁩"
+     },
+     {
+      "id": "9phdZjF8qOk",
+      "title": "⁦CS50 Cybersecurity - Lecture 2 - Securing Systems⁩"
+     },
+     {
+      "id": "5rsKrTh3fAo",
+      "title": "⁦CS50 Cybersecurity - Lecture 3 - Securing Software⁩"
+     },
+     {
+      "id": "6IeqJtudKnk",
+      "title": "⁦CS50 Cybersecurity - Lecture 4 - Preserving Privacy⁩"
+     }
+    ],
     "id": "TM260-v1"
    },
    {
@@ -2712,6 +4891,96 @@
     "count": 22,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=GqmQg-cszw4&list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh",
+    "items": [
+     {
+      "id": "GqmQg-cszw4",
+      "title": "⁦1. Introduction, Threat Models⁩"
+     },
+     {
+      "id": "r4KjHEgg9Wg",
+      "title": "⁦2. Control Hijacking Attacks⁩"
+     },
+     {
+      "id": "xSQxaie_h1o",
+      "title": "⁦3. Buffer Overflow Exploits and Defenses⁩"
+     },
+     {
+      "id": "dNl22h1kW1k",
+      "title": "⁦4. Privilege Separation⁩"
+     },
+     {
+      "id": "TQhmua7Z2cY",
+      "title": "⁦6. Capabilities⁩"
+     },
+     {
+      "id": "I0Psvvky-44",
+      "title": "⁦7. Sandboxing Native Code⁩"
+     },
+     {
+      "id": "eRJ_r8WF1Y0",
+      "title": "⁦8. Web Security Model⁩"
+     },
+     {
+      "id": "WlmKwIe9z1Q",
+      "title": "⁦9. Securing Web Applications⁩"
+     },
+     {
+      "id": "yRVZPvHYHzw",
+      "title": "⁦10. Symbolic Execution⁩"
+     },
+     {
+      "id": "XMEFdofERLI",
+      "title": "⁦11. Ur/Web⁩"
+     },
+     {
+      "id": "BZTWXl9QNK8",
+      "title": "⁦12. Network Security⁩"
+     },
+     {
+      "id": "QOtA76ga_fY",
+      "title": "⁦13. Network Protocols⁩"
+     },
+     {
+      "id": "q1OF_0ICt9A",
+      "title": "⁦14. SSL and HTTPS⁩"
+     },
+     {
+      "id": "bA3xCpYLA34",
+      "title": "⁦15. Medical Software⁩"
+     },
+     {
+      "id": "3v5Von-oNUg",
+      "title": "⁦16. Side-Channel Attacks⁩"
+     },
+     {
+      "id": "MT7X17ZRo1U",
+      "title": "⁦17. User Authentication⁩"
+     },
+     {
+      "id": "YTWXAFJf8bw",
+      "title": "⁦18. Private Browsing⁩"
+     },
+     {
+      "id": "OgGTJIgNewE",
+      "title": "⁦19. Anonymous Communication⁩"
+     },
+     {
+      "id": "uT7BXusDgDM",
+      "title": "⁦20. Mobile Phone Security⁩"
+     },
+     {
+      "id": "WG5UbMrUiLU",
+      "title": "⁦21. Data Tracking⁩"
+     },
+     {
+      "id": "2PO8h1pVW50",
+      "title": "⁦22. Guest Lecture by MIT IS&T⁩"
+     },
+     {
+      "id": "8PdnOZI7H5E",
+      "title": "⁦23. Security Economics⁩"
+     }
+    ],
     "id": "TM260-v2"
    }
   ]
@@ -2895,6 +5164,104 @@
     "count": 24,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=BtaVq2g17G0&list=PLUl4u3cNGP63ZWyJMdWIVtyweopUN3xt3",
+    "items": [
+     {
+      "id": "BtaVq2g17G0",
+      "title": "⁦1. Overview: information and entropy⁩"
+     },
+     {
+      "id": "WafWLM41pQ0",
+      "title": "⁦2. Compression: Huffman and LZW⁩"
+     },
+     {
+      "id": "HkmAT9eVYSo",
+      "title": "⁦3. Errors, channel codes⁩"
+     },
+     {
+      "id": "5YyUArlg8Sg",
+      "title": "⁦4. Linear block codes, parity relations⁩"
+     },
+     {
+      "id": "jNzdhBVU620",
+      "title": "⁦5. Error correction, syndrome decoding⁩"
+     },
+     {
+      "id": "ytGmd25_10k",
+      "title": "⁦6. Convolutional codes⁩"
+     },
+     {
+      "id": "POetF9rX7Zw",
+      "title": "⁦7. Viterbi decoding⁩"
+     },
+     {
+      "id": "JJdzY3OTzEg",
+      "title": "⁦8. Noise⁩"
+     },
+     {
+      "id": "RG3CkwIDYfI",
+      "title": "⁦9. Transmitting on a physical channel⁩"
+     },
+     {
+      "id": "gF9Q0wNGENc",
+      "title": "⁦10. Linear time-invariant (LTI) systems⁩"
+     },
+     {
+      "id": "fQcJNoe-q-s",
+      "title": "⁦11. LTI channel and intersymbol interference⁩"
+     },
+     {
+      "id": "jQM_gpIXBFs",
+      "title": "⁦12. Filters and composition⁩"
+     },
+     {
+      "id": "Te1qKOJd8aw",
+      "title": "⁦13. Frequency response of LTI systems⁩"
+     },
+     {
+      "id": "U1sAeMwdm6A",
+      "title": "⁦14. Spectral representation of signals⁩"
+     },
+     {
+      "id": "7kpuZgm-3GY",
+      "title": "⁦15. Modulation/demodulation⁩"
+     },
+     {
+      "id": "QfaGCnfWpus",
+      "title": "⁦16. More on modulation/demodulation⁩"
+     },
+     {
+      "id": "9HCUnJB9ovk",
+      "title": "⁦17. Packet switching⁩"
+     },
+     {
+      "id": "y02p8znNAKk",
+      "title": "⁦18. MAC protocols⁩"
+     },
+     {
+      "id": "2QxgN2ugcMY",
+      "title": "⁦19. Network routing (without failures)⁩"
+     },
+     {
+      "id": "EG6PPYma050",
+      "title": "⁦20. Network routing (with failures)⁩"
+     },
+     {
+      "id": "qpYjftJbGYI",
+      "title": "⁦21. Reliable transport⁩"
+     },
+     {
+      "id": "xa38Q2_pnlQ",
+      "title": "⁦22. Sliding window analysis, Little's law⁩"
+     },
+     {
+      "id": "oIezCGjxV3A",
+      "title": "⁦23. A brief history of the Internet⁩"
+     },
+     {
+      "id": "RN4gSBTANUY",
+      "title": "⁦24. History of the Internet cont'd, course summary⁩"
+     }
+    ],
     "id": "T215B-v1"
    },
    {
@@ -2903,6 +5270,68 @@
     "count": 15,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/playlist?list=PLfBkt1-_BHX8kQZhisgrCLAnuAd3-Ek5U",
+    "items": [
+     {
+      "id": "2IluqgnUdI4",
+      "title": "⁦Lectures 1-2: Security Principles, x86 Assembly⁩"
+     },
+     {
+      "id": "CqAOqTA54IA",
+      "title": "⁦Lectures 3-4: Memory Safety Vulnerabilities⁩"
+     },
+     {
+      "id": "Xw-CXkkOFHU",
+      "title": "⁦Lecture 5: Mitigating Memory Safety Vulnerabilities⁩"
+     },
+     {
+      "id": "PRkCpVt34ig",
+      "title": "⁦Lecture 6: Intro to Cryptography⁩"
+     },
+     {
+      "id": "zsOpTrY11g8",
+      "title": "⁦Lectures 7-8: One-time Pads, Block Ciphers, Block Cipher Modes of Operation⁩"
+     },
+     {
+      "id": "NZCNTI-ZJEA",
+      "title": "⁦Lectures 9-10: Cryptographic Hashes, MACs, PRNGs, Diffie-Hellman Key Exchange⁩"
+     },
+     {
+      "id": "PEPJVzhHUWw",
+      "title": "⁦Public-Key Encryption, Digital Signatures, Certificates, Passwords, Case Studies⁩"
+     },
+     {
+      "id": "QvyntWf1Qnc",
+      "title": "⁦Introduction to Web, Cookies, and CSRF⁩"
+     },
+     {
+      "id": "kpDO9QrZRoo",
+      "title": "⁦XSS, UI Attacks, SQL Injection, and CAPTCHAs⁩"
+     },
+     {
+      "id": "PSahTEBK8Uw",
+      "title": "⁦Intro to Networking, Low-Level Network Attacks⁩"
+     },
+     {
+      "id": "GEzJo3yGw6E",
+      "title": "⁦BGP, TCP, UDP, and TLS⁩"
+     },
+     {
+      "id": "tCwZtUR1gww",
+      "title": "⁦DNS and DNSSEC⁩"
+     },
+     {
+      "id": "ZfdSdOQ0Xx0",
+      "title": "⁦Denial of Service, Firewalls, Intrusion Detection⁩"
+     },
+     {
+      "id": "qatit-aEuIM",
+      "title": "⁦ML/AI Security, Anonymity, and Tor⁩"
+     },
+     {
+      "id": "_li96Tgopco",
+      "title": "⁦Phone Security⁩"
+     }
+    ],
     "id": "T215B-v2"
    }
   ]
@@ -3148,6 +5577,40 @@
     "count": 8,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0",
+    "items": [
+     {
+      "id": "wdzA1Z8tKek",
+      "title": "⁦CS50 SQL - Introduction⁩"
+     },
+     {
+      "id": "vHYeChEf2lA",
+      "title": "⁦CS50 SQL - Lecture 0 - Querying⁩"
+     },
+     {
+      "id": "_2t18Hy9Z0Y",
+      "title": "⁦CS50 SQL - Lecture 1 - Relating⁩"
+     },
+     {
+      "id": "QzRW6bfv3Fo",
+      "title": "⁦CS50 SQL - Lecture 2 - Designing⁩"
+     },
+     {
+      "id": "BD08USRd2M8",
+      "title": "⁦CS50 SQL - Lecture 3 - Writing⁩"
+     },
+     {
+      "id": "jZwGVuA8PMI",
+      "title": "⁦CS50 SQL - Lecture 4 - Viewing⁩"
+     },
+     {
+      "id": "qa5-mKVSQHQ",
+      "title": "⁦CS50 SQL - Lecture 5 - Optimizing⁩"
+     },
+     {
+      "id": "jXbXGkgT2Xg",
+      "title": "⁦CS50 SQL - Lecture 6 - Scaling⁩"
+     }
+    ],
     "id": "TM351-v1"
    },
    {
@@ -3156,6 +5619,108 @@
     "count": 25,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=7NPIENPr-zk&list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5",
+    "items": [
+     {
+      "id": "7NPIENPr-zk",
+      "title": "⁦#01 - Relational Model & Algebra⁩"
+     },
+     {
+      "id": "O5gU9NQjCAs",
+      "title": "⁦#02 - Modern SQL ✸ dbt Database Talk⁩"
+     },
+     {
+      "id": "PRLXdIMJhOg",
+      "title": "⁦#03 - Database Storage: Files, Pages, Tuples⁩"
+     },
+     {
+      "id": "8-2yv4z0VZc",
+      "title": "⁦#04 - Memory Management & Buffer Pools⁩"
+     },
+     {
+      "id": "2_sTdS4h-bY",
+      "title": "⁦#05 - Log-Structured Database Storage ✸ SingleStore Database Talk⁩"
+     },
+     {
+      "id": "yWnToWrskXE",
+      "title": "⁦#06 - Column-Store Databases⁩"
+     },
+     {
+      "id": "nuNW8IfgPNU",
+      "title": "⁦#07 - Database Hash Tables ✸ YugabyteDB Database Talk⁩"
+     },
+     {
+      "id": "u7ii_Lvm9rM",
+      "title": "⁦#08 - B+Trees: The Best Data Structure in the World⁩"
+     },
+     {
+      "id": "PjST2n7abAY",
+      "title": "⁦#09 - Vector Indexes + Inverted Indexes + Skip Lists + Bloom Filters⁩"
+     },
+     {
+      "id": "YgOvfXl6pss",
+      "title": "⁦#10 - Latching in Data Structures⁩"
+     },
+     {
+      "id": "LzyKTpeIgts",
+      "title": "⁦#11 - Sorting & Aggregation Algorithms ✸ MotherDuck Database Talk⁩"
+     },
+     {
+      "id": "YIdIaPopfpk",
+      "title": "⁦#12 - Hash Joins, Sort-Merge Joins, Nested Loop Join Algorithms⁩"
+     },
+     {
+      "id": "E-UUd6cB57w",
+      "title": "⁦#13 - Query Execution Part 1⁩"
+     },
+     {
+      "id": "Kzf1hGjtZOU",
+      "title": "⁦#14 - Parallel Query Engine Architectures ✸ SpiralDB Database Talk⁩"
+     },
+     {
+      "id": "b53huOGcsZ8",
+      "title": "⁦#15 - Database Query Optimizers Part 1⁩"
+     },
+     {
+      "id": "azTHRpzl10o",
+      "title": "⁦#16 - Query Optimization Part 2⁩"
+     },
+     {
+      "id": "tMFAgvDViAI",
+      "title": "⁦#17 - Concurrency Control Theory⁩"
+     },
+     {
+      "id": "drStlhNbfHI",
+      "title": "⁦#18 - Transactions with Two-Phase Locking ✸ Firebolt Database Talk⁩"
+     },
+     {
+      "id": "risHwKeWbBM",
+      "title": "⁦#19 - Timestamp Ordering Concurrency Control⁩"
+     },
+     {
+      "id": "tUFha9-DuSk",
+      "title": "⁦#20 - MVCC: Multi-Version Concurrency Control⁩"
+     },
+     {
+      "id": "CedEy54pe3g",
+      "title": "⁦#21 - Write-Ahead Logging + Shadow Paging⁩"
+     },
+     {
+      "id": "X2jc4qalNy0",
+      "title": "⁦#22 - Database Crash Recovery ✸ ClickHouse Database Talk⁩"
+     },
+     {
+      "id": "IFLQBWY6dlE",
+      "title": "⁦#23 - Distributed Databases Pt. 1⁩"
+     },
+     {
+      "id": "pQh5fka3FC0",
+      "title": "⁦#24 - Distributed Databases Pt. 2⁩"
+     },
+     {
+      "id": "qiVUf9X6ItM",
+      "title": "⁦#25 - Databricks + Yellowbrick + ClickHouse ✸ RelationalAI DB Talk⁩"
+     }
+    ],
     "id": "TM351-v2"
    }
   ]
@@ -3361,6 +5926,112 @@
     "count": 26,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIxCKgzL0uysjsAtfY3JawLS",
+    "items": [
+     {
+      "id": "LroOlQCln3o",
+      "title": "⁦8/29/19⁩"
+     },
+     {
+      "id": "ORrIlrSllzA",
+      "title": "⁦9/3/19⁩"
+     },
+     {
+      "id": "rJjF7ToA4Tg",
+      "title": "⁦9/5/19⁩"
+     },
+     {
+      "id": "VJ6jrl_bVGE",
+      "title": "⁦9/10/19⁩"
+     },
+     {
+      "id": "m_1QT0MP-3g",
+      "title": "⁦9/12/19⁩"
+     },
+     {
+      "id": "RC30ZSykNvU",
+      "title": "⁦9/17/19⁩"
+     },
+     {
+      "id": "FqN0zMx9mbg",
+      "title": "⁦9/19/19⁩"
+     },
+     {
+      "id": "6DlbqRVIilk",
+      "title": "⁦9/26/19⁩"
+     },
+     {
+      "id": "Qj-hYlNTbGI",
+      "title": "⁦10/1/19⁩"
+     },
+     {
+      "id": "rM0L2Uzh_JM",
+      "title": "⁦10/3/19⁩"
+     },
+     {
+      "id": "Npj_MUVbtAU",
+      "title": "⁦10/8/19⁩"
+     },
+     {
+      "id": "yHizZrrAHyg",
+      "title": "⁦10/15/19⁩"
+     },
+     {
+      "id": "ofurXsBRmmU",
+      "title": "⁦10/17/19⁩"
+     },
+     {
+      "id": "1011_7fddjo",
+      "title": "⁦10/22/19⁩"
+     },
+     {
+      "id": "E5B1E63iitg",
+      "title": "⁦10/24/19⁩"
+     },
+     {
+      "id": "o_koCA0TxjQ",
+      "title": "⁦10/29/19⁩"
+     },
+     {
+      "id": "UOQOG5C-768",
+      "title": "⁦10/31/19⁩"
+     },
+     {
+      "id": "cQ3dD5-XS7Y",
+      "title": "⁦11/5/19⁩"
+     },
+     {
+      "id": "oA__BBAZLmg",
+      "title": "⁦11/7/19⁩"
+     },
+     {
+      "id": "aELxhuBJUSg",
+      "title": "⁦11/12/19⁩"
+     },
+     {
+      "id": "5hTFXoJI71c",
+      "title": "⁦11/14/19⁩"
+     },
+     {
+      "id": "p6m9A95wnvc",
+      "title": "⁦11/19/19⁩"
+     },
+     {
+      "id": "Twrk04Vop7Y",
+      "title": "⁦11/21/19⁩"
+     },
+     {
+      "id": "JUOD13nM_Zc",
+      "title": "⁦11/26/19⁩"
+     },
+     {
+      "id": "QWUAD4CGwbI",
+      "title": "⁦12/3/19⁩"
+     },
+     {
+      "id": "kJH3REi0EEE",
+      "title": "⁦12/5/19⁩"
+     }
+    ],
     "id": "TM354-v1"
    },
    {
@@ -3369,6 +6040,76 @@
     "count": 17,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/playlist?list=PLxmsQaZsRXBRsn6Vk1RFo6hOlioMMdQBL",
+    "items": [
+     {
+      "id": "VTJiO65eQGA",
+      "title": "⁦Week 1 Lecture 1⁩"
+     },
+     {
+      "id": "UM5sZdndlm0",
+      "title": "⁦Week 1 Lecture 2⁩"
+     },
+     {
+      "id": "wNJr4ika46A",
+      "title": "⁦Week 2 Lecture 1⁩"
+     },
+     {
+      "id": "DPyr78QrHJc",
+      "title": "⁦Week 2 Lecture 2⁩"
+     },
+     {
+      "id": "kUVuB6_mV8c",
+      "title": "⁦Week 3 Lecture 1⁩"
+     },
+     {
+      "id": "kk-Nd5B0rk0",
+      "title": "⁦Week 3 Lecture 2⁩"
+     },
+     {
+      "id": "eoMotCXrHDk",
+      "title": "⁦Week 4 Lecture 1⁩"
+     },
+     {
+      "id": "ugDmafUsF2M",
+      "title": "⁦Week 4 Lecture 2⁩"
+     },
+     {
+      "id": "vudj1O6rjWw",
+      "title": "⁦Week 5 Lecture 1⁩"
+     },
+     {
+      "id": "wM0B6ma4Ic0",
+      "title": "⁦Week 5 Lecture 2⁩"
+     },
+     {
+      "id": "S1mZJLhP13w",
+      "title": "⁦Week 7 Lecture 1⁩"
+     },
+     {
+      "id": "8ox1nZHDqoY",
+      "title": "⁦Week 8 Lecture 1⁩"
+     },
+     {
+      "id": "r0VhejCp1-w",
+      "title": "⁦Week 8 Lecture 2⁩"
+     },
+     {
+      "id": "_Fr6OL_moNA",
+      "title": "⁦Week 9 Lecture 1⁩"
+     },
+     {
+      "id": "KkY34TUUzsw",
+      "title": "⁦Week 9 Lecture 2⁩"
+     },
+     {
+      "id": "a6GZZ66eHm4",
+      "title": "⁦Week 10 Lecture 1⁩"
+     },
+     {
+      "id": "4nwXe2c78hk",
+      "title": "⁦Week 10 Lecture 2⁩"
+     }
+    ],
     "id": "TM354-v2"
    }
   ]
@@ -3549,6 +6290,124 @@
     "count": 29,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLuh62Q4Sv7BUf60vkjePfcOQc8sHxmnDX",
+    "items": [
+     {
+      "id": "UhDlL-tLT2U",
+      "title": "⁦DIP Lecture 1: Digital Image Modalities and Processing⁩"
+     },
+     {
+      "id": "eK4ZAsKgCg4",
+      "title": "⁦DIP Lecture 2: The human visual system, perception, and color⁩"
+     },
+     {
+      "id": "22bXc700PsY",
+      "title": "⁦DIP Lecture 3: Image acquisition and sensing⁩"
+     },
+     {
+      "id": "qKWPBzRD-U0",
+      "title": "⁦DIP Lecture 4: Histograms and point operations⁩"
+     },
+     {
+      "id": "Gu9mSHwI3ec",
+      "title": "⁦DIP Lecture 5: Geometric operations⁩"
+     },
+     {
+      "id": "q9AqlQ274ss",
+      "title": "⁦DIP Lecture 6: Spatial filters⁩"
+     },
+     {
+      "id": "NbQY1x8H6QQ",
+      "title": "⁦DIP Lecture 7: The 2D Discrete Fourier Transform⁩"
+     },
+     {
+      "id": "tmERrPh1E4c",
+      "title": "⁦DIP Lecture 8: Frequency domain filtering; sampling and aliasing⁩"
+     },
+     {
+      "id": "7o5kEVWVGjU",
+      "title": "⁦DIP Lecture 9: Unitary image transforms⁩"
+     },
+     {
+      "id": "APBXfqVccS0",
+      "title": "⁦DIP Lecture 10: Edge detection⁩"
+     },
+     {
+      "id": "_con6DnhkaA",
+      "title": "⁦DIP Lecture 11: Edge linking and line detection⁩"
+     },
+     {
+      "id": "ojapO75FV38",
+      "title": "⁦DIP Lecture 12: Thresholding⁩"
+     },
+     {
+      "id": "ZF-3aORwEc0",
+      "title": "⁦DIP Lecture 12a: Image Segmentation⁩"
+     },
+     {
+      "id": "RJEMDkhVgqQ",
+      "title": "⁦DIP Lecture 12b: Snakes, active contours, and level sets⁩"
+     },
+     {
+      "id": "IcBzsP-fvPo",
+      "title": "⁦DIP Lecture 13: Morphological image processing⁩"
+     },
+     {
+      "id": "_kwZj-EB1OU",
+      "title": "⁦DIP Lecture 13a: Region description and filtering⁩"
+     },
+     {
+      "id": "ddXvs1Wp95A",
+      "title": "⁦DIP Lecture 14: Object and feature detection⁩"
+     },
+     {
+      "id": "EiD0PuL2yhk",
+      "title": "⁦DIP Lecture 15: Lossless image coding⁩"
+     },
+     {
+      "id": "wyb5S8QsCSA",
+      "title": "⁦DIP Lecture 16: Lossy image compression⁩"
+     },
+     {
+      "id": "GE3_4acUrO4",
+      "title": "⁦DIP Lecture 17: Image restoration and the Wiener filter⁩"
+     },
+     {
+      "id": "ZgcD4C-4u0Q",
+      "title": "⁦DIP Lecture 18: Reconstruction from parallel projections and the Radon transform⁩"
+     },
+     {
+      "id": "ETlgxFcxelw",
+      "title": "⁦DIP Lecture 19: Fan-beam reconstruction⁩"
+     },
+     {
+      "id": "UJtV3DdjCVY",
+      "title": "⁦DIP Lecture 20: Dithering and halftoning⁩"
+     },
+     {
+      "id": "O2RwWHWHQlM",
+      "title": "⁦DIP Lecture 21: Digital watermarking⁩"
+     },
+     {
+      "id": "UcTJDamstdk",
+      "title": "⁦DIP Lecture 22: Image blending⁩"
+     },
+     {
+      "id": "XTRO6yQOvJc",
+      "title": "⁦DIP Lecture 23: Photomontage and inpainting⁩"
+     },
+     {
+      "id": "w8pjvtnjRPs",
+      "title": "⁦DIP Lecture 24: Image retargeting⁩"
+     },
+     {
+      "id": "z0FUg_RQJ04",
+      "title": "⁦DIP Lecture 24a: Digital Image Forensics⁩"
+     },
+     {
+      "id": "53kx_czs7Es",
+      "title": "⁦DIP Lecture 25: Active shape models⁩"
+     }
+    ],
     "id": "MT390-v1"
    }
   ]
@@ -3676,6 +6535,52 @@
     "count": 11,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+    "items": [
+     {
+      "id": "Z56Jmr9Z34Q",
+      "title": "⁦Lecture 1: Course Overview + The Shell⁩"
+     },
+     {
+      "id": "kgII-YWo3Zw",
+      "title": "⁦Lecture 2: Shell Tools and Scripting⁩"
+     },
+     {
+      "id": "a6Q8Na575qc",
+      "title": "⁦Lecture 3: Editors (Vim)⁩"
+     },
+     {
+      "id": "sz_dsktIjt4",
+      "title": "⁦Lecture 4: Data Wrangling⁩"
+     },
+     {
+      "id": "e8BO_dYxk5c",
+      "title": "⁦Lecture 5: Command-line Environment⁩"
+     },
+     {
+      "id": "2sjqTHE0zok",
+      "title": "⁦Lecture 6: Version Control (git)⁩"
+     },
+     {
+      "id": "l812pUnKxME",
+      "title": "⁦Lecture 7: Debugging and Profiling⁩"
+     },
+     {
+      "id": "_Ms1Z4xfqv4",
+      "title": "⁦Lecture 8: Metaprogramming⁩"
+     },
+     {
+      "id": "tjwobAmnKTo",
+      "title": "⁦Lecture 9: Security and Cryptography⁩"
+     },
+     {
+      "id": "JZDt-PRq0uo",
+      "title": "⁦Lecture 10: Potpourri⁩"
+     },
+     {
+      "id": "Wz50FvGG6xU",
+      "title": "⁦Lecture 11: Q&A⁩"
+     }
+    ],
     "id": "TM471-I-v1"
    },
    {
@@ -3684,6 +6589,12 @@
     "count": 1,
     "tag": "للمناقشة",
     "url": "https://www.youtube.com/watch?v=Unzc731iCUY",
+    "items": [
+     {
+      "id": "Unzc731iCUY",
+      "title": "⁦How to Speak⁩"
+     }
+    ],
     "id": "TM471-I-v2"
    }
   ]
@@ -3873,6 +6784,104 @@
     "count": 24,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/watch?v=BtaVq2g17G0&list=PLUl4u3cNGP63ZWyJMdWIVtyweopUN3xt3",
+    "items": [
+     {
+      "id": "BtaVq2g17G0",
+      "title": "⁦1. Overview: information and entropy⁩"
+     },
+     {
+      "id": "WafWLM41pQ0",
+      "title": "⁦2. Compression: Huffman and LZW⁩"
+     },
+     {
+      "id": "HkmAT9eVYSo",
+      "title": "⁦3. Errors, channel codes⁩"
+     },
+     {
+      "id": "5YyUArlg8Sg",
+      "title": "⁦4. Linear block codes, parity relations⁩"
+     },
+     {
+      "id": "jNzdhBVU620",
+      "title": "⁦5. Error correction, syndrome decoding⁩"
+     },
+     {
+      "id": "ytGmd25_10k",
+      "title": "⁦6. Convolutional codes⁩"
+     },
+     {
+      "id": "POetF9rX7Zw",
+      "title": "⁦7. Viterbi decoding⁩"
+     },
+     {
+      "id": "JJdzY3OTzEg",
+      "title": "⁦8. Noise⁩"
+     },
+     {
+      "id": "RG3CkwIDYfI",
+      "title": "⁦9. Transmitting on a physical channel⁩"
+     },
+     {
+      "id": "gF9Q0wNGENc",
+      "title": "⁦10. Linear time-invariant (LTI) systems⁩"
+     },
+     {
+      "id": "fQcJNoe-q-s",
+      "title": "⁦11. LTI channel and intersymbol interference⁩"
+     },
+     {
+      "id": "jQM_gpIXBFs",
+      "title": "⁦12. Filters and composition⁩"
+     },
+     {
+      "id": "Te1qKOJd8aw",
+      "title": "⁦13. Frequency response of LTI systems⁩"
+     },
+     {
+      "id": "U1sAeMwdm6A",
+      "title": "⁦14. Spectral representation of signals⁩"
+     },
+     {
+      "id": "7kpuZgm-3GY",
+      "title": "⁦15. Modulation/demodulation⁩"
+     },
+     {
+      "id": "QfaGCnfWpus",
+      "title": "⁦16. More on modulation/demodulation⁩"
+     },
+     {
+      "id": "9HCUnJB9ovk",
+      "title": "⁦17. Packet switching⁩"
+     },
+     {
+      "id": "y02p8znNAKk",
+      "title": "⁦18. MAC protocols⁩"
+     },
+     {
+      "id": "2QxgN2ugcMY",
+      "title": "⁦19. Network routing (without failures)⁩"
+     },
+     {
+      "id": "EG6PPYma050",
+      "title": "⁦20. Network routing (with failures)⁩"
+     },
+     {
+      "id": "qpYjftJbGYI",
+      "title": "⁦21. Reliable transport⁩"
+     },
+     {
+      "id": "xa38Q2_pnlQ",
+      "title": "⁦22. Sliding window analysis, Little's law⁩"
+     },
+     {
+      "id": "oIezCGjxV3A",
+      "title": "⁦23. A brief history of the Internet⁩"
+     },
+     {
+      "id": "RN4gSBTANUY",
+      "title": "⁦24. History of the Internet cont'd, course summary⁩"
+     }
+    ],
     "id": "TM355-v1"
    },
    {
@@ -3881,6 +6890,104 @@
     "count": 24,
     "tag": "تعمّق",
     "url": "https://www.youtube.com/watch?v=KXFF8m4uGDc&list=PL2AD004D035C24F21",
+    "items": [
+     {
+      "id": "KXFF8m4uGDc",
+      "title": "⁦Lec 1⁩"
+     },
+     {
+      "id": "503wzjz8czs",
+      "title": "⁦Lec 2⁩"
+     },
+     {
+      "id": "o8XojnApGc4",
+      "title": "⁦Lec 3⁩"
+     },
+     {
+      "id": "dSviy9E6Pz0",
+      "title": "⁦Lec 4⁩"
+     },
+     {
+      "id": "IgN5JQSh8w4",
+      "title": "⁦Lec 5⁩"
+     },
+     {
+      "id": "rei6tud0Tsg",
+      "title": "⁦Lec 6⁩"
+     },
+     {
+      "id": "wzUaJmN9Mf0",
+      "title": "⁦Lec 7⁩"
+     },
+     {
+      "id": "vulw9qGXbH0",
+      "title": "⁦Lec 8⁩"
+     },
+     {
+      "id": "QstZW4N4SX8",
+      "title": "⁦Lec 9⁩"
+     },
+     {
+      "id": "qU6NkB4xE7U",
+      "title": "⁦Lec 10⁩"
+     },
+     {
+      "id": "_7qq1JYj2kM",
+      "title": "⁦Lec 11⁩"
+     },
+     {
+      "id": "skW0oXoAU0M",
+      "title": "⁦Lec 12⁩"
+     },
+     {
+      "id": "PMd2ZmcvMBI",
+      "title": "⁦Lec 13⁩"
+     },
+     {
+      "id": "zJ56b-aErN4",
+      "title": "⁦Lec 14⁩"
+     },
+     {
+      "id": "zB9aY8tzd74",
+      "title": "⁦Lec 15⁩"
+     },
+     {
+      "id": "4TvgSw4SKdk",
+      "title": "⁦Lec 16⁩"
+     },
+     {
+      "id": "_oKLtT7F9hg",
+      "title": "⁦Lec 17⁩"
+     },
+     {
+      "id": "8PScXRfu2po",
+      "title": "⁦Lec 18⁩"
+     },
+     {
+      "id": "DnQruAbpusc",
+      "title": "⁦Lec 19⁩"
+     },
+     {
+      "id": "kJR59TZz1CI",
+      "title": "⁦Lec 20⁩"
+     },
+     {
+      "id": "2DbwtCePzWg",
+      "title": "⁦Lec 21⁩"
+     },
+     {
+      "id": "zkR2TT7x8uQ",
+      "title": "⁦Lec 22⁩"
+     },
+     {
+      "id": "pQDVHvW19vI",
+      "title": "⁦Lec 23⁩"
+     },
+     {
+      "id": "cfL8blVkE1E",
+      "title": "⁦Lec 24⁩"
+     }
+    ],
     "id": "TM355-v2"
    }
   ]
@@ -4010,6 +7117,12 @@
     "count": 1,
     "tag": "للمناقشة",
     "url": "https://www.youtube.com/watch?v=Unzc731iCUY",
+    "items": [
+     {
+      "id": "Unzc731iCUY",
+      "title": "⁦How to Speak⁩"
+     }
+    ],
     "id": "TM471-II-v1"
    },
    {
@@ -4018,6 +7131,52 @@
     "count": 11,
     "tag": "ابدأ فيه",
     "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+    "items": [
+     {
+      "id": "Z56Jmr9Z34Q",
+      "title": "⁦Lecture 1: Course Overview + The Shell⁩"
+     },
+     {
+      "id": "kgII-YWo3Zw",
+      "title": "⁦Lecture 2: Shell Tools and Scripting⁩"
+     },
+     {
+      "id": "a6Q8Na575qc",
+      "title": "⁦Lecture 3: Editors (Vim)⁩"
+     },
+     {
+      "id": "sz_dsktIjt4",
+      "title": "⁦Lecture 4: Data Wrangling⁩"
+     },
+     {
+      "id": "e8BO_dYxk5c",
+      "title": "⁦Lecture 5: Command-line Environment⁩"
+     },
+     {
+      "id": "2sjqTHE0zok",
+      "title": "⁦Lecture 6: Version Control (git)⁩"
+     },
+     {
+      "id": "l812pUnKxME",
+      "title": "⁦Lecture 7: Debugging and Profiling⁩"
+     },
+     {
+      "id": "_Ms1Z4xfqv4",
+      "title": "⁦Lecture 8: Metaprogramming⁩"
+     },
+     {
+      "id": "tjwobAmnKTo",
+      "title": "⁦Lecture 9: Security and Cryptography⁩"
+     },
+     {
+      "id": "JZDt-PRq0uo",
+      "title": "⁦Lecture 10: Potpourri⁩"
+     },
+     {
+      "id": "Wz50FvGG6xU",
+      "title": "⁦Lecture 11: Q&A⁩"
+     }
+    ],
     "id": "TM471-II-v2"
    }
   ]

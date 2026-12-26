@@ -82,6 +82,7 @@ struct VideosPart: View {
     @State private var title = ""
     @State private var url = ""
     @State private var bad = false
+    @State private var page: PageLink?
 
     private var searchURL: String {
         let q = course.en + " university lecture"
@@ -92,28 +93,20 @@ struct VideosPart: View {
         Text("المحاضرات بالإنجليزي. تقدر تشغل الترجمة من زر CC داخل الفيديو.")
             .font(.footnote).foregroundColor(Theme.soft)
         ForEach(course.videos) { v in
-            Button { store.markToday(); openLink(v.url) } label: {
-                Card {
-                    HStack(spacing: 12) {
-                        Image(systemName: "play.fill").font(.title3).foregroundColor(.white)
-                            .frame(width: 48, height: 48).background(Color.red.opacity(0.85), in: RoundedRectangle(cornerRadius: 12))
-                        VStack(alignment: .leading, spacing: 5) {
-                            Text(v.title).font(.headline).multilineTextAlignment(.leading)
-                            Text(v.channel).font(.caption).foregroundColor(Theme.soft)
-                            HStack {
-                                Tag(text: v.tag)
-                                if v.count > 1 { Tag(text: "\(v.count) فيديو", color: Theme.soft) }
-                            }
-                        }
-                        Spacer(minLength: 0)
-                    }
-                }
-            }.buttonStyle(.plain).accessibilityHint("يفتح يوتيوب")
+            if let t = PlayTarget(v) {
+                NavigationLink { PlayerView(t) } label: { card(v) }.buttonStyle(.plain)
+            } else {
+                Button { store.markToday(); page = URL(string: v.url).map(PageLink.init) } label: { card(v) }.buttonStyle(.plain)
+            }
         }
         ForEach(store.p.links[course.code] ?? []) { l in
             Card {
                 HStack {
-                    Button { openLink(l.url) } label: { Label(l.title, systemImage: "play.circle").frame(minHeight: 44) }
+                    if let t = PlayTarget(l) {
+                        NavigationLink { PlayerView(t) } label: { Label(l.title, systemImage: "play.circle").frame(minHeight: 44) }
+                    } else {
+                        Button { openLink(l.url) } label: { Label(l.title, systemImage: "arrow.up.forward.square").frame(minHeight: 44) }
+                    }
                     Spacer()
                     Button(role: .destructive) {
                         store.p.links[course.code]?.removeAll { $0.id == l.id }
@@ -130,6 +123,29 @@ struct VideosPart: View {
                 .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
             if bad { Text("الرابط لازم يكون من يوتيوب ويبدأ بـ https").font(.footnote).foregroundColor(Theme.bad) }
             Button("أضف الرابط", action: add).buttonStyle(GhostButton())
+        }
+        .fullScreenCover(item: $page) { SafariPage(url: $0.url).ignoresSafeArea() }
+    }
+
+    private func card(_ v: Video) -> some View {
+        let seen = v.items.filter { store.isWatched($0.id) }.count
+        return Card {
+            HStack(spacing: 12) {
+                Image(systemName: "play.fill").font(.title3).foregroundColor(.white)
+                    .frame(width: 48, height: 48).background(Color.red.opacity(0.85), in: RoundedRectangle(cornerRadius: 12))
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(v.title).font(.headline).multilineTextAlignment(.leading)
+                    Text(v.channel).font(.caption).foregroundColor(Theme.soft)
+                    HStack {
+                        Tag(text: v.tag)
+                        if v.count > 1 { Tag(text: seen > 0 ? "شفت \(seen) من \(v.count)" : "\(v.count) محاضرة", color: Theme.soft) }
+                    }
+                    if v.items.isEmpty {
+                        Text("الجامعة تمنع المشغل، فيفتح بصفحة يوتيوب داخل التطبيق.").font(.caption).foregroundColor(Theme.soft)
+                    }
+                }
+                Spacer(minLength: 0)
+            }
         }
     }
 
